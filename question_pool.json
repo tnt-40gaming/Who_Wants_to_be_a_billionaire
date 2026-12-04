@@ -1,0 +1,10805 @@
+{
+  "as_of": "2026-11-25",
+  "questions": [
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which ocean lies between Africa and Australia?",
+        "Indian Ocean",
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Arctic Ocean"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is famous for the Great Wall?",
+        "China",
+        "Japan",
+        "Vietnam",
+        "South Korea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "What is the currency of Japan?",
+        "Yen",
+        "Won",
+        "Yuan",
+        "Baht"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is home to the city of Sydney?",
+        "Australia",
+        "New Zealand",
+        "Canada",
+        "United States"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which city is the capital of Italy?",
+        "Rome",
+        "Milan",
+        "Venice",
+        "Naples"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Where is the Taj Mahal located?",
+        "Agra",
+        "Jaipur",
+        "Delhi",
+        "Lucknow"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country has a maple leaf on its national flag?",
+        "Canada",
+        "Australia",
+        "Germany",
+        "Ireland"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which city is the capital of France?",
+        "Paris",
+        "Lyon",
+        "Marseille",
+        "Nice"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is the origin of the Olympic Games?",
+        "Greece",
+        "Italy",
+        "France",
+        "Spain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is home to Mount Fuji?",
+        "Japan",
+        "China",
+        "Nepal",
+        "Indonesia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which continent is Brazil in?",
+        "South America",
+        "North America",
+        "Africa",
+        "Europe"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is home to the city of Dubai?",
+        "United Arab Emirates",
+        "Qatar",
+        "Oman",
+        "Saudi Arabia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country has Lisbon as its capital?",
+        "Portugal",
+        "Spain",
+        "Italy",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which ocean lies west of California?",
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is home to the city of Barcelona?",
+        "Spain",
+        "Portugal",
+        "Italy",
+        "France"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which city is the capital of Nepal?",
+        "Kathmandu",
+        "Pokhara",
+        "Thimphu",
+        "Dhaka"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "In which sport is a shuttlecock used?",
+        "Badminton",
+        "Tennis",
+        "Squash",
+        "Table tennis"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport uses a bat, ball and wickets?",
+        "Cricket",
+        "Baseball",
+        "Hockey",
+        "Golf"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport has a position called goalkeeper?",
+        "Football",
+        "Tennis",
+        "Golf",
+        "Badminton"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which board game has a king and a queen?",
+        "Chess",
+        "Ludo",
+        "Scrabble",
+        "Carrom"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport is played at Wimbledon?",
+        "Tennis",
+        "Cricket",
+        "Golf",
+        "Rugby"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport is associated with the NBA?",
+        "Basketball",
+        "Baseball",
+        "Football",
+        "Ice hockey"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport uses a puck on ice?",
+        "Ice hockey",
+        "Curling",
+        "Figure skating",
+        "Ski jumping"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "In which sport is the term hole-in-one used?",
+        "Golf",
+        "Cricket",
+        "Tennis",
+        "Basketball"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport is Lionel Messi best known for?",
+        "Football",
+        "Basketball",
+        "Tennis",
+        "Cricket"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport is P. V. Sindhu known for?",
+        "Badminton",
+        "Tennis",
+        "Boxing",
+        "Archery"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport has a competition called the Ashes?",
+        "Cricket",
+        "Rugby",
+        "Football",
+        "Golf"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which sport is played on a table using small paddles and a light ball?",
+        "Table tennis",
+        "Snooker",
+        "Carrom",
+        "Squash"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which instrument normally has black and white keys?",
+        "Piano",
+        "Violin",
+        "Trumpet",
+        "Flute"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which festival is widely known as the festival of lights in India?",
+        "Diwali",
+        "Holi",
+        "Onam",
+        "Pongal"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which festival in India is associated with throwing coloured powders?",
+        "Holi",
+        "Diwali",
+        "Baisakhi",
+        "Navratri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which food is traditionally associated with Italy?",
+        "Pizza",
+        "Sushi",
+        "Kimchi",
+        "Tacos"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country is sushi traditionally associated with?",
+        "Japan",
+        "Thailand",
+        "India",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Who wrote the Indian national anthem?",
+        "Rabindranath Tagore",
+        "Bankim Chandra Chatterjee",
+        "Sarojini Naidu",
+        "Subramania Bharati"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which fictional detective lives at 221B Baker Street?",
+        "Sherlock Holmes",
+        "Hercule Poirot",
+        "Nancy Drew",
+        "Miss Marple"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "In which fairy tale does a glass slipper play a key role?",
+        "Cinderella",
+        "Rapunzel",
+        "Snow White",
+        "Sleeping Beauty"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which animated character is known for his round ears and white gloves?",
+        "Mickey Mouse",
+        "Donald Duck",
+        "Goofy",
+        "Pluto"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which musical instrument is played by blowing across a mouthpiece and has keys or holes?",
+        "Flute",
+        "Violin",
+        "Harp",
+        "Tabla"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which language is most closely associated with the script called Hangul?",
+        "Korean",
+        "Thai",
+        "Japanese",
+        "Greek"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Who was the first person to set foot on the Moon?",
+        "Neil Armstrong",
+        "Buzz Aldrin",
+        "Yuri Gagarin",
+        "Michael Collins"
+      ],
+      "source": "",
+      "science": true,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Who is known as the Father of the Nation in India?",
+        "Mahatma Gandhi",
+        "Jawaharlal Nehru",
+        "Subhas Chandra Bose",
+        "Bhagat Singh"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which country gifted the Statue of Liberty to the United States?",
+        "France",
+        "Italy",
+        "Spain",
+        "Germany"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which ancient civilisation built the Colosseum?",
+        "Romans",
+        "Vikings",
+        "Mayans",
+        "Persians"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Who was the first Prime Minister of independent India?",
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Rajendra Prasad",
+        "Lal Bahadur Shastri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which month is India's Republic Day celebrated in?",
+        "January",
+        "August",
+        "October",
+        "November"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which international organisation uses the abbreviation UN?",
+        "United Nations",
+        "Universal Network",
+        "United Neighbours",
+        "Union of Nations"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "What is the main purpose of a library?",
+        "Providing access to books and information",
+        "Issuing passports",
+        "Selling railway tickets",
+        "Exchanging currency"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is home to the ancient city of Petra?",
+        "Jordan",
+        "Egypt",
+        "Turkey",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which city is the capital of New Zealand?",
+        "Wellington",
+        "Auckland",
+        "Christchurch",
+        "Hamilton"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is home to the region of Tuscany?",
+        "Italy",
+        "France",
+        "Portugal",
+        "Spain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country has the city of Marrakech?",
+        "Morocco",
+        "Egypt",
+        "Tunisia",
+        "Jordan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which city is the capital of Canada?",
+        "Ottawa",
+        "Toronto",
+        "Vancouver",
+        "Montreal"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is home to the ancient site Machu Picchu?",
+        "Peru",
+        "Chile",
+        "Mexico",
+        "Colombia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which city is the capital of Australia?",
+        "Canberra",
+        "Sydney",
+        "Melbourne",
+        "Perth"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country contains the city of Krakow?",
+        "Poland",
+        "Germany",
+        "Austria",
+        "Hungary"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country shares the island of Hispaniola with Haiti?",
+        "Dominican Republic",
+        "Cuba",
+        "Jamaica",
+        "Barbados"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which river flows through Rome?",
+        "Tiber",
+        "Seine",
+        "Po",
+        "Rhine"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country has the cities of Porto and Faro?",
+        "Portugal",
+        "Spain",
+        "France",
+        "Italy"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which sea lies between Italy and the Balkan Peninsula?",
+        "Adriatic Sea",
+        "Baltic Sea",
+        "Black Sea",
+        "Red Sea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which city is the capital of Türkiye?",
+        "Ankara",
+        "Istanbul",
+        "Izmir",
+        "Antalya"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is home to the temple complex of Angkor Wat?",
+        "Cambodia",
+        "Thailand",
+        "Vietnam",
+        "Laos"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Who wrote Charlie and the Chocolate Factory?",
+        "Roald Dahl",
+        "Rudyard Kipling",
+        "J. M. Barrie",
+        "C. S. Lewis"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Who composed the ballet Swan Lake?",
+        "Pyotr Tchaikovsky",
+        "Mozart",
+        "Beethoven",
+        "Chopin"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which Indian classical dance originated in Kerala?",
+        "Kathakali",
+        "Bharatanatyam",
+        "Odissi",
+        "Kuchipudi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which instrument is associated with Ravi Shankar?",
+        "Sitar",
+        "Tabla",
+        "Sarod",
+        "Shehnai"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is associated with the dance flamenco?",
+        "Spain",
+        "Portugal",
+        "Italy",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which composer wrote The Four Seasons concertos?",
+        "Antonio Vivaldi",
+        "Johann Sebastian Bach",
+        "Franz Schubert",
+        "Joseph Haydn"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Who wrote Alice's Adventures in Wonderland?",
+        "Lewis Carroll",
+        "J. M. Barrie",
+        "Beatrix Potter",
+        "Robert Louis Stevenson"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which author created the detective Hercule Poirot?",
+        "Agatha Christie",
+        "Arthur Conan Doyle",
+        "Enid Blyton",
+        "Dorothy L. Sayers"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which Indian state is famous for the Hornbill Festival?",
+        "Nagaland",
+        "Sikkim",
+        "Goa",
+        "Punjab"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which language was the epic Ramayana traditionally composed in?",
+        "Sanskrit",
+        "Tamil",
+        "Pali",
+        "Persian"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which artist painted The Starry Night?",
+        "Vincent van Gogh",
+        "Claude Monet",
+        "Paul Cézanne",
+        "Pablo Picasso"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which fictional sailor encounters a giant named Polyphemus in the Odyssey?",
+        "Odysseus",
+        "Achilles",
+        "Hector",
+        "Perseus"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What is origami?",
+        "Paper folding",
+        "Wood carving",
+        "Glass blowing",
+        "Pottery glazing"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country won the first FIFA men's World Cup in 1930?",
+        "Uruguay",
+        "Brazil",
+        "Argentina",
+        "Italy"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country hosted the 2016 Summer Olympics?",
+        "Brazil",
+        "China",
+        "Japan",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What is the term for a score of zero in tennis?",
+        "Love",
+        "Nil",
+        "Duck",
+        "Blank"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which sport has a competition called the Ryder Cup?",
+        "Golf",
+        "Tennis",
+        "Cricket",
+        "Rugby"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which martial art originated in Japan and became an Olympic sport in 1964?",
+        "Judo",
+        "Taekwondo",
+        "Muay Thai",
+        "Kung fu"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country is the traditional home of sumo wrestling?",
+        "Japan",
+        "China",
+        "Mongolia",
+        "South Korea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What is the maximum number of players from one team on a basketball court during normal play?",
+        "Five",
+        "Six",
+        "Seven",
+        "Nine"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which sport is associated with the Tour de France?",
+        "Cycling",
+        "Motor racing",
+        "Athletics",
+        "Sailing"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which chess piece moves diagonally only?",
+        "Bishop",
+        "Rook",
+        "Knight",
+        "King"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which football club plays its home games at Anfield?",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Everton"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which sport uses the terms birdie and eagle for scores?",
+        "Golf",
+        "Tennis",
+        "Cricket",
+        "Baseball"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which sport is associated with the Ranji Trophy?",
+        "Cricket",
+        "Football",
+        "Hockey",
+        "Badminton"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which empire built the Taj Mahal?",
+        "Mughal Empire",
+        "Maurya Empire",
+        "Gupta Empire",
+        "Maratha Empire"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which civilisation is credited with constructing Machu Picchu?",
+        "Inca",
+        "Aztec",
+        "Maya",
+        "Olmec"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Who was the first woman Prime Minister of India?",
+        "Indira Gandhi",
+        "Sarojini Naidu",
+        "Pratibha Patil",
+        "Vijaya Lakshmi Pandit"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which document begins with the words We the People of India?",
+        "Constitution of India",
+        "Indian Penal Code",
+        "National Anthem",
+        "National Song"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which city was the first capital of the United States under its Constitution?",
+        "New York City",
+        "Washington DC",
+        "Boston",
+        "Philadelphia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which leader is associated with the Salt March of 1930?",
+        "Mahatma Gandhi",
+        "Subhas Chandra Bose",
+        "Bal Gangadhar Tilak",
+        "Rajendra Prasad"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which civilisation developed along the Nile?",
+        "Ancient Egyptians",
+        "Ancient Romans",
+        "Ancient Greeks",
+        "Inca"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country was formerly known as Siam?",
+        "Thailand",
+        "Myanmar",
+        "Cambodia",
+        "Laos"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What is the name of India's lower house of Parliament?",
+        "Lok Sabha",
+        "Rajya Sabha",
+        "Vidhan Parishad",
+        "Supreme Court"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which international body has its main headquarters in New York City?",
+        "United Nations",
+        "World Health Organization",
+        "UNESCO",
+        "International Olympic Committee"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which historic city was buried by the eruption of Mount Vesuvius in AD 79?",
+        "Pompeii",
+        "Athens",
+        "Sparta",
+        "Carthage"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Who was the first President of India?",
+        "Rajendra Prasad",
+        "S. Radhakrishnan",
+        "Jawaharlal Nehru",
+        "Zakir Husain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country is home to the city of Dubrovnik?",
+        "Croatia",
+        "Slovenia",
+        "Montenegro",
+        "Albania"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which strait separates Spain from Morocco?",
+        "Strait of Gibraltar",
+        "Bosporus",
+        "Strait of Hormuz",
+        "Dardanelles"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country contains Lake Bled?",
+        "Slovenia",
+        "Croatia",
+        "Austria",
+        "Slovakia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which river runs through Budapest?",
+        "Danube",
+        "Rhine",
+        "Elbe",
+        "Vistula"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which capital city stands on the River Liffey?",
+        "Dublin",
+        "Edinburgh",
+        "Cardiff",
+        "Belfast"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which mountain range forms a natural boundary between France and Spain?",
+        "Pyrenees",
+        "Alps",
+        "Carpathians",
+        "Apennines"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country is home to the city of Samarkand?",
+        "Uzbekistan",
+        "Kazakhstan",
+        "Kyrgyzstan",
+        "Tajikistan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country is home to the ancient city of Bagan?",
+        "Myanmar",
+        "Thailand",
+        "Cambodia",
+        "Laos"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which island lies immediately south of mainland Australia?",
+        "Tasmania",
+        "Borneo",
+        "Sumatra",
+        "Java"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which African country contains the city of Timbuktu?",
+        "Mali",
+        "Niger",
+        "Senegal",
+        "Ghana"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country is home to the city of Bergen?",
+        "Norway",
+        "Sweden",
+        "Finland",
+        "Denmark"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country contains the city of Valparaíso?",
+        "Chile",
+        "Peru",
+        "Argentina",
+        "Uruguay"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which sea lies north of Turkey?",
+        "Black Sea",
+        "Caspian Sea",
+        "Red Sea",
+        "Baltic Sea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country contains the historic city of Fez?",
+        "Morocco",
+        "Algeria",
+        "Egypt",
+        "Tunisia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who wrote The Old Man and the Sea?",
+        "Ernest Hemingway",
+        "John Steinbeck",
+        "F. Scott Fitzgerald",
+        "Mark Twain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who created the sculpture David housed in Florence's Accademia Gallery?",
+        "Michelangelo",
+        "Donatello",
+        "Bernini",
+        "Raphael"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which author wrote Gitanjali?",
+        "Rabindranath Tagore",
+        "R. K. Narayan",
+        "Munshi Premchand",
+        "Bankim Chandra Chatterjee"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which painter is closely associated with the Water Lilies series?",
+        "Claude Monet",
+        "Édouard Manet",
+        "Edgar Degas",
+        "Paul Gauguin"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who composed the opera The Magic Flute?",
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Giuseppe Verdi",
+        "Giacomo Puccini"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which dance form is traditionally associated with Assam?",
+        "Sattriya",
+        "Odissi",
+        "Kathak",
+        "Kuchipudi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who wrote A Tale of Two Cities?",
+        "Charles Dickens",
+        "Thomas Hardy",
+        "George Orwell",
+        "Oscar Wilde"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which instrument is Bismillah Khan known for playing?",
+        "Shehnai",
+        "Sitar",
+        "Sarod",
+        "Santoor"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country is the origin of the tango dance along with Uruguay?",
+        "Argentina",
+        "Brazil",
+        "Chile",
+        "Peru"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which Indian city hosts the annual classical music festival known as the December Music Season?",
+        "Chennai",
+        "Kolkata",
+        "Jaipur",
+        "Pune"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which author wrote The Guide?",
+        "R. K. Narayan",
+        "Mulk Raj Anand",
+        "Khushwant Singh",
+        "Ruskin Bond"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which composer was born in Salzburg in 1756?",
+        "Mozart",
+        "Beethoven",
+        "Bach",
+        "Haydn"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which artist created the painting Guernica?",
+        "Pablo Picasso",
+        "Salvador Dalí",
+        "Joan Miró",
+        "Diego Rivera"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which trophy is awarded to the winner of the men's singles at Wimbledon?",
+        "Gentlemen's Singles Trophy",
+        "Davis Cup",
+        "Laver Cup",
+        "Ryder Cup"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country hosted the first modern Olympic Games in 1896?",
+        "Greece",
+        "France",
+        "United Kingdom",
+        "Italy"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which Grand Slam tennis tournament is played on clay?",
+        "French Open",
+        "Australian Open",
+        "US Open",
+        "Wimbledon"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country won the 1983 men's Cricket World Cup?",
+        "India",
+        "West Indies",
+        "Australia",
+        "England"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which athlete was known as the Flying Sikh?",
+        "Milkha Singh",
+        "P. T. Usha",
+        "Dhyan Chand",
+        "Abhinav Bindra"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which sport awards the Stanley Cup?",
+        "Ice hockey",
+        "Baseball",
+        "Basketball",
+        "American football"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which international tennis team competition is named after Dwight Davis?",
+        "Davis Cup",
+        "Laver Cup",
+        "Hopman Cup",
+        "United Cup"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country hosted the 2010 FIFA men's World Cup?",
+        "South Africa",
+        "Brazil",
+        "Germany",
+        "Japan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country won the inaugural men's T20 Cricket World Cup in 2007?",
+        "India",
+        "Pakistan",
+        "Sri Lanka",
+        "Australia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which sport is associated with the Thomas Cup?",
+        "Badminton",
+        "Tennis",
+        "Table tennis",
+        "Squash"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which country won the UEFA Euro 2016 men's football tournament?",
+        "Portugal",
+        "France",
+        "Germany",
+        "Spain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "What is the term for a drawn chess game when the player to move has no legal move and is not in check?",
+        "Stalemate",
+        "Checkmate",
+        "Castling",
+        "Promotion"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which ruler founded the Maurya Empire?",
+        "Chandragupta Maurya",
+        "Ashoka",
+        "Harsha",
+        "Samudragupta"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which treaty formally ended World War I between Germany and the Allied powers?",
+        "Treaty of Versailles",
+        "Treaty of Paris",
+        "Treaty of Rome",
+        "Treaty of Utrecht"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which city served as the capital of the Byzantine Empire?",
+        "Constantinople",
+        "Rome",
+        "Alexandria",
+        "Athens"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who led the first successful expedition to reach the South Pole?",
+        "Roald Amundsen",
+        "Robert Falcon Scott",
+        "Ernest Shackleton",
+        "James Cook"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which Indian leader gave the slogan Jai Jawan Jai Kisan?",
+        "Lal Bahadur Shastri",
+        "Jawaharlal Nehru",
+        "Sardar Patel",
+        "Indira Gandhi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which year did the Berlin Wall fall?",
+        "1989",
+        "1985",
+        "1991",
+        "1993"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which empire was ruled by Suleiman the Magnificent?",
+        "Ottoman Empire",
+        "Roman Empire",
+        "Persian Empire",
+        "Mughal Empire"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which organisation was established in 1945 to promote international peace and cooperation?",
+        "United Nations",
+        "League of Nations",
+        "European Union",
+        "NATO"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which Indian ruler is associated with the Kalinga War?",
+        "Ashoka",
+        "Akbar",
+        "Harsha",
+        "Chandragupta II"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Who was the first woman to serve as president of the UN General Assembly?",
+        "Vijaya Lakshmi Pandit",
+        "Eleanor Roosevelt",
+        "Indira Gandhi",
+        "Golda Meir"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which city hosted the first Asian Games in 1951?",
+        "New Delhi",
+        "Tokyo",
+        "Bangkok",
+        "Jakarta"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which agreement established the European Economic Community in 1957?",
+        "Treaty of Rome",
+        "Treaty of Maastricht",
+        "Treaty of Lisbon",
+        "Treaty of Versailles"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country has the historic port city of Kotor?",
+        "Montenegro",
+        "Croatia",
+        "Albania",
+        "Slovenia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which river forms much of the border between Romania and Bulgaria?",
+        "Danube",
+        "Dniester",
+        "Rhine",
+        "Volga"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country is home to the city of Luang Prabang?",
+        "Laos",
+        "Cambodia",
+        "Vietnam",
+        "Thailand"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country contains the ancient city of Carthage?",
+        "Tunisia",
+        "Egypt",
+        "Libya",
+        "Morocco"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which capital city lies near the confluence of the Blue and White Nile?",
+        "Khartoum",
+        "Cairo",
+        "Addis Ababa",
+        "Juba"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country contains the region of Transylvania?",
+        "Romania",
+        "Hungary",
+        "Bulgaria",
+        "Serbia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which strait connects the Black Sea to the Sea of Marmara?",
+        "Bosporus",
+        "Dardanelles",
+        "Gibraltar",
+        "Hormuz"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country has the city of Mostar?",
+        "Bosnia and Herzegovina",
+        "Montenegro",
+        "Croatia",
+        "Serbia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country's mainland is separated from the island of Sicily by the Strait of Messina?",
+        "Italy",
+        "Greece",
+        "France",
+        "Spain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which river flows through the city of Cologne?",
+        "Rhine",
+        "Elbe",
+        "Danube",
+        "Oder"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country is home to the city of Gdańsk?",
+        "Poland",
+        "Germany",
+        "Lithuania",
+        "Estonia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country contains the city of Tabriz?",
+        "Iran",
+        "Iraq",
+        "Türkiye",
+        "Armenia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who wrote One Hundred Years of Solitude?",
+        "Gabriel García Márquez",
+        "Mario Vargas Llosa",
+        "Jorge Luis Borges",
+        "Pablo Neruda"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who wrote Things Fall Apart?",
+        "Chinua Achebe",
+        "Wole Soyinka",
+        "Ngũgĩ wa Thiong'o",
+        "Ben Okri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which artist painted The Persistence of Memory?",
+        "Salvador Dalí",
+        "Pablo Picasso",
+        "René Magritte",
+        "Joan Miró"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who composed the opera La traviata?",
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Gioachino Rossini",
+        "Gaetano Donizetti"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which author wrote Midnight's Children?",
+        "Salman Rushdie",
+        "V. S. Naipaul",
+        "Amitav Ghosh",
+        "Arundhati Roy"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which ancient Indian playwright wrote Abhijnanashakuntalam?",
+        "Kalidasa",
+        "Bhasa",
+        "Bhavabhuti",
+        "Vishakhadatta"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Japanese author wrote The Tale of Genji?",
+        "Murasaki Shikibu",
+        "Sei Shōnagon",
+        "Yasunari Kawabata",
+        "Natsume Sōseki"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who painted The Birth of Venus?",
+        "Sandro Botticelli",
+        "Titian",
+        "Raphael",
+        "Caravaggio"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which instrument is associated with the musician Shivkumar Sharma?",
+        "Santoor",
+        "Sitar",
+        "Sarangi",
+        "Sarod"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which author wrote The Trial?",
+        "Franz Kafka",
+        "Thomas Mann",
+        "Hermann Hesse",
+        "Rainer Maria Rilke"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which composer wrote the symphonic poem Finlandia?",
+        "Jean Sibelius",
+        "Edvard Grieg",
+        "Antonín Dvořák",
+        "Bedřich Smetana"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which poet wrote the collection Leaves of Grass?",
+        "Walt Whitman",
+        "Robert Frost",
+        "Emily Dickinson",
+        "T. S. Eliot"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which city hosted the 1992 Summer Olympics?",
+        "Barcelona",
+        "Seoul",
+        "Atlanta",
+        "Athens"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country won the first Rugby World Cup in 1987?",
+        "New Zealand",
+        "Australia",
+        "England",
+        "France"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country won the 1975 inaugural men's Cricket World Cup?",
+        "West Indies",
+        "Australia",
+        "England",
+        "Pakistan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which footballer was nicknamed the Black Panther and played for Portugal?",
+        "Eusébio",
+        "Luís Figo",
+        "Cristiano Ronaldo",
+        "Rui Costa"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country won the first women's FIFA World Cup in 1991?",
+        "United States",
+        "Norway",
+        "Germany",
+        "China"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which sport awards the Sudirman Cup?",
+        "Badminton",
+        "Table tennis",
+        "Squash",
+        "Volleyball"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country hosted the 1964 Summer Olympics?",
+        "Japan",
+        "Mexico",
+        "Italy",
+        "Australia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which chess champion was defeated by Deep Blue in a 1997 match?",
+        "Garry Kasparov",
+        "Anatoly Karpov",
+        "Bobby Fischer",
+        "Vladimir Kramnik"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country hosted the 1998 FIFA men's World Cup?",
+        "France",
+        "Italy",
+        "United States",
+        "Germany"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Indian athlete won the country's first individual Olympic gold medal?",
+        "Abhinav Bindra",
+        "Leander Paes",
+        "Rajyavardhan Singh Rathore",
+        "Sushil Kumar"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who was the first emperor of a unified China?",
+        "Qin Shi Huang",
+        "Kublai Khan",
+        "Emperor Wu of Han",
+        "Sun Yat-sen"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which ruler commissioned the construction of Fatehpur Sikri?",
+        "Akbar",
+        "Shah Jahan",
+        "Jahangir",
+        "Humayun"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which country was the first to grant women the vote in national parliamentary elections in 1893?",
+        "New Zealand",
+        "Australia",
+        "Finland",
+        "Norway"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which city hosted the 1955 Asian-African Conference?",
+        "Bandung",
+        "Jakarta",
+        "Cairo",
+        "New Delhi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which ancient civilisation used a writing system known as cuneiform?",
+        "Sumerians",
+        "Inca",
+        "Romans",
+        "Vikings"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which historical figure founded the city of Alexandria in Egypt?",
+        "Alexander the Great",
+        "Julius Caesar",
+        "Ptolemy I",
+        "Cleopatra VII"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Indian leader founded the Servants of India Society?",
+        "Gopal Krishna Gokhale",
+        "Bal Gangadhar Tilak",
+        "Dadabhai Naoroji",
+        "Lala Lajpat Rai"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which dynasty ruled England when Elizabeth I was queen?",
+        "Tudor",
+        "Stuart",
+        "Plantagenet",
+        "Hanover"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which agreement signed in 1992 created the European Union?",
+        "Treaty of Maastricht",
+        "Treaty of Rome",
+        "Treaty of Nice",
+        "Treaty of Lisbon"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which explorer's expedition was the first to circumnavigate the globe?",
+        "Ferdinand Magellan",
+        "Christopher Columbus",
+        "Vasco da Gama",
+        "James Cook"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which city was the seat of the ancient Vijayanagara Empire?",
+        "Hampi",
+        "Badami",
+        "Thanjavur",
+        "Madurai"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Who was the first Secretary-General of the United Nations?",
+        "Trygve Lie",
+        "Dag Hammarskjöld",
+        "U Thant",
+        "Kurt Waldheim"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country is home to the ancient ruins of Palmyra?",
+        "Syria",
+        "Jordan",
+        "Lebanon",
+        "Iraq"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which river meets the Saône in Lyon?",
+        "Rhône",
+        "Loire",
+        "Seine",
+        "Garonne"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which strait separates the islands of Java and Sumatra?",
+        "Sunda Strait",
+        "Malacca Strait",
+        "Lombok Strait",
+        "Makassar Strait"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country contains the city of Ohrid?",
+        "North Macedonia",
+        "Albania",
+        "Bulgaria",
+        "Greece"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which sea separates the Arabian Peninsula from northeastern Africa?",
+        "Red Sea",
+        "Arabian Sea",
+        "Mediterranean Sea",
+        "Caspian Sea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which capital city is located on the River Vltava?",
+        "Prague",
+        "Bratislava",
+        "Vienna",
+        "Warsaw"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which river forms the famous Victoria Falls?",
+        "Zambezi",
+        "Congo",
+        "Nile",
+        "Limpopo"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "geography"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Who wrote The Name of the Rose?",
+        "Umberto Eco",
+        "Italo Calvino",
+        "Gabriel García Márquez",
+        "José Saramago"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which artist painted The Night Watch?",
+        "Rembrandt",
+        "Johannes Vermeer",
+        "Peter Paul Rubens",
+        "Frans Hals"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Who wrote the epic poem Paradise Lost?",
+        "John Milton",
+        "Geoffrey Chaucer",
+        "William Blake",
+        "John Donne"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which composer wrote the opera The Barber of Seville?",
+        "Gioachino Rossini",
+        "Giuseppe Verdi",
+        "Giacomo Puccini",
+        "Vincenzo Bellini"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Who wrote The God of Small Things?",
+        "Arundhati Roy",
+        "Kiran Desai",
+        "Anita Desai",
+        "Jhumpa Lahiri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which artist painted The Garden of Earthly Delights?",
+        "Hieronymus Bosch",
+        "Pieter Bruegel the Elder",
+        "Albrecht Dürer",
+        "Jan van Eyck"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Who wrote the play Waiting for Godot?",
+        "Samuel Beckett",
+        "Harold Pinter",
+        "Eugène Ionesco",
+        "Bertolt Brecht"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which author wrote The Discovery of India?",
+        "Jawaharlal Nehru",
+        "Mahatma Gandhi",
+        "B. R. Ambedkar",
+        "Sardar Patel"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which composer wrote the ballet The Firebird?",
+        "Igor Stravinsky",
+        "Sergei Prokofiev",
+        "Dmitri Shostakovich",
+        "Pyotr Tchaikovsky"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which artist sculpted The Thinker?",
+        "Auguste Rodin",
+        "Camille Claudel",
+        "Constantin Brâncuși",
+        "Henry Moore"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which author wrote the novel Beloved?",
+        "Toni Morrison",
+        "Alice Walker",
+        "Maya Angelou",
+        "Zora Neale Hurston"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which poet wrote The Waste Land?",
+        "T. S. Eliot",
+        "Ezra Pound",
+        "W. B. Yeats",
+        "W. H. Auden"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "culture"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which city hosted the 1952 Summer Olympics?",
+        "Helsinki",
+        "Stockholm",
+        "Oslo",
+        "Copenhagen"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country won the UEFA Euro 2004 men's championship?",
+        "Greece",
+        "Portugal",
+        "Spain",
+        "Czech Republic"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country hosted the 1995 Rugby World Cup?",
+        "South Africa",
+        "Australia",
+        "New Zealand",
+        "England"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which sport awards the Uber Cup?",
+        "Badminton",
+        "Table tennis",
+        "Tennis",
+        "Squash"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country hosted the 1988 Summer Olympics?",
+        "South Korea",
+        "Japan",
+        "China",
+        "Australia"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which Indian chess player became the country's first grandmaster?",
+        "Viswanathan Anand",
+        "Koneru Humpy",
+        "Pentala Harikrishna",
+        "Vidit Gujrathi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which nation won the 1954 men's FIFA World Cup?",
+        "West Germany",
+        "Hungary",
+        "Brazil",
+        "Uruguay"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country won the 1996 men's Cricket World Cup?",
+        "Sri Lanka",
+        "Australia",
+        "India",
+        "Pakistan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "sports"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which treaty ended the Thirty Years' War in 1648?",
+        "Peace of Westphalia",
+        "Treaty of Utrecht",
+        "Treaty of Tordesillas",
+        "Treaty of Versailles"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which emperor established the Mughal Empire in India after the First Battle of Panipat?",
+        "Babur",
+        "Akbar",
+        "Humayun",
+        "Jahangir"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which city was formerly called Edo?",
+        "Tokyo",
+        "Kyoto",
+        "Osaka",
+        "Nagoya"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Who was the first woman to receive a Nobel Prize?",
+        "Marie Curie",
+        "Bertha von Suttner",
+        "Selma Lagerlöf",
+        "Jane Addams"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "The Pantheon in Rome was rebuilt in its present form during whose reign?",
+        "Hadrian",
+        "Augustus",
+        "Nero",
+        "Trajan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which civilisation developed the ancient city of Mohenjo-daro?",
+        "Indus Valley civilisation",
+        "Mesopotamian civilisation",
+        "Minoan civilisation",
+        "Egyptian civilisation"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which empire had a ruler named Mansa Musa?",
+        "Mali Empire",
+        "Songhai Empire",
+        "Ghana Empire",
+        "Benin Empire"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which Indian reformer founded the Brahmo Samaj?",
+        "Raja Ram Mohan Roy",
+        "Swami Dayananda Saraswati",
+        "Swami Vivekananda",
+        "Ishwar Chandra Vidyasagar"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country was formerly called Abyssinia?",
+        "Ethiopia",
+        "Eritrea",
+        "Somalia",
+        "Sudan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which conference in 1944 established the framework for the IMF and World Bank?",
+        "Bretton Woods Conference",
+        "Yalta Conference",
+        "Potsdam Conference",
+        "Bandung Conference"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which historical figure is associated with the Arthashastra?",
+        "Kautilya",
+        "Kalidasa",
+        "Banabhatta",
+        "Patanjali"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which ruler of the Delhi Sultanate transferred the capital to Daulatabad?",
+        "Muhammad bin Tughlaq",
+        "Alauddin Khalji",
+        "Iltutmish",
+        "Firoz Shah Tughlaq"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "history"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I have hands that never clap and a face that never smiles. What am I?",
+        "Clock",
+        "Mirror",
+        "Glove",
+        "Statue"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I hold a meal without eating it and sit flat on the table. What am I?",
+        "Plate",
+        "Cup",
+        "Spoon",
+        "Fork"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I travel from hand to hand and open a lock without speaking. What am I?",
+        "Key",
+        "Coin",
+        "Ticket",
+        "Letter"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "My teeth never bite, and I run through your hair. What am I?",
+        "Comb",
+        "Saw",
+        "Zipper",
+        "Fork"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I disappear as I help remove pencil mistakes. What am I?",
+        "Eraser",
+        "Ruler",
+        "Sharpener",
+        "Pen"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I open above your head when the clouds begin to cry. What am I?",
+        "Umbrella",
+        "Tent",
+        "Hat",
+        "Scarf"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I have pages and a spine but no bones. What am I?",
+        "Book",
+        "Notebook cover",
+        "Calendar",
+        "Clipboard"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I grow shorter every time I write on paper. What am I?",
+        "Pencil",
+        "Pen cap",
+        "Ruler",
+        "Paintbrush"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I let you look outside without opening a door. What am I?",
+        "Window",
+        "Mirror",
+        "Curtain",
+        "Clock"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I keep your food cool yet never eat a meal. What am I?",
+        "Refrigerator",
+        "Oven",
+        "Toaster",
+        "Kettle"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I follow your feet on sunny days but vanish in complete darkness. What am I?",
+        "Shadow",
+        "Footprint",
+        "Echo",
+        "Reflection"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I have a neck and a cap but no head. You can drink from me. What am I?",
+        "Bottle",
+        "Bowl",
+        "Plate",
+        "Straw"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I ring without wearing jewellery and let you talk to distant friends. What am I?",
+        "Telephone",
+        "Doorbell",
+        "Clock",
+        "Radio"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I have a tongue but never speak, and I am worn on your foot. What am I?",
+        "Shoe",
+        "Glove",
+        "Hat",
+        "Belt"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I show your face but never learn your name. What am I?",
+        "Mirror",
+        "Radio",
+        "Watch",
+        "Curtain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I get wetter as I make something dry. What am I?",
+        "Towel",
+        "Soap",
+        "Comb",
+        "Brush"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I can cross the world while stuck in the corner of an envelope. What am I?",
+        "Postage stamp",
+        "Address",
+        "Signature",
+        "Paper clip"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have a bed but do not sleep, and a mouth but do not eat. What am I?",
+        "River",
+        "Cave",
+        "Mountain",
+        "Forest"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have branches but neither leaves nor fruit; people come to me for accounts. What am I?",
+        "Bank",
+        "Library",
+        "Bakery",
+        "Station"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "The more sand falls through me, the less time I have left. What am I?",
+        "Hourglass",
+        "Compass",
+        "Thermometer",
+        "Barometer"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I can be broken without being touched, especially if someone fails to keep me. What am I?",
+        "Promise",
+        "Glass",
+        "Lock",
+        "Window"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I answer your voice with the same words, but never begin the conversation. What am I?",
+        "Echo",
+        "Shadow",
+        "Radio",
+        "Letter"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I run around a garden but never move an inch. What am I?",
+        "Fence",
+        "Gardener",
+        "Hose",
+        "Wheel"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I open my mouth when you pull two sides apart, and close it as they meet. You find me on a jacket. What am I?",
+        "Zipper",
+        "Button",
+        "Pocket",
+        "Sleeve"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have a single eye but need thread rather than sight. What am I?",
+        "Needle",
+        "Safety pin",
+        "Scissors",
+        "Button"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I am full of holes but can soak up water. What am I?",
+        "Sponge",
+        "Sieve",
+        "Net",
+        "Colander"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "You may catch me in winter, but you cannot throw me. What am I?",
+        "A cold",
+        "A ball",
+        "A scarf",
+        "A snowflake"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have a crown but no kingdom, and a rind with many little eyes. What am I?",
+        "Pineapple",
+        "Mango",
+        "Orange",
+        "Banana"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I always point north when left to settle, but I never go anywhere myself. What am I?",
+        "Compass needle",
+        "Clock hand",
+        "Wind vane",
+        "Ruler"
+      ],
+      "source": "",
+      "science": true,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have cities and roads yet no cars, no people and no buildings. What am I?",
+        "Map",
+        "Photograph",
+        "Diary",
+        "Newspaper"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have an endless appetite for fuel, but a bucket of water may put me out. What am I?",
+        "Fire",
+        "Wind",
+        "Snow",
+        "Sand"
+      ],
+      "source": "",
+      "science": true,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I can fill a room without taking up any floor space and disappear at the flip of a switch. What am I?",
+        "Light",
+        "Smoke",
+        "Furniture",
+        "Dust"
+      ],
+      "source": "",
+      "science": true,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country won the men's FIFA World Cup in 2026?",
+        "Spain",
+        "Argentina",
+        "France",
+        "Brazil"
+      ],
+      "source": "https://www.fifa.com/en/articles/final-tournament-standings",
+      "science": false,
+      "topic": "football2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which team finished runner-up at the men's FIFA World Cup in 2026?",
+        "Argentina",
+        "Spain",
+        "Germany",
+        "Portugal"
+      ],
+      "source": "https://www.fifa.com/en/articles/final-tournament-standings",
+      "science": false,
+      "topic": "football2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which month was the men's FIFA World Cup final played in 2026?",
+        "July",
+        "June",
+        "August",
+        "September"
+      ],
+      "source": "https://www.fifa.com/en/articles/final-tournament-standings",
+      "science": false,
+      "topic": "football2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who scored Spain's winning goal in the 2026 men's FIFA World Cup final?",
+        "Ferran Torres",
+        "Rodri",
+        "Lamine Yamal",
+        "Pedri"
+      ],
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+      "science": false,
+      "topic": "football2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Where was the final of the 2026 men's FIFA World Cup staged?",
+        "New York New Jersey Stadium",
+        "Estadio Azteca",
+        "SoFi Stadium",
+        "BC Place"
+      ],
+      "source": "https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/spain-argentina-final-report-highlights",
+      "science": false,
+      "topic": "football2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country won the 2026 men's T20 Cricket World Cup?",
+        "India",
+        "New Zealand",
+        "Australia",
+        "South Africa"
+      ],
+      "source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true",
+      "science": false,
+      "topic": "cricket2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which team faced India in the 2026 men's T20 World Cup final?",
+        "New Zealand",
+        "Australia",
+        "England",
+        "Pakistan"
+      ],
+      "source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true",
+      "science": false,
+      "topic": "cricket2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which city staged the 2026 men's T20 Cricket World Cup final?",
+        "Ahmedabad",
+        "Mumbai",
+        "Colombo",
+        "Kolkata"
+      ],
+      "source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true",
+      "science": false,
+      "topic": "cricket2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which Indian bowler took four wickets for 15 runs in the 2026 men's T20 World Cup final?",
+        "Jasprit Bumrah",
+        "Arshdeep Singh",
+        "Kuldeep Yadav",
+        "Hardik Pandya"
+      ],
+      "source": "https://www.icc-cricket.com/tournaments/mens-t20-world-cup-2026/news/live-india-new-zealand-chase-world-cup-glory?appview=true",
+      "science": false,
+      "topic": "cricket2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country hosted the 2026 Winter Olympics?",
+        "Italy",
+        "France",
+        "Canada",
+        "Switzerland"
+      ],
+      "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html",
+      "science": false,
+      "topic": "winter2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country topped the overall medal table at the 2026 Winter Olympics?",
+        "Norway",
+        "United States",
+        "Netherlands",
+        "Italy"
+      ],
+      "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html",
+      "science": false,
+      "topic": "winter2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which country did skier Lucas Pinheiro Braathen represent when he won a historic Winter Olympic medal in 2026?",
+        "Brazil",
+        "Norway",
+        "Argentina",
+        "Chile"
+      ],
+      "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html",
+      "science": false,
+      "topic": "winter2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which country placed second by total medals at the 2026 Winter Olympics?",
+        "United States",
+        "Italy",
+        "Germany",
+        "Netherlands"
+      ],
+      "source": "https://milanocortina2026.coni.it/en/italia-team/previous-olympic-games/olympic-games/gioco/61%3AMilano_Cortina_2026.html",
+      "science": false,
+      "topic": "winter2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country hosted the 2026 Asian Games?",
+        "Japan",
+        "China",
+        "South Korea",
+        "Thailand"
+      ],
+      "source": "https://timesofindia.indiatimes.com/sports/asian-games/medal-tally",
+      "science": false,
+      "topic": "asian2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country topped the medal table at the 2026 Asian Games?",
+        "China",
+        "Japan",
+        "South Korea",
+        "India"
+      ],
+      "source": "https://timesofindia.indiatimes.com/sports/asian-games/medal-tally",
+      "science": false,
+      "topic": "asian2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which edition of the Asian Games took place in Japan in 2026?",
+        "20th",
+        "18th",
+        "19th",
+        "21st"
+      ],
+      "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319703&lang=1&reg=3",
+      "science": false,
+      "topic": "asian2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which Japanese city co-hosted the 2026 Asian Games with Aichi Prefecture?",
+        "Nagoya",
+        "Osaka",
+        "Kyoto",
+        "Sapporo"
+      ],
+      "source": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2319703&lang=1&reg=3",
+      "science": false,
+      "topic": "asian2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the 2026 Commonwealth Games?",
+        "Glasgow",
+        "Birmingham",
+        "Gold Coast",
+        "Auckland"
+      ],
+      "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159409&id=159409&lang=1&reg=48",
+      "science": false,
+      "topic": "cwg2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which Indian weightlifter won India's first gold medal at the Glasgow 2026 Commonwealth Games?",
+        "Mirabai Chanu",
+        "Punam Yadav",
+        "Bindyarani Devi",
+        "Sanjita Chanu"
+      ],
+      "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159409&id=159409&lang=1&reg=48",
+      "science": false,
+      "topic": "cwg2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "In which month did the Glasgow 2026 Commonwealth Games begin?",
+        "July",
+        "May",
+        "June",
+        "August"
+      ],
+      "source": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159409&id=159409&lang=1&reg=48",
+      "science": false,
+      "topic": "cwg2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country adopted the euro as its currency in January 2026?",
+        "Bulgaria",
+        "Poland",
+        "Hungary",
+        "Romania"
+      ],
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+      "science": false,
+      "topic": "euro2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted Expo 2025 in Japan?",
+        "Osaka",
+        "Tokyo",
+        "Nagoya",
+        "Yokohama"
+      ],
+      "source": "https://www.expo2025.or.jp/en/overview/",
+      "science": false,
+      "topic": "expo2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "What number euro-area member did Bulgaria become in January 2026?",
+        "21st",
+        "19th",
+        "20th",
+        "22nd"
+      ],
+      "source": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.pr260101~c830245e42.en.html",
+      "science": false,
+      "topic": "euro2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "What was the name of Expo 2025 Osaka's official mascot?",
+        "MYAKU-MYAKU",
+        "Miraitowa",
+        "Someity",
+        "Kumamon"
+      ],
+      "source": "https://www.expo2025.or.jp/en/overview/Character/",
+      "science": false,
+      "topic": "expo2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country hosted the COP30 UN climate conference in 2025?",
+        "Brazil",
+        "France",
+        "Egypt",
+        "Azerbaijan"
+      ],
+      "source": "https://www.un.org/en/climatechange/cop30",
+      "science": false,
+      "topic": "cop30"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country hosted the COP31 UN climate conference in November 2026?",
+        "Türkiye",
+        "Brazil",
+        "Germany",
+        "Australia"
+      ],
+      "source": "https://www.un.org/en/node/238917",
+      "science": false,
+      "topic": "cop31"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country hosted the G7 summit in June 2026?",
+        "France",
+        "Canada",
+        "Italy",
+        "Germany"
+      ],
+      "source": "https://www.elysee.fr/en/emmanuel-macron/2026-g7-summit-in-evian",
+      "science": false,
+      "topic": "g7"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country held the G20 presidency in 2026?",
+        "United States",
+        "South Africa",
+        "Brazil",
+        "India"
+      ],
+      "source": "https://www.g20.utoronto.ca/index.htm",
+      "science": false,
+      "topic": "g20"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which Brazilian city hosted COP30 in November 2025?",
+        "Belém",
+        "Rio de Janeiro",
+        "Brasília",
+        "São Paulo"
+      ],
+      "source": "https://www.un.org/en/climatechange/cop30",
+      "science": false,
+      "topic": "cop30"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which city hosted the COP31 climate conference in November 2026?",
+        "Antalya",
+        "Istanbul",
+        "Ankara",
+        "Izmir"
+      ],
+      "source": "https://www.un.org/en/node/238917",
+      "science": false,
+      "topic": "cop31"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which French town hosted the G7 summit in June 2026?",
+        "Évian",
+        "Cannes",
+        "Nice",
+        "Bordeaux"
+      ],
+      "source": "https://www.elysee.fr/en/emmanuel-macron/2026-g7-summit-in-evian",
+      "science": false,
+      "topic": "g7"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the 2026 Eurovision Song Contest?",
+        "Vienna",
+        "Stockholm",
+        "Basel",
+        "Liverpool"
+      ],
+      "source": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/",
+      "science": false,
+      "topic": "eurovision"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which country won the 2026 Eurovision Song Contest?",
+        "Bulgaria",
+        "Austria",
+        "Israel",
+        "Romania"
+      ],
+      "source": "https://www.eurovision.com/eurovision-song-contest/vienna-2026/",
+      "science": false,
+      "topic": "eurovision"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which performer won the 2026 Eurovision Song Contest?",
+        "DARA",
+        "JJ",
+        "Noam Bettan",
+        "Alexander Rybak"
+      ],
+      "source": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+      "science": false,
+      "topic": "eurovision"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which song won the 2026 Eurovision Song Contest?",
+        "Bangaranga",
+        "Michelle",
+        "Choke Me",
+        "Wasted Love"
+      ],
+      "source": "https://www.eurovision.com/stories/dara-wins-the-eurovision-song-contest-2026-for-bulgaria/",
+      "science": false,
+      "topic": "eurovision"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the World Health Assembly in May 2026?",
+        "Geneva",
+        "Paris",
+        "Rome",
+        "Brussels"
+      ],
+      "source": "https://www.who.int/news/item/18-05-2026-world-health-assembly-opens-in-geneva--switzerland",
+      "science": false,
+      "topic": "wha"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which novel won the 2026 Booker Prize?",
+        "The End of Everything",
+        "Taiwan Travelogue",
+        "Flesh",
+        "Orbital"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/the-end-of-everything-by-m-john-harrison-wins-the-booker-prize-2026",
+      "science": false,
+      "topic": "booker2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who won the 2026 Booker Prize?",
+        "M. John Harrison",
+        "David Szalay",
+        "Samantha Harvey",
+        "Paul Lynch"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/the-end-of-everything-by-m-john-harrison-wins-the-booker-prize-2026",
+      "science": false,
+      "topic": "booker2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which novel won the 2026 International Booker Prize?",
+        "Taiwan Travelogue",
+        "Heart Lamp",
+        "Kairos",
+        "Time Shelter"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the",
+      "science": false,
+      "topic": "ibooker2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who translated the 2026 International Booker Prize winner Taiwan Travelogue into English?",
+        "Lin King",
+        "Jennifer Croft",
+        "Michael Hofmann",
+        "Angela Rodel"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/taiwan-travelogue-by-yang-shuang-zi-translated-by-lin-king-wins-the",
+      "science": false,
+      "topic": "ibooker2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which space agency led the Artemis II crewed lunar mission in 2026?",
+        "NASA",
+        "ESA",
+        "ISRO",
+        "JAXA"
+      ],
+      "source": "https://www.nasa.gov/mission/artemis-ii/",
+      "science": true,
+      "topic": "artemis"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which celestial body did the Artemis II astronauts fly around in 2026?",
+        "Moon",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "source": "https://www.nasa.gov/mission/artemis-ii/",
+      "science": true,
+      "topic": "artemis"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "What was the name of the spacecraft used by the Artemis II crew in 2026?",
+        "Orion",
+        "Dragon",
+        "Soyuz",
+        "Starliner"
+      ],
+      "source": "https://www.nasa.gov/mission/artemis-ii/",
+      "science": true,
+      "topic": "artemis"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which country was represented by astronaut Jeremy Hansen on Artemis II?",
+        "Canada",
+        "Australia",
+        "United Kingdom",
+        "Germany"
+      ],
+      "source": "https://www.nasa.gov/mission/artemis-ii/",
+      "science": true,
+      "topic": "artemis"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "In which ocean did the Artemis II crew splash down in April 2026?",
+        "Pacific Ocean",
+        "Atlantic Ocean",
+        "Indian Ocean",
+        "Arctic Ocean"
+      ],
+      "source": "https://www.nasa.gov/mission/artemis-ii/",
+      "science": true,
+      "topic": "artemis"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which country hosted the July 2026 UNESCO World Heritage Committee session in Busan?",
+        "South Korea",
+        "Japan",
+        "China",
+        "Thailand"
+      ],
+      "source": "https://www.unesco.org/en/articles/unesco-world-heritage-25-new-sites-inscribed?hub=761",
+      "science": false,
+      "topic": "unesco2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the World Economic Forum annual meeting in January 2026?",
+        "Davos",
+        "Geneva",
+        "Zurich",
+        "Basel"
+      ],
+      "source": "https://www.un.org/en/academic-impact/2026-calendar-selected-united-nations-events",
+      "science": false,
+      "topic": "un2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the UN General Assembly high-level week in September 2026?",
+        "New York",
+        "Geneva",
+        "Vienna",
+        "Paris"
+      ],
+      "source": "https://www.un.org/en/academic-impact/2026-calendar-selected-united-nations-events",
+      "science": false,
+      "topic": "un2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which nation won the 2025 ICC Women's Cricket World Cup?",
+        "India",
+        "Australia",
+        "England",
+        "South Africa"
+      ],
+      "source": "https://www.icc-cricket.com/news/india-clinch-historic-first-icc-women-s-cricket-world-cup-title",
+      "science": false,
+      "topic": "wcricket2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which nation finished runner-up at the 2025 ICC Women's Cricket World Cup?",
+        "South Africa",
+        "England",
+        "Australia",
+        "New Zealand"
+      ],
+      "source": "https://www.icc-cricket.com/news/india-clinch-historic-first-icc-women-s-cricket-world-cup-title",
+      "science": false,
+      "topic": "wcricket2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which player broke the single-tournament runs record during the 2025 Women's Cricket World Cup?",
+        "Laura Wolvaardt",
+        "Smriti Mandhana",
+        "Alyssa Healy",
+        "Nat Sciver-Brunt"
+      ],
+      "source": "https://www.icc-cricket.com/news/india-clinch-historic-first-icc-women-s-cricket-world-cup-title",
+      "science": false,
+      "topic": "wcricket2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which club won the 2025 FIFA Club World Cup?",
+        "Chelsea",
+        "Paris Saint-Germain",
+        "Real Madrid",
+        "Manchester City"
+      ],
+      "source": "https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/knockout-stage-bracket-play-offs-match-schedule",
+      "science": false,
+      "topic": "club2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which club faced Chelsea in the 2025 FIFA Club World Cup final?",
+        "Paris Saint-Germain",
+        "Inter Milan",
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "source": "https://www.fifa.com/en/tournaments/mens/club-world-cup/usa-2025/articles/knockout-stage-bracket-play-offs-match-schedule",
+      "science": false,
+      "topic": "club2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who received the Golden Ball award at the 2025 FIFA Club World Cup?",
+        "Cole Palmer",
+        "Désiré Doué",
+        "Gonzalo García",
+        "Kylian Mbappé"
+      ],
+      "source": "https://www.fifa.com/en/news/articles/tournaments-review-2025",
+      "science": false,
+      "topic": "club2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which film won Best Picture at the Academy Awards in 2025?",
+        "Anora",
+        "The Brutalist",
+        "Conclave",
+        "Wicked"
+      ],
+      "source": "https://www.oscars.org/oscars/ceremonies/2025",
+      "science": false,
+      "topic": "oscars2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which film won Best Picture at the Academy Awards in 2026?",
+        "One Battle After Another",
+        "Anora",
+        "The Brutalist",
+        "Conclave"
+      ],
+      "source": "https://www.oscars.org/oscars/ceremonies/2026",
+      "science": false,
+      "topic": "oscars2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who won the Best Actor Oscar in 2025?",
+        "Adrien Brody",
+        "Timothée Chalamet",
+        "Ralph Fiennes",
+        "Colman Domingo"
+      ],
+      "source": "https://www.oscars.org/oscars/ceremonies/2025",
+      "science": false,
+      "topic": "oscars2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who won the Best Actress Oscar in 2025?",
+        "Mikey Madison",
+        "Demi Moore",
+        "Cynthia Erivo",
+        "Karla Sofía Gascón"
+      ],
+      "source": "https://www.oscars.org/oscars/ceremonies/2025",
+      "science": false,
+      "topic": "oscars2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which actress received an acting Oscar at the 2026 Academy Awards?",
+        "Jessie Buckley",
+        "Mikey Madison",
+        "Emma Stone",
+        "Michelle Yeoh"
+      ],
+      "source": "https://www.oscars.org/oscars/ceremonies/2026",
+      "science": false,
+      "topic": "oscars2026"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which novel won the 2025 Booker Prize?",
+        "Flesh",
+        "Orbital",
+        "The Seven Moons of Maali Almeida",
+        "Prophet Song"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/flesh-by-david-szalay-wins-the-booker-prize-2025",
+      "science": false,
+      "topic": "booker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who wrote the 2025 Booker Prize-winning novel Flesh?",
+        "David Szalay",
+        "Paul Lynch",
+        "Samantha Harvey",
+        "Douglas Stuart"
+      ],
+      "source": "https://thebookerprizes.com/media-centre/press-releases/flesh-by-david-szalay-wins-the-booker-prize-2025",
+      "science": false,
+      "topic": "booker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which Indian short-story collection won the 2025 International Booker Prize?",
+        "Heart Lamp",
+        "The God of Small Things",
+        "The Guide",
+        "A Fine Balance"
+      ],
+      "source": "https://thebookerprizes.com/the-booker-library/prize-years/international/2025",
+      "science": false,
+      "topic": "ibooker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which language was Heart Lamp originally written in?",
+        "Kannada",
+        "Tamil",
+        "Telugu",
+        "Malayalam"
+      ],
+      "source": "https://thebookerprizes.com/the-booker-library/prize-years/international/2025",
+      "science": false,
+      "topic": "ibooker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who wrote Heart Lamp, the 2025 International Booker Prize winner?",
+        "Banu Mushtaq",
+        "Anita Desai",
+        "Kiran Desai",
+        "Arundhati Roy"
+      ],
+      "source": "https://thebookerprizes.com/the-booker-library/prize-years/international/2025",
+      "science": false,
+      "topic": "ibooker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Who translated Heart Lamp into English?",
+        "Deepa Bhasthi",
+        "Daisy Rockwell",
+        "Arunava Sinha",
+        "Anita Nair"
+      ],
+      "source": "https://thebookerprizes.com/the-booker-library/prize-years/international/2025",
+      "science": false,
+      "topic": "ibooker2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which city hosted the 2025 UN Ocean Conference?",
+        "Nice",
+        "Lisbon",
+        "Brest",
+        "Marseille"
+      ],
+      "source": "https://sdgs.un.org/topics/oceans-and-seas",
+      "science": false,
+      "topic": "ocean2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which country co-hosted the 2025 UN Ocean Conference with France?",
+        "Costa Rica",
+        "Portugal",
+        "Chile",
+        "Japan"
+      ],
+      "source": "https://sdgs.un.org/topics/oceans-and-seas",
+      "science": false,
+      "topic": "ocean2025"
+    },
+    {
+      "category": "Current affairs",
+      "level": 2,
+      "row": [
+        "Which celestial body did the Blue Ghost spacecraft land on in March 2025?",
+        "Moon",
+        "Mars",
+        "Venus",
+        "Mercury"
+      ],
+      "source": "https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/",
+      "science": true,
+      "topic": "blueghost"
+    },
+    {
+      "category": "Current affairs",
+      "level": 4,
+      "row": [
+        "Which company built the Blue Ghost lunar lander that landed in March 2025?",
+        "Firefly Aerospace",
+        "SpaceX",
+        "Blue Origin",
+        "Rocket Lab"
+      ],
+      "source": "https://www.nasa.gov/news-release/touchdown-carrying-nasa-science-fireflys-blue-ghost-lands-on-moon/",
+      "science": true,
+      "topic": "blueghost"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "What do the letters WWW stand for in a website address?",
+        "World Wide Web",
+        "World Web Window",
+        "Wide World Wireless",
+        "Web World Work"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which tool is used to measure temperature?",
+        "Thermometer",
+        "Barometer",
+        "Speedometer",
+        "Compass"
+      ],
+      "source": "",
+      "science": true,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which organisation is responsible for issuing Indian banknotes except the one-rupee note?",
+        "Reserve Bank of India",
+        "State Bank of India",
+        "SEBI",
+        "NITI Aayog"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which language is primarily spoken in Brazil?",
+        "Portuguese",
+        "Spanish",
+        "French",
+        "Italian"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which device is commonly used to scan a product barcode at a checkout?",
+        "Barcode reader",
+        "Projector",
+        "Printer",
+        "Router"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which document identifies a person for international travel?",
+        "Passport",
+        "Library card",
+        "School report",
+        "Railway ticket"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which word describes a book about someone's life written by another person?",
+        "Biography",
+        "Autobiography",
+        "Dictionary",
+        "Atlas"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which term is used for a story told through a series of drawn panels?",
+        "Comic",
+        "Atlas",
+        "Almanac",
+        "Index"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "What is the name of India's national calendar month that begins around March 22?",
+        "Chaitra",
+        "Kartika",
+        "Ashadha",
+        "Magha"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 1,
+      "row": [
+        "Which language is most commonly associated with the greeting Bonjour?",
+        "French",
+        "German",
+        "Italian",
+        "Spanish"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What does ATM stand for?",
+        "Automated Teller Machine",
+        "Automatic Transfer Mode",
+        "Account Transaction Monitor",
+        "Advanced Ticket Machine"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which term describes a word with the opposite meaning to another word?",
+        "Antonym",
+        "Synonym",
+        "Homonym",
+        "Acronym"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which international organisation is abbreviated as UNICEF?",
+        "United Nations Children's Fund",
+        "United Nations Cultural Fund",
+        "International Monetary Fund",
+        "World Food Programme"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which international organisation has a red cross as one of its recognised humanitarian emblems?",
+        "International Red Cross and Red Crescent Movement",
+        "UNESCO",
+        "International Olympic Committee",
+        "World Trade Organization"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which word describes a book of maps?",
+        "Atlas",
+        "Dictionary",
+        "Thesaurus",
+        "Anthology"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which dance is commonly performed at Punjabi harvest celebrations?",
+        "Bhangra",
+        "Garba",
+        "Kathakali",
+        "Odissi"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which Indian state is associated with the classical dance Bharatanatyam?",
+        "Tamil Nadu",
+        "Kerala",
+        "Odisha",
+        "Assam"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which festival is associated with the traditional pookalam flower arrangements?",
+        "Onam",
+        "Pongal",
+        "Baisakhi",
+        "Lohri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which country's traditional food includes kimchi?",
+        "South Korea",
+        "Japan",
+        "China",
+        "Vietnam"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which cuisine is associated with the dish paella?",
+        "Spanish",
+        "Italian",
+        "Greek",
+        "French"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which bread is traditionally baked in a tandoor?",
+        "Naan",
+        "Pita",
+        "Focaccia",
+        "Baguette"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which musical instrument is commonly used in Scottish pipe bands?",
+        "Bagpipes",
+        "Trumpet",
+        "Accordion",
+        "Harmonica"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which traditional Indian art uses patterns made on the floor with coloured powders?",
+        "Rangoli",
+        "Madhubani",
+        "Warli",
+        "Pattachitra"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "What is the name of the upper house of India's Parliament?",
+        "Rajya Sabha",
+        "Lok Sabha",
+        "Vidhan Sabha",
+        "Gram Sabha"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 2,
+      "row": [
+        "Which abbreviation refers to a portable document format?",
+        "PDF",
+        "PNG",
+        "MP3",
+        "CSV"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which UN organisation is concerned with education, science and culture?",
+        "UNESCO",
+        "UNICEF",
+        "WHO",
+        "ILO"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which city is the headquarters of the International Olympic Committee?",
+        "Lausanne",
+        "Geneva",
+        "Zurich",
+        "Bern"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which city hosts the headquarters of the International Court of Justice?",
+        "The Hague",
+        "Brussels",
+        "Geneva",
+        "Vienna"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which institution regulates the securities market in India?",
+        "SEBI",
+        "RBI",
+        "NABARD",
+        "IRDAI"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which international body is responsible for coordinating global public health?",
+        "WHO",
+        "UNESCO",
+        "WTO",
+        "ILO"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "What is the term for a list of books and sources cited in a publication?",
+        "Bibliography",
+        "Glossary",
+        "Index",
+        "Preface"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "What type of poem traditionally has three lines in the Japanese form?",
+        "Haiku",
+        "Sonnet",
+        "Ballad",
+        "Ode"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "What is the term for a word formed from the initial letters of a phrase, pronounced as a word?",
+        "Acronym",
+        "Palindrome",
+        "Antonym",
+        "Anagram"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which cuisine features the dish hummus?",
+        "Middle Eastern",
+        "Scandinavian",
+        "Caribbean",
+        "Japanese"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which language is associated with the medieval literary work The Divine Comedy?",
+        "Italian",
+        "French",
+        "Spanish",
+        "German"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which language family includes Hindi and Bengali?",
+        "Indo-European",
+        "Dravidian",
+        "Uralic",
+        "Sino-Tibetan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which script is used to write modern Punjabi in Indian Punjab?",
+        "Gurmukhi",
+        "Devanagari",
+        "Bengali",
+        "Tamil"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which traditional Japanese theatre is associated with elaborate makeup and costumes?",
+        "Kabuki",
+        "Flamenco",
+        "Kathak",
+        "Commedia dell'arte"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which international organisation deals with rules of trade between nations?",
+        "WTO",
+        "WHO",
+        "UNICEF",
+        "UNESCO"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 3,
+      "row": [
+        "Which Indian state is known for the Madhubani painting tradition?",
+        "Bihar",
+        "Rajasthan",
+        "Kerala",
+        "Odisha"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Where is the headquarters of the International Labour Organization?",
+        "Geneva",
+        "Rome",
+        "Vienna",
+        "Paris"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which United Nations agency has its headquarters in Rome and focuses on food and agriculture?",
+        "FAO",
+        "UNESCO",
+        "UNICEF",
+        "UNHCR"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which city is home to the headquarters of Interpol?",
+        "Lyon",
+        "Paris",
+        "Brussels",
+        "The Hague"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Indian constitutional body conducts elections to Parliament?",
+        "Election Commission of India",
+        "Union Public Service Commission",
+        "Finance Commission",
+        "NITI Aayog"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which language is the main source of the English word karaoke?",
+        "Japanese",
+        "Korean",
+        "Mandarin",
+        "Thai"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Indian traditional painting style is named after a tribal community of Maharashtra?",
+        "Warli",
+        "Madhubani",
+        "Kalamkari",
+        "Pattachitra"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which term refers to the art of decorative handwriting?",
+        "Calligraphy",
+        "Cartography",
+        "Typography",
+        "Choreography"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which organisation is associated with the international postal system?",
+        "Universal Postal Union",
+        "International Maritime Organization",
+        "World Trade Organization",
+        "International Telecommunication Union"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which Indian classical music tradition is predominant in southern India?",
+        "Carnatic",
+        "Hindustani",
+        "Ghazal",
+        "Qawwali"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which language is the source of the word algebra through its historical mathematical literature?",
+        "Arabic",
+        "Latin",
+        "Greek",
+        "French"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 4,
+      "row": [
+        "Which international organisation uses the abbreviation IAEA?",
+        "International Atomic Energy Agency",
+        "International Air Transport Association",
+        "International Energy Agency",
+        "International Labour Organization"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which city houses the headquarters of the International Maritime Organization?",
+        "London",
+        "Geneva",
+        "Paris",
+        "Brussels"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which city hosts the headquarters of the Organisation for Economic Co-operation and Development?",
+        "Paris",
+        "Brussels",
+        "Geneva",
+        "Berlin"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which Indian language was the original language of the Tirukkural?",
+        "Tamil",
+        "Kannada",
+        "Sanskrit",
+        "Telugu"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which country is associated with the traditional string instrument called the koto?",
+        "Japan",
+        "China",
+        "India",
+        "Korea"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which traditional Italian musical term means gradually becoming louder?",
+        "Crescendo",
+        "Diminuendo",
+        "Adagio",
+        "Staccato"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which literary term describes the repetition of initial consonant sounds in nearby words?",
+        "Alliteration",
+        "Assonance",
+        "Hyperbole",
+        "Metaphor"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which Indian festival is associated with the boat race known as Vallam Kali?",
+        "Onam",
+        "Pongal",
+        "Bihu",
+        "Lohri"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which city is home to the Uffizi Gallery?",
+        "Florence",
+        "Rome",
+        "Venice",
+        "Milan"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "Which Indian classical dance form originated in the state now called Andhra Pradesh?",
+        "Kuchipudi",
+        "Kathakali",
+        "Odissi",
+        "Sattriya"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "GK",
+      "level": 5,
+      "row": [
+        "What is the term for a literary work that imitates another work for comic effect?",
+        "Parody",
+        "Elegy",
+        "Memoir",
+        "Allegory"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "everyday"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I hang on the wall and show the days and months. What am I?",
+        "Calendar",
+        "Mirror",
+        "Painting",
+        "Clock"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I keep coins together without being a bank. I fit into a pocket. What am I?",
+        "Wallet",
+        "Suitcase",
+        "Bookshelf",
+        "Basket"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I sit at your desk with keys but unlock no doors, and help you type. What am I?",
+        "Keyboard",
+        "Mouse",
+        "Monitor",
+        "Printer"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 1,
+      "row": [
+        "I have a handle and sweep the floor but never walk around the room. What am I?",
+        "Broom",
+        "Chair",
+        "Bucket",
+        "Curtain"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I am a silent guard between two pages, keeping your place until you return. What am I?",
+        "Bookmark",
+        "Book cover",
+        "Index",
+        "Title page"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "You see me in a lake, but if you reach for me, all you touch is water. What am I?",
+        "Reflection",
+        "Footprint",
+        "Shadow",
+        "Echo"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I join sheets of paper using a little metal bridge. What am I?",
+        "Stapler",
+        "Hole punch",
+        "Scissors",
+        "Ruler"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I swallow a letter through a narrow slot, then wait for someone to collect it. What am I?",
+        "Postbox",
+        "Envelope",
+        "Printer",
+        "Folder"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I open like a book, but inside there is a screen and a keyboard. What am I?",
+        "Laptop",
+        "Tablet",
+        "Television",
+        "Desktop monitor"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I hold a door open without hands and sit quietly on the floor. What am I?",
+        "Doorstop",
+        "Doorknob",
+        "Hinge",
+        "Lock"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    },
+    {
+      "category": "Riddle",
+      "level": 3,
+      "row": [
+        "I have four wheels and help carry shopping, yet I have no engine. What am I?",
+        "Shopping trolley",
+        "Bus",
+        "Car",
+        "Motorcycle"
+      ],
+      "source": "",
+      "science": false,
+      "topic": "Riddle"
+    }
+  ],
+  "sets": [
+    [
+      235,
+      42,
+      9,
+      77,
+      318,
+      348,
+      115,
+      258,
+      107,
+      162,
+      332,
+      382,
+      217,
+      228,
+      198
+    ],
+    [
+      398,
+      27,
+      2,
+      350,
+      292,
+      61,
+      139,
+      263,
+      131,
+      164,
+      319,
+      152,
+      225,
+      386,
+      220
+    ],
+    [
+      399,
+      7,
+      342,
+      66,
+      291,
+      84,
+      141,
+      404,
+      361,
+      184,
+      281,
+      174,
+      212,
+      200,
+      202
+    ],
+    [
+      396,
+      22,
+      13,
+      358,
+      271,
+      92,
+      113,
+      251,
+      363,
+      159,
+      323,
+      194,
+      214,
+      211,
+      393
+    ],
+    [
+      239,
+      31,
+      45,
+      83,
+      272,
+      347,
+      108,
+      403,
+      123,
+      160,
+      328,
+      377,
+      223,
+      219,
+      392
+    ],
+    [
+      244,
+      344,
+      36,
+      75,
+      279,
+      52,
+      142,
+      406,
+      368,
+      180,
+      330,
+      187,
+      207,
+      195,
+      233
+    ],
+    [
+      242,
+      341,
+      3,
+      87,
+      306,
+      69,
+      125,
+      402,
+      360,
+      167,
+      277,
+      153,
+      232,
+      221,
+      226
+    ],
+    [
+      238,
+      29,
+      4,
+      95,
+      314,
+      356,
+      128,
+      260,
+      135,
+      189,
+      294,
+      383,
+      209,
+      201,
+      197
+    ],
+    [
+      243,
+      24,
+      14,
+      353,
+      275,
+      68,
+      145,
+      261,
+      114,
+      178,
+      289,
+      378,
+      222,
+      196,
+      199
+    ],
+    [
+      241,
+      43,
+      34,
+      354,
+      321,
+      60,
+      127,
+      249,
+      98,
+      183,
+      302,
+      165,
+      387,
+      215,
+      213
+    ],
+    [
+      237,
+      46,
+      1,
+      63,
+      298,
+      357,
+      133,
+      264,
+      365,
+      193,
+      288,
+      169,
+      216,
+      196,
+      224
+    ],
+    [
+      234,
+      335,
+      20,
+      62,
+      313,
+      54,
+      147,
+      401,
+      126,
+      154,
+      296,
+      379,
+      206,
+      231,
+      394
+    ],
+    [
+      247,
+      23,
+      8,
+      349,
+      286,
+      90,
+      112,
+      253,
+      138,
+      155,
+      334,
+      172,
+      390,
+      218,
+      210
+    ],
+    [
+      245,
+      16,
+      41,
+      72,
+      327,
+      352,
+      111,
+      405,
+      109,
+      185,
+      304,
+      384,
+      208,
+      218,
+      229
+    ],
+    [
+      240,
+      33,
+      26,
+      86,
+      293,
+      57,
+      362,
+      250,
+      140,
+      168,
+      329,
+      150,
+      395,
+      221,
+      389
+    ],
+    [
+      236,
+      21,
+      30,
+      89,
+      317,
+      59,
+      374,
+      262,
+      116,
+      188,
+      270,
+      380,
+      220,
+      199,
+      391
+    ],
+    [
+      248,
+      40,
+      337,
+      74,
+      301,
+      58,
+      119,
+      259,
+      136,
+      161,
+      299,
+      190,
+      388,
+      198,
+      230
+    ],
+    [
+      397,
+      336,
+      25,
+      55,
+      268,
+      73,
+      143,
+      400,
+      118,
+      179,
+      324,
+      385,
+      227,
+      201,
+      203
+    ],
+    [
+      246,
+      39,
+      12,
+      345,
+      266,
+      78,
+      122,
+      256,
+      364,
+      181,
+      326,
+      192,
+      204,
+      197,
+      205
+    ],
+    [
+      240,
+      5,
+      35,
+      97,
+      297,
+      81,
+      367,
+      255,
+      372,
+      151,
+      308,
+      173,
+      207,
+      228,
+      203
+    ],
+    [
+      239,
+      44,
+      28,
+      85,
+      331,
+      51,
+      373,
+      252,
+      130,
+      157,
+      325,
+      375,
+      205,
+      222,
+      213
+    ],
+    [
+      242,
+      37,
+      338,
+      88,
+      283,
+      48,
+      129,
+      254,
+      366,
+      170,
+      316,
+      156,
+      232,
+      219,
+      225
+    ],
+    [
+      248,
+      10,
+      339,
+      96,
+      276,
+      82,
+      124,
+      265,
+      148,
+      166,
+      269,
+      182,
+      388,
+      200,
+      226
+    ],
+    [
+      243,
+      0,
+      19,
+      351,
+      267,
+      64,
+      146,
+      257,
+      120,
+      177,
+      322,
+      191,
+      391,
+      195,
+      233
+    ],
+    [
+      238,
+      38,
+      17,
+      91,
+      312,
+      47,
+      371,
+      252,
+      137,
+      171,
+      311,
+      176,
+      395,
+      201,
+      394
+    ],
+    [
+      246,
+      11,
+      340,
+      76,
+      280,
+      67,
+      144,
+      259,
+      102,
+      163,
+      303,
+      186,
+      214,
+      387,
+      211
+    ],
+    [
+      247,
+      32,
+      343,
+      53,
+      315,
+      94,
+      132,
+      406,
+      106,
+      376,
+      300,
+      175,
+      230,
+      204,
+      223
+    ],
+    [
+      235,
+      15,
+      18,
+      65,
+      307,
+      346,
+      137,
+      255,
+      105,
+      381,
+      274,
+      175,
+      227,
+      209,
+      210
+    ],
+    [
+      245,
+      6,
+      44,
+      70,
+      333,
+      355,
+      134,
+      403,
+      101,
+      375,
+      285,
+      187,
+      216,
+      202,
+      206
+    ],
+    [
+      244,
+      17,
+      11,
+      93,
+      320,
+      359,
+      121,
+      254,
+      369,
+      158,
+      273,
+      181,
+      231,
+      208,
+      389
+    ],
+    [
+      241,
+      41,
+      28,
+      49,
+      284,
+      79,
+      370,
+      265,
+      100,
+      188,
+      295,
+      381,
+      217,
+      212,
+      393
+    ],
+    [
+      237,
+      3,
+      30,
+      80,
+      287,
+      356,
+      145,
+      263,
+      103,
+      189,
+      282,
+      378,
+      215,
+      205,
+      390
+    ],
+    [
+      236,
+      45,
+      341,
+      56,
+      290,
+      71,
+      130,
+      250,
+      104,
+      173,
+      310,
+      165,
+      224,
+      392,
+      229
+    ],
+    [
+      397,
+      339,
+      43,
+      50,
+      279,
+      84,
+      117,
+      249,
+      99,
+      377,
+      309,
+      182,
+      230,
+      204,
+      386
+    ],
+    [
+      396,
+      18,
+      15,
+      73,
+      268,
+      358,
+      143,
+      260,
+      110,
+      191,
+      305,
+      178,
+      210,
+      391,
+      389
+    ],
+    [
+      398,
+      338,
+      38,
+      90,
+      275,
+      80,
+      101,
+      402,
+      361,
+      149,
+      332,
+      164,
+      228,
+      221,
+      217
+    ],
+    [
+      399,
+      31,
+      27,
+      91,
+      266,
+      354,
+      98,
+      253,
+      128,
+      158,
+      278,
+      167,
+      223,
+      388,
+      227
+    ],
+    [
+      234,
+      24,
+      35,
+      89,
+      301,
+      345,
+      109,
+      256,
+      99,
+      185,
+      285,
+      382,
+      215,
+      209,
+      390
+    ],
+    [
+      236,
+      29,
+      25,
+      55,
+      313,
+      348,
+      141,
+      405,
+      127,
+      166,
+      325,
+      184,
+      197,
+      395,
+      213
+    ],
+    [
+      239,
+      46,
+      7,
+      69,
+      312,
+      75,
+      364,
+      264,
+      138,
+      159,
+      273,
+      383,
+      218,
+      211,
+      196
+    ],
+    [
+      397,
+      343,
+      42,
+      58,
+      286,
+      63,
+      135,
+      261,
+      373,
+      157,
+      308,
+      194,
+      203,
+      214,
+      207
+    ],
+    [
+      396,
+      344,
+      1,
+      86,
+      271,
+      67,
+      129,
+      400,
+      106,
+      162,
+      303,
+      193,
+      219,
+      386,
+      387
+    ],
+    [
+      242,
+      340,
+      9,
+      97,
+      267,
+      64,
+      133,
+      404,
+      105,
+      190,
+      302,
+      385,
+      212,
+      216,
+      226
+    ],
+    [
+      234,
+      0,
+      16,
+      96,
+      306,
+      70,
+      367,
+      257,
+      144,
+      161,
+      322,
+      149,
+      392,
+      220,
+      394
+    ],
+    [
+      240,
+      33,
+      6,
+      74,
+      314,
+      95,
+      360,
+      262,
+      366,
+      170,
+      324,
+      183,
+      198,
+      219,
+      202
+    ],
+    [
+      244,
+      40,
+      37,
+      347,
+      272,
+      60,
+      126,
+      251,
+      112,
+      160,
+      282,
+      376,
+      232,
+      221,
+      225
+    ],
+    [
+      399,
+      32,
+      22,
+      49,
+      331,
+      346,
+      146,
+      401,
+      119,
+      177,
+      309,
+      380,
+      233,
+      195,
+      208
+    ],
+    [
+      237,
+      342,
+      21,
+      56,
+      333,
+      61,
+      147,
+      258,
+      107,
+      192,
+      295,
+      180,
+      206,
+      393,
+      229
+    ],
+    [
+      398,
+      23,
+      336,
+      65,
+      290,
+      59,
+      148,
+      404,
+      122,
+      174,
+      330,
+      152,
+      222,
+      390,
+      231
+    ],
+    [
+      246,
+      36,
+      19,
+      94,
+      287,
+      352,
+      103,
+      259,
+      370,
+      156,
+      323,
+      186,
+      208,
+      216,
+      200
+    ],
+    [
+      248,
+      13,
+      337,
+      87,
+      317,
+      72,
+      131,
+      250,
+      134,
+      155,
+      310,
+      379,
+      224,
+      202,
+      199
+    ],
+    [
+      241,
+      14,
+      39,
+      355,
+      318,
+      83,
+      124,
+      254,
+      374,
+      172,
+      269,
+      176,
+      232,
+      198,
+      213
+    ],
+    [
+      247,
+      4,
+      34,
+      79,
+      292,
+      350,
+      142,
+      406,
+      368,
+      171,
+      289,
+      151,
+      222,
+      217,
+      201
+    ],
+    [
+      235,
+      335,
+      8,
+      66,
+      297,
+      82,
+      140,
+      261,
+      372,
+      163,
+      281,
+      154,
+      223,
+      218,
+      210
+    ],
+    [
+      243,
+      20,
+      12,
+      353,
+      280,
+      71,
+      139,
+      255,
+      118,
+      150,
+      326,
+      384,
+      214,
+      226,
+      387
+    ],
+    [
+      238,
+      2,
+      26,
+      357,
+      298,
+      88,
+      115,
+      249,
+      116,
+      153,
+      288,
+      179,
+      391,
+      228,
+      215
+    ],
+    [
+      245,
+      5,
+      20,
+      92,
+      320,
+      359,
+      123,
+      264,
+      111,
+      169,
+      270,
+      380,
+      230,
+      220,
+      227
+    ],
+    [
+      245,
+      10,
+      339,
+      78,
+      307,
+      62,
+      137,
+      260,
+      136,
+      168,
+      329,
+      184,
+      394,
+      195,
+      392
+    ],
+    [
+      243,
+      9,
+      35,
+      349,
+      327,
+      76,
+      142,
+      400,
+      102,
+      165,
+      319,
+      174,
+      224,
+      388,
+      206
+    ],
+    [
+      248,
+      34,
+      27,
+      57,
+      284,
+      93,
+      371,
+      405,
+      100,
+      176,
+      278,
+      162,
+      395,
+      229,
+      204
+    ],
+    [
+      398,
+      43,
+      12,
+      68,
+      321,
+      77,
+      369,
+      253,
+      121,
+      160,
+      277,
+      178,
+      231,
+      389,
+      199
+    ],
+    [
+      239,
+      2,
+      17,
+      351,
+      276,
+      93,
+      113,
+      265,
+      104,
+      194,
+      311,
+      180,
+      209,
+      386,
+      225
+    ],
+    [
+      238,
+      7,
+      344,
+      81,
+      283,
+      90,
+      117,
+      251,
+      108,
+      381,
+      328,
+      163,
+      233,
+      217,
+      197
+    ],
+    [
+      396,
+      0,
+      42,
+      85,
+      315,
+      347,
+      114,
+      262,
+      125,
+      383,
+      274,
+      166,
+      200,
+      227,
+      203
+    ],
+    [
+      397,
+      342,
+      5,
+      68,
+      291,
+      76,
+      138,
+      256,
+      132,
+      171,
+      304,
+      183,
+      393,
+      196,
+      207
+    ],
+    [
+      244,
+      29,
+      23,
+      47,
+      293,
+      96,
+      362,
+      252,
+      363,
+      185,
+      316,
+      173,
+      211,
+      198,
+      205
+    ],
+    [
+      235,
+      1,
+      38,
+      83,
+      292,
+      86,
+      365,
+      257,
+      110,
+      384,
+      294,
+      177,
+      212,
+      228,
+      200
+    ],
+    [
+      242,
+      6,
+      18,
+      357,
+      268,
+      66,
+      144,
+      401,
+      120,
+      158,
+      296,
+      377,
+      218,
+      226,
+      395
+    ],
+    [
+      399,
+      3,
+      32,
+      74,
+      286,
+      346,
+      147,
+      263,
+      374,
+      170,
+      305,
+      156,
+      230,
+      219,
+      196
+    ],
+    [
+      241,
+      340,
+      41,
+      50,
+      298,
+      85,
+      118,
+      403,
+      132,
+      157,
+      334,
+      379,
+      209,
+      222,
+      216
+    ],
+    [
+      246,
+      22,
+      15,
+      70,
+      266,
+      88,
+      371,
+      402,
+      107,
+      378,
+      299,
+      181,
+      203,
+      229,
+      392
+    ],
+    [
+      240,
+      28,
+      24,
+      48,
+      271,
+      94,
+      363,
+      258,
+      116,
+      382,
+      300,
+      187,
+      201,
+      220,
+      233
+    ],
+    [
+      236,
+      45,
+      21,
+      53,
+      331,
+      69,
+      367,
+      258,
+      122,
+      376,
+      319,
+      175,
+      197,
+      232,
+      389
+    ],
+    [
+      247,
+      16,
+      343,
+      54,
+      317,
+      72,
+      146,
+      257,
+      117,
+      186,
+      295,
+      375,
+      195,
+      215,
+      205
+    ],
+    [
+      234,
+      26,
+      36,
+      51,
+      333,
+      350,
+      140,
+      404,
+      129,
+      191,
+      289,
+      168,
+      386,
+      199,
+      204
+    ],
+    [
+      237,
+      8,
+      33,
+      89,
+      293,
+      356,
+      127,
+      262,
+      145,
+      161,
+      303,
+      155,
+      214,
+      387,
+      206
+    ],
+    [
+      240,
+      335,
+      30,
+      52,
+      291,
+      75,
+      141,
+      403,
+      370,
+      182,
+      330,
+      159,
+      212,
+      223,
+      391
+    ],
+    [
+      237,
+      341,
+      44,
+      71,
+      307,
+      84,
+      100,
+      406,
+      361,
+      151,
+      285,
+      189,
+      202,
+      221,
+      211
+    ],
+    [
+      234,
+      19,
+      31,
+      51,
+      283,
+      97,
+      373,
+      255,
+      99,
+      190,
+      294,
+      164,
+      390,
+      220,
+      231
+    ],
+    [
+      397,
+      338,
+      14,
+      82,
+      312,
+      63,
+      148,
+      265,
+      134,
+      385,
+      332,
+      192,
+      213,
+      201,
+      224
+    ],
+    [
+      248,
+      37,
+      25,
+      58,
+      314,
+      358,
+      139,
+      250,
+      111,
+      193,
+      324,
+      169,
+      393,
+      217,
+      208
+    ],
+    [
+      239,
+      4,
+      40,
+      348,
+      280,
+      79,
+      115,
+      256,
+      112,
+      150,
+      325,
+      188,
+      388,
+      219,
+      210
+    ],
+    [
+      236,
+      11,
+      336,
+      80,
+      275,
+      64,
+      143,
+      260,
+      124,
+      149,
+      299,
+      179,
+      225,
+      394,
+      207
+    ],
+    [
+      235,
+      337,
+      10,
+      91,
+      301,
+      73,
+      136,
+      402,
+      119,
+      153,
+      305,
+      177,
+      228,
+      392,
+      231
+    ],
+    [
+      246,
+      39,
+      13,
+      61,
+      272,
+      355,
+      126,
+      251,
+      360,
+      154,
+      329,
+      172,
+      218,
+      233,
+      393
+    ],
+    [
+      245,
+      46,
+      31,
+      78,
+      327,
+      352,
+      106,
+      253,
+      369,
+      152,
+      296,
+      167,
+      214,
+      226,
+      224
+    ],
+    [
+      242,
+      14,
+      34,
+      81,
+      315,
+      359,
+      137,
+      249,
+      365,
+      187,
+      300,
+      149,
+      212,
+      221,
+      213
+    ],
+    [
+      399,
+      3,
+      26,
+      67,
+      320,
+      353,
+      143,
+      254,
+      120,
+      182,
+      309,
+      194,
+      198,
+      395,
+      199
+    ],
+    [
+      238,
+      24,
+      15,
+      92,
+      321,
+      349,
+      123,
+      264,
+      104,
+      382,
+      304,
+      175,
+      206,
+      227,
+      222
+    ],
+    [
+      247,
+      339,
+      0,
+      87,
+      276,
+      62,
+      130,
+      400,
+      101,
+      164,
+      322,
+      188,
+      388,
+      216,
+      207
+    ],
+    [
+      243,
+      7,
+      19,
+      354,
+      318,
+      65,
+      144,
+      259,
+      108,
+      191,
+      288,
+      178,
+      208,
+      391,
+      204
+    ],
+    [
+      396,
+      16,
+      43,
+      52,
+      287,
+      345,
+      114,
+      252,
+      98,
+      170,
+      273,
+      376,
+      230,
+      215,
+      210
+    ],
+    [
+      241,
+      18,
+      46,
+      57,
+      306,
+      351,
+      121,
+      263,
+      362,
+      153,
+      274,
+      161,
+      225,
+      221,
+      196
+    ],
+    [
+      244,
+      4,
+      32,
+      77,
+      297,
+      95,
+      364,
+      261,
+      109,
+      379,
+      278,
+      167,
+      229,
+      216,
+      202
+    ],
+    [
+      398,
+      5,
+      341,
+      79,
+      290,
+      70,
+      146,
+      405,
+      102,
+      171,
+      302,
+      185,
+      394,
+      219,
+      197
+    ],
+    [
+      246,
+      23,
+      35,
+      48,
+      313,
+      346,
+      139,
+      401,
+      110,
+      192,
+      282,
+      384,
+      209,
+      214,
+      200
+    ],
+    [
+      243,
+      336,
+      25,
+      54,
+      284,
+      96,
+      113,
+      252,
+      125,
+      385,
+      277,
+      193,
+      211,
+      195,
+      390
+    ],
+    [
+      238,
+      36,
+      45,
+      56,
+      267,
+      76,
+      368,
+      400,
+      372,
+      162,
+      308,
+      183,
+      196,
+      217,
+      232
+    ],
+    [
+      247,
+      343,
+      40,
+      53,
+      279,
+      75,
+      113,
+      253,
+      135,
+      156,
+      328,
+      172,
+      386,
+      223,
+      203
+    ],
+    [
+      244,
+      2,
+      337,
+      95,
+      317,
+      64,
+      133,
+      255,
+      131,
+      189,
+      334,
+      155,
+      387,
+      205,
+      389
+    ],
+    [
+      245,
+      13,
+      39,
+      345,
+      313,
+      84,
+      118,
+      250,
+      105,
+      179,
+      269,
+      380,
+      202,
+      225,
+      393
+    ],
+    [
+      240,
+      17,
+      42,
+      49,
+      301,
+      351,
+      116,
+      402,
+      103,
+      190,
+      316,
+      176,
+      205,
+      395,
+      208
+    ],
+    [
+      398,
+      21,
+      8,
+      354,
+      292,
+      88,
+      120,
+      264,
+      366,
+      154,
+      281,
+      169,
+      218,
+      230,
+      210
+    ],
+    [
+      397,
+      38,
+      44,
+      60,
+      283,
+      348,
+      128,
+      261,
+      108,
+      165,
+      270,
+      174,
+      233,
+      388,
+      227
+    ],
+    [
+      234,
+      10,
+      342,
+      91,
+      290,
+      85,
+      114,
+      263,
+      107,
+      186,
+      323,
+      181,
+      206,
+      386,
+      198
+    ],
+    [
+      241,
+      27,
+      335,
+      59,
+      284,
+      97,
+      124,
+      403,
+      147,
+      173,
+      311,
+      150,
+      212,
+      389,
+      207
+    ],
+    [
+      237,
+      20,
+      344,
+      55,
+      279,
+      94,
+      115,
+      404,
+      109,
+      166,
+      310,
+      375,
+      224,
+      220,
+      201
+    ],
+    [
+      242,
+      6,
+      28,
+      93,
+      275,
+      77,
+      361,
+      260,
+      372,
+      184,
+      326,
+      152,
+      213,
+      215,
+      229
+    ],
+    [
+      236,
+      1,
+      37,
+      87,
+      293,
+      355,
+      125,
+      258,
+      104,
+      383,
+      269,
+      163,
+      223,
+      218,
+      197
+    ],
+    [
+      235,
+      340,
+      12,
+      71,
+      327,
+      90,
+      135,
+      256,
+      140,
+      151,
+      302,
+      378,
+      204,
+      215,
+      211
+    ],
+    [
+      396,
+      33,
+      11,
+      349,
+      315,
+      81,
+      141,
+      254,
+      367,
+      180,
+      329,
+      158,
+      226,
+      203,
+      394
+    ],
+    [
+      239,
+      41,
+      30,
+      50,
+      333,
+      359,
+      136,
+      406,
+      112,
+      157,
+      325,
+      381,
+      222,
+      216,
+      195
+    ],
+    [
+      248,
+      9,
+      29,
+      347,
+      297,
+      78,
+      148,
+      249,
+      103,
+      168,
+      322,
+      377,
+      232,
+      219,
+      390
+    ],
+    [
+      399,
+      338,
+      22,
+      47,
+      312,
+      68,
+      145,
+      259,
+      106,
+      375,
+      294,
+      182,
+      231,
+      209,
+      392
+    ],
+    [
+      247,
+      338,
+      29,
+      59,
+      320,
+      74,
+      138,
+      401,
+      98,
+      172,
+      334,
+      382,
+      228,
+      214,
+      391
+    ],
+    [
+      248,
+      12,
+      344,
+      72,
+      321,
+      83,
+      142,
+      257,
+      129,
+      159,
+      300,
+      171,
+      387,
+      233,
+      199
+    ],
+    [
+      242,
+      336,
+      22,
+      89,
+      271,
+      52,
+      122,
+      405,
+      362,
+      160,
+      305,
+      163,
+      230,
+      221,
+      200
+    ],
+    [
+      238,
+      23,
+      4,
+      67,
+      298,
+      353,
+      143,
+      265,
+      374,
+      179,
+      288,
+      170,
+      229,
+      197,
+      213
+    ],
+    [
+      241,
+      24,
+      8,
+      357,
+      287,
+      86,
+      119,
+      262,
+      101,
+      383,
+      311,
+      183,
+      207,
+      217,
+      210
+    ],
+    [
+      399,
+      342,
+      45,
+      80,
+      314,
+      63,
+      105,
+      251,
+      365,
+      186,
+      270,
+      181,
+      203,
+      200,
+      392
+    ],
+    [
+      396,
+      16,
+      9,
+      73,
+      280,
+      92,
+      360,
+      406,
+      369,
+      174,
+      326,
+      153,
+      209,
+      222,
+      390
+    ],
+    [
+      397,
+      337,
+      14,
+      65,
+      318,
+      82,
+      144,
+      249,
+      133,
+      378,
+      273,
+      166,
+      223,
+      201,
+      386
+    ],
+    [
+      240,
+      6,
+      37,
+      352,
+      331,
+      76,
+      139,
+      264,
+      102,
+      185,
+      328,
+      376,
+      204,
+      220,
+      395
+    ],
+    [
+      236,
+      343,
+      18,
+      56,
+      266,
+      66,
+      148,
+      252,
+      110,
+      192,
+      295,
+      385,
+      211,
+      218,
+      228
+    ],
+    [
+      244,
+      13,
+      42,
+      61,
+      286,
+      356,
+      131,
+      400,
+      99,
+      377,
+      304,
+      190,
+      202,
+      221,
+      388
+    ],
+    [
+      245,
+      34,
+      19,
+      350,
+      291,
+      47,
+      140,
+      257,
+      100,
+      176,
+      281,
+      194,
+      387,
+      206,
+      231
+    ],
+    [
+      234,
+      33,
+      26,
+      51,
+      306,
+      358,
+      137,
+      256,
+      126,
+      184,
+      278,
+      151,
+      389,
+      205,
+      225
+    ],
+    [
+      235,
+      3,
+      28,
+      350,
+      268,
+      81,
+      141,
+      262,
+      117,
+      155,
+      324,
+      188,
+      393,
+      217,
+      224
+    ],
+    [
+      243,
+      1,
+      335,
+      69,
+      307,
+      83,
+      138,
+      254,
+      370,
+      187,
+      332,
+      161,
+      196,
+      214,
+      391
+    ],
+    [
+      237,
+      46,
+      340,
+      55,
+      272,
+      62,
+      132,
+      251,
+      371,
+      165,
+      310,
+      189,
+      195,
+      215,
+      394
+    ],
+    [
+      239,
+      339,
+      30,
+      54,
+      276,
+      95,
+      128,
+      263,
+      127,
+      168,
+      308,
+      384,
+      199,
+      227,
+      208
+    ],
+    [
+      246,
+      35,
+      7,
+      77,
+      267,
+      355,
+      142,
+      253,
+      373,
+      160,
+      274,
+      169,
+      232,
+      220,
+      226
+    ],
+    [
+      398,
+      39,
+      5,
+      71,
+      267,
+      346,
+      134,
+      402,
+      368,
+      167,
+      299,
+      149,
+      230,
+      216,
+      212
+    ],
+    [
+      242,
+      43,
+      32,
+      57,
+      268,
+      345,
+      130,
+      401,
+      111,
+      177,
+      323,
+      164,
+      225,
+      394,
+      198
+    ],
+    [
+      236,
+      21,
+      0,
+      69,
+      321,
+      356,
+      145,
+      261,
+      121,
+      193,
+      319,
+      152,
+      386,
+      219,
+      390
+    ],
+    [
+      245,
+      15,
+      20,
+      72,
+      276,
+      348,
+      147,
+      405,
+      363,
+      191,
+      296,
+      158,
+      203,
+      215,
+      209
+    ],
+    [
+      397,
+      38,
+      44,
+      49,
+      307,
+      78,
+      364,
+      258,
+      123,
+      381,
+      282,
+      156,
+      224,
+      221,
+      392
+    ],
+    [
+      237,
+      36,
+      25,
+      58,
+      318,
+      94,
+      366,
+      255,
+      374,
+      159,
+      285,
+      173,
+      212,
+      229,
+      211
+    ],
+    [
+      396,
+      31,
+      40,
+      50,
+      306,
+      85,
+      364,
+      403,
+      146,
+      162,
+      316,
+      154,
+      389,
+      216,
+      195
+    ],
+    [
+      241,
+      41,
+      10,
+      80,
+      314,
+      68,
+      361,
+      404,
+      134,
+      150,
+      289,
+      380,
+      206,
+      228,
+      208
+    ],
+    [
+      248,
+      17,
+      11,
+      347,
+      298,
+      73,
+      142,
+      250,
+      126,
+      379,
+      277,
+      157,
+      233,
+      213,
+      205
+    ],
+    [
+      235,
+      2,
+      341,
+      65,
+      286,
+      89,
+      127,
+      265,
+      368,
+      180,
+      303,
+      161,
+      226,
+      200,
+      197
+    ],
+    [
+      240,
+      27,
+      35,
+      53,
+      293,
+      90,
+      366,
+      259,
+      129,
+      158,
+      330,
+      192,
+      202,
+      393,
+      387
+    ],
+    [
+      399,
+      28,
+      44,
+      60,
+      279,
+      358,
+      128,
+      260,
+      133,
+      168,
+      309,
+      155,
+      395,
+      222,
+      207
+    ],
+    [
+      244,
+      12,
+      24,
+      92,
+      275,
+      63,
+      360,
+      256,
+      106,
+      175,
+      310,
+      190,
+      210,
+      388,
+      204
+    ],
+    [
+      243,
+      11,
+      29,
+      79,
+      320,
+      354,
+      144,
+      263,
+      123,
+      178,
+      324,
+      160,
+      232,
+      391,
+      198
+    ],
+    [
+      238,
+      14,
+      342,
+      91,
+      313,
+      82,
+      124,
+      249,
+      367,
+      191,
+      325,
+      159,
+      217,
+      207,
+      196
+    ],
+    [
+      239,
+      3,
+      31,
+      86,
+      287,
+      352,
+      135,
+      255,
+      101,
+      174,
+      285,
+      383,
+      231,
+      209,
+      201
+    ],
+    [
+      234,
+      30,
+      43,
+      48,
+      315,
+      353,
+      136,
+      400,
+      121,
+      194,
+      319,
+      378,
+      199,
+      214,
+      227
+    ],
+    [
+      398,
+      8,
+      22,
+      88,
+      292,
+      349,
+      116,
+      264,
+      369,
+      178,
+      303,
+      167,
+      223,
+      198,
+      219
+    ],
+    [
+      247,
+      335,
+      15,
+      67,
+      301,
+      74,
+      148,
+      252,
+      109,
+      182,
+      311,
+      379,
+      205,
+      232,
+      386
+    ],
+    [
+      246,
+      46,
+      6,
+      357,
+      333,
+      84,
+      120,
+      254,
+      118,
+      184,
+      322,
+      377,
+      196,
+      218,
+      211
+    ],
+    [
+      237,
+      42,
+      1,
+      61,
+      317,
+      359,
+      125,
+      404,
+      103,
+      164,
+      328,
+      181,
+      392,
+      230,
+      228
+    ],
+    [
+      239,
+      26,
+      7,
+      96,
+      312,
+      66,
+      365,
+      265,
+      108,
+      173,
+      289,
+      169,
+      389,
+      224,
+      388
+    ],
+    [
+      245,
+      343,
+      45,
+      55,
+      297,
+      70,
+      130,
+      260,
+      107,
+      179,
+      270,
+      162,
+      390,
+      223,
+      231
+    ],
+    [
+      243,
+      33,
+      20,
+      58,
+      291,
+      93,
+      373,
+      406,
+      100,
+      172,
+      278,
+      183,
+      394,
+      220,
+      204
+    ],
+    [
+      241,
+      41,
+      2,
+      62,
+      272,
+      351,
+      132,
+      250,
+      362,
+      187,
+      299,
+      176,
+      208,
+      195,
+      227
+    ],
+    [
+      246,
+      340,
+      39,
+      49,
+      284,
+      75,
+      119,
+      257,
+      114,
+      384,
+      281,
+      189,
+      201,
+      217,
+      199
+    ],
+    [
+      242,
+      27,
+      0,
+      97,
+      266,
+      64,
+      363,
+      262,
+      122,
+      149,
+      277,
+      376,
+      226,
+      218,
+      203
+    ],
+    [
+      398,
+      337,
+      40,
+      60,
+      283,
+      62,
+      131,
+      253,
+      117,
+      375,
+      332,
+      193,
+      197,
+      220,
+      202
+    ],
+    [
+      244,
+      10,
+      336,
+      87,
+      280,
+      65,
+      136,
+      401,
+      372,
+      151,
+      329,
+      166,
+      222,
+      215,
+      213
+    ],
+    [
+      248,
+      25,
+      338,
+      54,
+      271,
+      89,
+      112,
+      261,
+      98,
+      380,
+      302,
+      170,
+      229,
+      219,
+      393
+    ],
+    [
+      238,
+      344,
+      34,
+      57,
+      327,
+      84,
+      146,
+      251,
+      110,
+      186,
+      282,
+      382,
+      210,
+      214,
+      206
+    ],
+    [
+      236,
+      5,
+      37,
+      357,
+      331,
+      92,
+      129,
+      403,
+      371,
+      154,
+      323,
+      180,
+      212,
+      233,
+      200
+    ],
+    [
+      399,
+      36,
+      17,
+      47,
+      290,
+      359,
+      145,
+      258,
+      111,
+      381,
+      326,
+      171,
+      225,
+      216,
+      391
+    ],
+    [
+      240,
+      13,
+      16,
+      354,
+      333,
+      61,
+      143,
+      402,
+      105,
+      188,
+      294,
+      165,
+      395,
+      221,
+      387
+    ],
+    [
+      396,
+      38,
+      18,
+      56,
+      272,
+      97,
+      370,
+      405,
+      99,
+      175,
+      305,
+      385,
+      223,
+      207,
+      231
+    ],
+    [
+      397,
+      339,
+      32,
+      50,
+      284,
+      93,
+      130,
+      259,
+      115,
+      177,
+      269,
+      185,
+      195,
+      393,
+      197
+    ],
+    [
+      247,
+      341,
+      21,
+      51,
+      292,
+      64,
+      141,
+      262,
+      113,
+      156,
+      316,
+      192,
+      390,
+      221,
+      201
+    ],
+    [
+      235,
+      19,
+      9,
+      351,
+      297,
+      86,
+      112,
+      256,
+      104,
+      163,
+      309,
+      175,
+      389,
+      232,
+      222
+    ],
+    [
+      234,
+      23,
+      4,
+      350,
+      276,
+      95,
+      122,
+      406,
+      102,
+      191,
+      300,
+      169,
+      391,
+      214,
+      212
+    ],
+    [
+      245,
+      29,
+      15,
+      88,
+      266,
+      358,
+      135,
+      257,
+      128,
+      150,
+      308,
+      161,
+      230,
+      386,
+      395
+    ],
+    [
+      244,
+      340,
+      38,
+      48,
+      313,
+      77,
+      140,
+      404,
+      108,
+      172,
+      274,
+      186,
+      392,
+      215,
+      227
+    ],
+    [
+      239,
+      8,
+      37,
+      81,
+      290,
+      347,
+      138,
+      252,
+      371,
+      153,
+      273,
+      184,
+      209,
+      216,
+      394
+    ],
+    [
+      246,
+      28,
+      14,
+      346,
+      321,
+      94,
+      126,
+      264,
+      363,
+      152,
+      304,
+      178,
+      206,
+      226,
+      225
+    ],
+    [
+      399,
+      11,
+      36,
+      75,
+      312,
+      353,
+      147,
+      402,
+      102,
+      381,
+      288,
+      189,
+      213,
+      218,
+      228
+    ],
+    [
+      396,
+      41,
+      17,
+      53,
+      271,
+      69,
+      369,
+      401,
+      367,
+      157,
+      296,
+      177,
+      205,
+      224,
+      210
+    ],
+    [
+      242,
+      341,
+      23,
+      52,
+      267,
+      73,
+      139,
+      250,
+      104,
+      194,
+      334,
+      176,
+      208,
+      388,
+      203
+    ],
+    [
+      241,
+      43,
+      1,
+      67,
+      307,
+      76,
+      366,
+      259,
+      373,
+      173,
+      295,
+      162,
+      229,
+      200,
+      199
+    ],
+    [
+      247,
+      16,
+      337,
+      59,
+      327,
+      70,
+      137,
+      255,
+      111,
+      187,
+      319,
+      170,
+      387,
+      219,
+      211
+    ],
+    [
+      238,
+      343,
+      30,
+      48,
+      317,
+      85,
+      144,
+      253,
+      361,
+      164,
+      330,
+      154,
+      233,
+      217,
+      196
+    ],
+    [
+      243,
+      0,
+      21,
+      352,
+      280,
+      91,
+      120,
+      263,
+      110,
+      382,
+      303,
+      180,
+      202,
+      232,
+      198
+    ],
+    [
+      234,
+      45,
+      20,
+      53,
+      315,
+      72,
+      372,
+      258,
+      115,
+      179,
+      325,
+      183,
+      394,
+      197,
+      204
+    ],
+    [
+      237,
+      344,
+      39,
+      66,
+      320,
+      74,
+      105,
+      254,
+      131,
+      159,
+      277,
+      378,
+      229,
+      204,
+      231
+    ],
+    [
+      235,
+      339,
+      26,
+      58,
+      275,
+      90,
+      113,
+      260,
+      374,
+      166,
+      311,
+      174,
+      230,
+      196,
+      209
+    ],
+    [
+      397,
+      7,
+      33,
+      348,
+      279,
+      80,
+      142,
+      405,
+      107,
+      171,
+      288,
+      375,
+      228,
+      220,
+      225
+    ],
+    [
+      240,
+      19,
+      10,
+      71,
+      301,
+      87,
+      365,
+      400,
+      360,
+      163,
+      270,
+      160,
+      224,
+      221,
+      223
+    ],
+    [
+      236,
+      5,
+      34,
+      345,
+      283,
+      83,
+      143,
+      403,
+      123,
+      379,
+      273,
+      156,
+      227,
+      216,
+      207
+    ],
+    [
+      248,
+      13,
+      336,
+      96,
+      314,
+      79,
+      116,
+      249,
+      117,
+      185,
+      269,
+      158,
+      391,
+      215,
+      199
+    ],
+    [
+      398,
+      24,
+      6,
+      68,
+      331,
+      355,
+      138,
+      261,
+      370,
+      165,
+      282,
+      157,
+      226,
+      217,
+      200
+    ],
+    [
+      398,
+      4,
+      42,
+      356,
+      287,
+      63,
+      132,
+      251,
+      98,
+      181,
+      278,
+      193,
+      213,
+      389,
+      392
+    ],
+    [
+      234,
+      2,
+      335,
+      82,
+      293,
+      87,
+      119,
+      265,
+      362,
+      151,
+      294,
+      167,
+      233,
+      218,
+      212
+    ],
+    [
+      240,
+      9,
+      27,
+      349,
+      286,
+      92,
+      124,
+      249,
+      100,
+      380,
+      304,
+      168,
+      222,
+      220,
+      390
+    ],
+    [
+      247,
+      338,
+      31,
+      49,
+      268,
+      78,
+      141,
+      260,
+      103,
+      377,
+      305,
+      182,
+      211,
+      231,
+      195
+    ],
+    [
+      237,
+      18,
+      40,
+      59,
+      291,
+      66,
+      364,
+      256,
+      121,
+      383,
+      326,
+      190,
+      198,
+      214,
+      387
+    ],
+    [
+      243,
+      32,
+      44,
+      51,
+      298,
+      83,
+      368,
+      252,
+      99,
+      188,
+      302,
+      384,
+      210,
+      219,
+      395
+    ],
+    [
+      241,
+      342,
+      3,
+      71,
+      318,
+      84,
+      147,
+      264,
+      101,
+      376,
+      289,
+      176,
+      206,
+      225,
+      203
+    ],
+    [
+      399,
+      22,
+      12,
+      358,
+      306,
+      63,
+      145,
+      406,
+      133,
+      153,
+      296,
+      385,
+      202,
+      222,
+      388
+    ],
+    [
+      245,
+      35,
+      46,
+      60,
+      266,
+      85,
+      374,
+      262,
+      127,
+      155,
+      330,
+      170,
+      386,
+      233,
+      208
+    ],
+    [
+      246,
+      25,
+      11,
+      93,
+      293,
+      65,
+      363,
+      403,
+      114,
+      150,
+      316,
+      193,
+      393,
+      214,
+      205
+    ],
+    [
+      396,
+      16,
+      45,
+      47,
+      298,
+      61,
+      366,
+      253,
+      125,
+      149,
+      332,
+      192,
+      389,
+      211,
+      201
+    ],
+    [
+      248,
+      340,
+      35,
+      55,
+      320,
+      97,
+      134,
+      258,
+      118,
+      152,
+      300,
+      180,
+      224,
+      391,
+      227
+    ],
+    [
+      239,
+      27,
+      339,
+      57,
+      314,
+      96,
+      112,
+      402,
+      109,
+      377,
+      334,
+      174,
+      204,
+      230,
+      386
+    ],
+    [
+      397,
+      21,
+      31,
+      56,
+      275,
+      95,
+      367,
+      405,
+      106,
+      185,
+      295,
+      161,
+      388,
+      217,
+      206
+    ],
+    [
+      236,
+      46,
+      34,
+      50,
+      283,
+      348,
+      130,
+      255,
+      372,
+      154,
+      274,
+      190,
+      205,
+      219,
+      226
+    ],
+    [
+      242,
+      19,
+      338,
+      54,
+      271,
+      70,
+      137,
+      400,
+      115,
+      150,
+      308,
+      379,
+      228,
+      218,
+      392
+    ],
+    [
+      244,
+      10,
+      25,
+      354,
+      313,
+      90,
+      114,
+      250,
+      134,
+      155,
+      323,
+      194,
+      395,
+      208,
+      387
+    ],
+    [
+      238,
+      28,
+      24,
+      52,
+      292,
+      94,
+      364,
+      404,
+      371,
+      164,
+      309,
+      186,
+      195,
+      215,
+      232
+    ],
+    [
+      235,
+      38,
+      341,
+      80,
+      301,
+      47,
+      146,
+      401,
+      105,
+      184,
+      329,
+      385,
+      209,
+      216,
+      203
+    ],
+    [
+      396,
+      12,
+      26,
+      347,
+      276,
+      88,
+      119,
+      251,
+      123,
+      188,
+      328,
+      179,
+      198,
+      394,
+      210
+    ],
+    [
+      237,
+      8,
+      343,
+      78,
+      272,
+      89,
+      117,
+      257,
+      132,
+      166,
+      310,
+      156,
+      229,
+      393,
+      197
+    ],
+    [
+      397,
+      344,
+      41,
+      50,
+      284,
+      81,
+      120,
+      259,
+      99,
+      380,
+      324,
+      191,
+      213,
+      220,
+      202
+    ],
+    [
+      239,
+      22,
+      6,
+      72,
+      318,
+      356,
+      139,
+      261,
+      140,
+      384,
+      285,
+      158,
+      207,
+      221,
+      201
+    ],
+    [
+      240,
+      0,
+      29,
+      350,
+      306,
+      74,
+      148,
+      254,
+      128,
+      159,
+      281,
+      162,
+      223,
+      390,
+      200
+    ],
+    [
+      399,
+      342,
+      18,
+      53,
+      291,
+      64,
+      144,
+      265,
+      103,
+      382,
+      322,
+      163,
+      230,
+      219,
+      199
+    ],
+    [
+      234,
+      1,
+      336,
+      69,
+      312,
+      91,
+      129,
+      263,
+      136,
+      167,
+      299,
+      152,
+      232,
+      394,
+      196
+    ],
+    [
+      238,
+      42,
+      17,
+      355,
+      321,
+      57,
+      118,
+      251,
+      361,
+      182,
+      323,
+      153,
+      212,
+      224,
+      388
+    ],
+    [
+      247,
+      32,
+      14,
+      351,
+      315,
+      79,
+      141,
+      400,
+      122,
+      187,
+      302,
+      375,
+      196,
+      214,
+      198
+    ],
+    [
+      243,
+      37,
+      13,
+      82,
+      268,
+      357,
+      138,
+      402,
+      110,
+      376,
+      304,
+      173,
+      225,
+      207,
+      222
+    ],
+    [
+      236,
+      3,
+      33,
+      353,
+      287,
+      75,
+      140,
+      404,
+      98,
+      165,
+      270,
+      181,
+      233,
+      387,
+      228
+    ],
+    [
+      242,
+      39,
+      23,
+      49,
+      327,
+      346,
+      121,
+      255,
+      125,
+      149,
+      294,
+      172,
+      386,
+      223,
+      201
+    ],
+    [
+      398,
+      43,
+      4,
+      62,
+      280,
+      352,
+      135,
+      403,
+      126,
+      151,
+      322,
+      169,
+      392,
+      229,
+      226
+    ],
+    [
+      235,
+      337,
+      15,
+      86,
+      307,
+      73,
+      133,
+      401,
+      107,
+      183,
+      278,
+      383,
+      202,
+      217,
+      206
+    ],
+    [
+      248,
+      40,
+      36,
+      349,
+      267,
+      52,
+      127,
+      258,
+      113,
+      160,
+      309,
+      381,
+      227,
+      220,
+      199
+    ],
+    [
+      244,
+      7,
+      335,
+      68,
+      279,
+      77,
+      143,
+      256,
+      100,
+      378,
+      328,
+      168,
+      231,
+      218,
+      210
+    ],
+    [
+      241,
+      9,
+      44,
+      345,
+      286,
+      67,
+      131,
+      263,
+      365,
+      175,
+      273,
+      171,
+      200,
+      229,
+      208
+    ],
+    [
+      246,
+      2,
+      30,
+      76,
+      297,
+      359,
+      139,
+      257,
+      124,
+      189,
+      319,
+      178,
+      389,
+      197,
+      211
+    ],
+    [
+      245,
+      5,
+      20,
+      70,
+      331,
+      351,
+      146,
+      253,
+      111,
+      177,
+      330,
+      189,
+      395,
+      204,
+      203
+    ],
+    [
+      234,
+      339,
+      11,
+      96,
+      317,
+      85,
+      116,
+      250,
+      102,
+      164,
+      295,
+      180,
+      391,
+      222,
+      205
+    ],
+    [
+      237,
+      2,
+      35,
+      75,
+      333,
+      353,
+      137,
+      252,
+      370,
+      157,
+      311,
+      188,
+      212,
+      215,
+      209
+    ],
+    [
+      396,
+      45,
+      21,
+      58,
+      290,
+      67,
+      360,
+      406,
+      101,
+      182,
+      281,
+      185,
+      393,
+      213,
+      390
+    ],
+    [
+      243,
+      342,
+      14,
+      76,
+      279,
+      61,
+      145,
+      259,
+      368,
+      170,
+      326,
+      157,
+      232,
+      216,
+      195
+    ],
+    [
+      242,
+      3,
+      38,
+      91,
+      318,
+      356,
+      135,
+      264,
+      109,
+      166,
+      332,
+      385,
+      225,
+      221,
+      212
+    ],
+    [
+      247,
+      340,
+      17,
+      55,
+      333,
+      62,
+      147,
+      261,
+      104,
+      384,
+      288,
+      163,
+      227,
+      221,
+      195
+    ],
+    [
+      248,
+      1,
+      46,
+      64,
+      291,
+      79,
+      362,
+      262,
+      108,
+      194,
+      305,
+      376,
+      203,
+      217,
+      208
+    ],
+    [
+      397,
+      344,
+      6,
+      83,
+      315,
+      94,
+      118,
+      405,
+      373,
+      154,
+      310,
+      161,
+      228,
+      215,
+      213
+    ],
+    [
+      236,
+      12,
+      32,
+      90,
+      266,
+      349,
+      131,
+      254,
+      369,
+      176,
+      274,
+      162,
+      223,
+      200,
+      386
+    ],
+    [
+      399,
+      338,
+      9,
+      80,
+      301,
+      86,
+      122,
+      249,
+      106,
+      181,
+      300,
+      379,
+      209,
+      233,
+      211
+    ],
+    [
+      398,
+      43,
+      7,
+      357,
+      268,
+      82,
+      120,
+      260,
+      101,
+      169,
+      299,
+      375,
+      231,
+      216,
+      204
+    ],
+    [
+      239,
+      27,
+      33,
+      59,
+      286,
+      92,
+      374,
+      265,
+      361,
+      173,
+      324,
+      186,
+      199,
+      210,
+      393
+    ],
+    [
+      245,
+      37,
+      13,
+      359,
+      312,
+      77,
+      148,
+      406,
+      371,
+      177,
+      329,
+      167,
+      226,
+      201,
+      224
+    ],
+    [
+      240,
+      20,
+      8,
+      68,
+      307,
+      358,
+      142,
+      258,
+      128,
+      184,
+      296,
+      172,
+      390,
+      198,
+      394
+    ],
+    [
+      244,
+      10,
+      28,
+      95,
+      287,
+      348,
+      129,
+      256,
+      103,
+      378,
+      325,
+      183,
+      205,
+      214,
+      395
+    ],
+    [
+      235,
+      24,
+      4,
+      89,
+      321,
+      350,
+      114,
+      255,
+      105,
+      193,
+      282,
+      381,
+      202,
+      220,
+      389
+    ],
+    [
+      238,
+      343,
+      0,
+      87,
+      276,
+      84,
+      115,
+      405,
+      134,
+      160,
+      269,
+      168,
+      387,
+      230,
+      197
+    ],
+    [
+      246,
+      41,
+      15,
+      81,
+      271,
+      346,
+      113,
+      250,
+      127,
+      383,
+      277,
+      150,
+      206,
+      223,
+      196
+    ],
+    [
+      241,
+      23,
+      34,
+      54,
+      275,
+      347,
+      137,
+      254,
+      362,
+      155,
+      308,
+      179,
+      207,
+      229,
+      391
+    ],
+    [
+      244,
+      18,
+      40,
+      51,
+      306,
+      63,
+      364,
+      404,
+      373,
+      151,
+      285,
+      190,
+      203,
+      219,
+      388
+    ],
+    [
+      396,
+      29,
+      19,
+      60,
+      313,
+      345,
+      139,
+      402,
+      116,
+      153,
+      316,
+      174,
+      392,
+      224,
+      391
+    ],
+    [
+      243,
+      341,
+      25,
+      56,
+      314,
+      69,
+      142,
+      263,
+      370,
+      175,
+      334,
+      158,
+      225,
+      212,
+      201
+    ],
+    [
+      248,
+      42,
+      30,
+      48,
+      317,
+      74,
+      372,
+      260,
+      368,
+      159,
+      303,
+      165,
+      228,
+      218,
+      195
+    ],
+    [
+      238,
+      22,
+      335,
+      53,
+      283,
+      65,
+      143,
+      265,
+      133,
+      380,
+      289,
+      152,
+      205,
+      232,
+      393
+    ],
+    [
+      236,
+      26,
+      44,
+      56,
+      327,
+      72,
+      363,
+      249,
+      99,
+      382,
+      322,
+      191,
+      208,
+      218,
+      210
+    ],
+    [
+      398,
+      5,
+      39,
+      66,
+      280,
+      352,
+      132,
+      261,
+      130,
+      156,
+      285,
+      187,
+      394,
+      206,
+      233
+    ],
+    [
+      399,
+      36,
+      337,
+      55,
+      284,
+      97,
+      126,
+      251,
+      123,
+      377,
+      325,
+      149,
+      231,
+      215,
+      202
+    ],
+    [
+      241,
+      336,
+      31,
+      52,
+      297,
+      88,
+      125,
+      259,
+      366,
+      192,
+      326,
+      178,
+      198,
+      207,
+      199
+    ],
+    [
+      239,
+      16,
+      1,
+      71,
+      292,
+      354,
+      144,
+      264,
+      100,
+      171,
+      319,
+      188,
+      389,
+      214,
+      209
+    ],
+    [
+      397,
+      42,
+      343,
+      60,
+      331,
+      78,
+      112,
+      252,
+      360,
+      153,
+      281,
+      163,
+      226,
+      219,
+      230
+    ],
+    [
+      246,
+      338,
+      41,
+      59,
+      272,
+      73,
+      136,
+      401,
+      104,
+      194,
+      270,
+      381,
+      211,
+      216,
+      392
+    ],
+    [
+      242,
+      27,
+      4,
+      355,
+      267,
+      93,
+      121,
+      403,
+      109,
+      378,
+      299,
+      168,
+      222,
+      220,
+      390
+    ],
+    [
+      245,
+      45,
+      31,
+      50,
+      290,
+      345,
+      133,
+      257,
+      367,
+      191,
+      277,
+      174,
+      204,
+      200,
+      213
+    ],
+    [
+      234,
+      25,
+      337,
+      51,
+      320,
+      95,
+      119,
+      262,
+      369,
+      167,
+      305,
+      180,
+      197,
+      227,
+      387
+    ],
+    [
+      237,
+      5,
+      30,
+      356,
+      298,
+      96,
+      134,
+      400,
+      107,
+      376,
+      288,
+      166,
+      221,
+      228,
+      388
+    ],
+    [
+      235,
+      18,
+      10,
+      352,
+      293,
+      90,
+      124,
+      253,
+      102,
+      186,
+      302,
+      161,
+      386,
+      217,
+      395
+    ],
+    [
+      247,
+      17,
+      0,
+      61,
+      291,
+      358,
+      138,
+      262,
+      110,
+      192,
+      274,
+      377,
+      206,
+      221,
+      196
+    ],
+    [
+      240,
+      339,
+      33,
+      48,
+      306,
+      78,
+      148,
+      257,
+      98,
+      165,
+      330,
+      382,
+      231,
+      216,
+      225
+    ],
+    [
+      241,
+      26,
+      28,
+      58,
+      318,
+      359,
+      146,
+      401,
+      117,
+      380,
+      289,
+      175,
+      196,
+      232,
+      389
+    ],
+    [
+      240,
+      2,
+      46,
+      353,
+      298,
+      77,
+      123,
+      259,
+      106,
+      164,
+      323,
+      177,
+      233,
+      387,
+      195
+    ],
+    [
+      245,
+      38,
+      13,
+      93,
+      280,
+      350,
+      127,
+      260,
+      108,
+      182,
+      310,
+      190,
+      211,
+      388,
+      223
+    ],
+    [
+      234,
+      32,
+      23,
+      57,
+      276,
+      349,
+      141,
+      249,
+      111,
+      172,
+      334,
+      384,
+      222,
+      220,
+      386
+    ],
+    [
+      236,
+      22,
+      3,
+      92,
+      290,
+      347,
+      116,
+      405,
+      365,
+      155,
+      273,
+      181,
+      226,
+      202,
+      227
+    ],
+    [
+      397,
+      34,
+      43,
+      49,
+      266,
+      74,
+      360,
+      258,
+      120,
+      152,
+      300,
+      193,
+      391,
+      214,
+      203
+    ],
+    [
+      238,
+      341,
+      14,
+      72,
+      331,
+      75,
+      147,
+      252,
+      373,
+      170,
+      311,
+      157,
+      229,
+      215,
+      390
+    ],
+    [
+      235,
+      21,
+      344,
+      47,
+      301,
+      70,
+      145,
+      403,
+      103,
+      184,
+      328,
+      169,
+      395,
+      218,
+      392
+    ],
+    [
+      396,
+      20,
+      8,
+      71,
+      320,
+      346,
+      140,
+      256,
+      121,
+      183,
+      308,
+      151,
+      394,
+      219,
+      198
+    ],
+    [
+      246,
+      9,
+      35,
+      91,
+      268,
+      81,
+      370,
+      251,
+      110,
+      171,
+      296,
+      185,
+      393,
+      217,
+      224
+    ],
+    [
+      247,
+      335,
+      37,
+      54,
+      286,
+      85,
+      141,
+      406,
+      132,
+      187,
+      309,
+      379,
+      205,
+      201,
+      209
+    ],
+    [
+      243,
+      336,
+      16,
+      67,
+      271,
+      87,
+      107,
+      263,
+      130,
+      150,
+      269,
+      189,
+      207,
+      393,
+      208
+    ],
+    [
+      398,
+      29,
+      40,
+      57,
+      287,
+      80,
+      368,
+      264,
+      371,
+      154,
+      282,
+      173,
+      230,
+      212,
+      199
+    ],
+    [
+      239,
+      36,
+      15,
+      83,
+      292,
+      88,
+      362,
+      261,
+      101,
+      176,
+      332,
+      385,
+      204,
+      232,
+      197
+    ],
+    [
+      244,
+      7,
+      19,
+      94,
+      284,
+      66,
+      366,
+      265,
+      117,
+      159,
+      295,
+      178,
+      389,
+      226,
+      200
+    ],
+    [
+      399,
+      6,
+      39,
+      68,
+      321,
+      355,
+      129,
+      254,
+      135,
+      158,
+      304,
+      375,
+      210,
+      222,
+      213
+    ],
+    [
+      248,
+      11,
+      342,
+      97,
+      293,
+      64,
+      126,
+      402,
+      122,
+      149,
+      329,
+      179,
+      224,
+      395,
+      208
+    ],
+    [
+      237,
+      340,
+      44,
+      50,
+      283,
+      76,
+      113,
+      404,
+      365,
+      156,
+      294,
+      162,
+      231,
+      217,
+      223
+    ],
+    [
+      242,
+      24,
+      12,
+      89,
+      307,
+      357,
+      114,
+      255,
+      99,
+      383,
+      303,
+      162,
+      227,
+      215,
+      225
+    ],
+    [
+      242,
+      1,
+      21,
+      348,
+      327,
+      73,
+      139,
+      400,
+      100,
+      176,
+      316,
+      376,
+      203,
+      230,
+      209
+    ],
+    [
+      237,
+      337,
+      27,
+      55,
+      314,
+      63,
+      145,
+      253,
+      108,
+      180,
+      324,
+      377,
+      233,
+      207,
+      204
+    ],
+    [
+      398,
+      29,
+      2,
+      82,
+      312,
+      86,
+      374,
+      250,
+      369,
+      160,
+      278,
+      183,
+      213,
+      221,
+      202
+    ],
+    [
+      244,
+      38,
+      336,
+      53,
+      297,
+      79,
+      137,
+      405,
+      109,
+      384,
+      329,
+      173,
+      212,
+      228,
+      229
+    ],
+    [
+      243,
+      22,
+      36,
+      56,
+      333,
+      351,
+      140,
+      252,
+      128,
+      375,
+      332,
+      189,
+      199,
+      210,
+      205
+    ],
+    [
+      399,
+      5,
+      340,
+      62,
+      267,
+      84,
+      146,
+      255,
+      364,
+      190,
+      282,
+      167,
+      200,
+      220,
+      201
+    ],
+    [
+      246,
+      32,
+      344,
+      48,
+      272,
+      79,
+      138,
+      251,
+      125,
+      171,
+      269,
+      194,
+      196,
+      386,
+      390
+    ],
+    [
+      238,
+      40,
+      25,
+      51,
+      275,
+      69,
+      361,
+      265,
+      119,
+      383,
+      294,
+      160,
+      224,
+      216,
+      388
+    ],
+    [
+      396,
+      7,
+      41,
+      65,
+      315,
+      354,
+      136,
+      250,
+      111,
+      187,
+      308,
+      161,
+      392,
+      219,
+      197
+    ],
+    [
+      239,
+      20,
+      45,
+      60,
+      279,
+      62,
+      367,
+      257,
+      115,
+      149,
+      289,
+      177,
+      387,
+      230,
+      211
+    ],
+    [
+      241,
+      30,
+      19,
+      52,
+      317,
+      90,
+      363,
+      258,
+      112,
+      150,
+      274,
+      191,
+      394,
+      214,
+      206
+    ],
+    [
+      248,
+      16,
+      42,
+      58,
+      313,
+      71,
+      372,
+      263,
+      104,
+      178,
+      322,
+      165,
+      391,
+      223,
+      195
+    ],
+    [
+      240,
+      28,
+      17,
+      49,
+      268,
+      355,
+      144,
+      249,
+      131,
+      192,
+      309,
+      151,
+      391,
+      205,
+      198
+    ],
+    [
+      236,
+      4,
+      339,
+      61,
+      307,
+      93,
+      132,
+      406,
+      102,
+      188,
+      302,
+      172,
+      392,
+      218,
+      388
+    ],
+    [
+      235,
+      11,
+      34,
+      74,
+      313,
+      346,
+      142,
+      404,
+      98,
+      184,
+      323,
+      168,
+      389,
+      219,
+      207
+    ]
+  ]
+}

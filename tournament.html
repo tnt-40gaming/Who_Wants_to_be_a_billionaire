@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+
+<html class="dark tw-ready" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>
+@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}
+::-webkit-scrollbar{display:none;}
+
+/* Spotlight Sweeps Animation */
+@keyframes sweep-left {
+  0%, 100% { transform: rotate(-38deg) scaleY(1); opacity: 0.28; }
+  50% { transform: rotate(-10deg) scaleY(1.15); opacity: 0.45; }
+}
+@keyframes sweep-right {
+  0%, 100% { transform: rotate(38deg) scaleY(1); opacity: 0.28; }
+  50% { transform: rotate(10deg) scaleY(1.15); opacity: 0.45; }
+}
+@keyframes pulse-intense {
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(255, 215, 0, 0.4)); }
+  50% { filter: drop-shadow(0 0 26px rgba(255, 215, 0, 0.95)); }
+}
+@keyframes warning-flash {
+  0%, 100% { filter: drop-shadow(0 0 8px rgba(255, 60, 60, 0.4)); }
+  50% { filter: drop-shadow(0 0 28px rgba(255, 50, 50, 1)); }
+}
+@keyframes lock-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+.spotlight-l { animation: sweep-left 8s ease-in-out infinite; transform-origin: top center; }
+.spotlight-r { animation: sweep-right 8.5s ease-in-out infinite; transform-origin: top center; }
+.timer-pulse-fast { animation: pulse-intense 0.9s ease-in-out infinite; }
+.timer-warning { animation: warning-flash 0.5s ease-in-out infinite; }
+.locked-pulse { animation: lock-blink 0.5s ease-in-out infinite; }
+</style><link rel="stylesheet" href="original-styles/tournament.css"/><link href="game.css" rel="stylesheet"/><link rel="stylesheet" href="landscape-original.css"/></head><body class="bg-background font-body-md text-on-surface antialiased min-h-screen relative selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden" data-page="tournament" style="background-image: linear-gradient(rgba(12, 18, 41, 0.85), rgba(7, 12, 36, 0.94)), url('https://lh3.googleusercontent.com/aida-public/AB6AXuDHMrDgPe7byrG3PuHKdNyGjtpUXFiNBi50qGkqO3hfefSs1nNFpneDw6E0AaqviSO1-auTzx4K4YCiEjTRRfVTfbgbfHLmj4KnAck4G3Y2VowOls_yS-DWOs7-LtMbde6jX-hwHbBAzWb3XK35A6d8mC1I2cTddUq2W9o8EQ6ZYaWasuKnhtJE9kk0BbBg3yHEGM-wj_0BVifkPeDVDLff1p_SxBwU3W7gY5Jg3IZzRrWT4IunI70'); background-size: cover; background-position: center center; background-attachment: fixed;"><!-- Dynamic SVG Stage Spotlights Sweeping Across Hot Seat Arena -->
+<div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+<!-- Left Overhead Light Beam -->
+<div class="spotlight-l absolute -top-20 left-1/4 w-[280px] h-[950px] bg-gradient-to-b from-[#00eefc]/45 via-[#00eefc]/15 to-transparent blur-2xl transform"></div>
+<!-- Right Overhead Light Beam -->
+<div class="spotlight-r absolute -top-20 right-1/4 w-[300px] h-[980px] bg-gradient-to-b from-[#ffd700]/40 via-[#ffd700]/12 to-transparent blur-2xl transform"></div>
+<!-- Center Floor Suspense Bloom -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 w-[650px] h-[300px] bg-secondary-container/10 rounded-full blur-[110px]"></div>
+<!-- Deep Blue Core Vignette -->
+<div class="absolute inset-0 bg-[radial-gradient(circle_at_50%_35%,transparent_40%,rgba(7,12,36,0.85)_90%)]"></div>
+</div>
+<main class="relative z-10 w-full pt-20 max-w-7xl mx-auto px-gutter"><div class="flex flex-col w-full">
+<!-- Top Broadcast Telemetry Bar -->
+<section class="w-full flex flex-col md:flex-row items-stretch md:items-center justify-between gap-space-md p-space-md bg-surface-container-lowest/90 backdrop-blur-xl rounded-xl shadow-2xl mb-space-lg relative overflow-hidden">
+<div class="absolute -left-10 top-0 bottom-0 w-32 bg-secondary-container/10 blur-2xl pointer-events-none"></div>
+<div class="absolute -right-10 top-0 bottom-0 w-32 bg-primary-container/10 blur-2xl pointer-events-none"></div>
+<div class="flex items-center gap-space-md min-w-0">
+<div class="relative flex items-center justify-center w-12 h-12 rounded-xl bg-surface-container-high shadow-lg">
+<span class="material-symbols-outlined text-primary-container text-[28px] animate-pulse">trophy</span>
+<span class="absolute -top-1 -right-1 flex h-3.5 w-3.5">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-secondary-container opacity-75"></span>
+<span class="relative inline-flex rounded-full h-3.5 w-3.5 bg-secondary-container"></span>
+</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-2">
+<span class="px-2 py-0.5 rounded-full bg-secondary-container/20 text-secondary-container font-label-sm text-label-sm uppercase tracking-widest font-bold">LIVE STAGE SATELLITE 07</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">// 16:9 ARENA SPECTACLE</span>
+</div>
+<h1 class="font-headline-md text-headline-md uppercase tracking-wider text-primary truncate">Global Championship // Road to $1,000,000,000</h1>
+</div>
+</div>
+<!-- Center Prize Vault Meter -->
+<div class="flex items-center justify-center gap-space-lg px-space-lg py-space-sm bg-surface-container-high/80 rounded-xl shadow-inner">
+<div class="flex flex-col items-center">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest">Grand Bounty Purse</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary-container drop-shadow-[0_0_15px_rgba(255,215,0,0.6)] leading-none">$1,000,000,000</span>
+</div>
+<div class="hidden lg:flex flex-col items-start pl-space-md">
+<span class="font-label-sm text-label-sm text-secondary uppercase font-bold tracking-wider">Apex Jackpot</span>
+<span class="font-body-sm text-body-sm text-on-surface">15 Consecutive Correct Locked</span>
+</div>
+</div>
+<!-- Right Broadcast Status Ticker -->
+<div class="flex items-center gap-space-md justify-end">
+<div class="flex flex-col items-end">
+<div class="flex items-center gap-1.5">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-ping"></span>
+<span class="font-label-md text-label-md text-secondary-container font-bold tracking-widest uppercase">GRAND FINALS HOT SEAT</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">STAGE 4 // QUESTION 14/15 READY</span>
+</div>
+<button class="px-space-md py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm uppercase tracking-wider font-bold shadow-[0_0_20px_rgba(255,215,0,0.4)] hover:brightness-110 active:scale-95 transition-all flex items-center gap-1.5" type="button">
+<span class="material-symbols-outlined text-[20px]">sensors</span>
+        Live Feed
+      </button>
+</div>
+</section>
+<!-- Dynamic Center Hot Seat Showdown Deck -->
+<section class="w-full grid grid-cols-1 xl:grid-cols-12 gap-space-lg mb-space-xl">
+<!-- Left Bracket Wings (Round of 16 & Quarter-Finals) -->
+<div class="xl:col-span-3 flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-md text-label-md text-secondary-container uppercase tracking-wider font-bold flex items-center gap-1">
+<span class="material-symbols-outlined text-[16px]">account_tree</span>
+          Alpha Division // Quarter-Finals
+        </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">WEST WING</span>
+</div>
+<!-- Match Pod 1 (Completed) -->
+<div class="bg-surface-container-low/95 p-space-md rounded-xl shadow-lg relative group transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-space-xs">
+<span>MATCH QF-01</span>
+<span class="text-secondary font-bold">WINNER ADVANCED</span>
+</div>
+<!-- Contender A -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high/60 mb-1.5">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">#1</span>
+<span class="text-body-md font-headline-sm text-primary font-bold truncate">Dr. Aris Vance</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary">USA</span>
+</div>
+<div class="flex items-center gap-1.5 pl-2">
+<span class="font-label-md text-label-md font-bold text-primary-container">15/15</span>
+<span class="material-symbols-outlined text-primary-container text-[16px]">check_circle</span>
+</div>
+</div>
+<!-- Contender B -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest/40 opacity-60">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">#8</span>
+<span class="text-body-md font-headline-sm text-on-surface truncate">Marcus Sterling</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant">GBR</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">11/15</span>
+</div>
+</div>
+<!-- Match Pod 2 (Completed) -->
+<div class="bg-surface-container-low/95 p-space-md rounded-xl shadow-lg relative group transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-space-xs">
+<span>MATCH QF-02</span>
+<span class="text-secondary font-bold">WINNER ADVANCED</span>
+</div>
+<!-- Contender A -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest/40 opacity-60 mb-1.5">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">#5</span>
+<span class="text-body-md font-headline-sm text-on-surface truncate">Nadia Al-Mansoor</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant">UAE</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">12/15</span>
+</div>
+<!-- Contender B -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high/60">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">#4</span>
+<span class="text-body-md font-headline-sm text-primary font-bold truncate">Elena Rostova</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary">DEU</span>
+</div>
+<div class="flex items-center gap-1.5 pl-2">
+<span class="font-label-md text-label-md font-bold text-primary-container">14/15</span>
+<span class="material-symbols-outlined text-primary-container text-[16px]">check_circle</span>
+</div>
+</div>
+</div>
+<!-- Semi-Final Alpha Output -->
+<div class="bg-surface-container-high/80 p-space-md rounded-xl shadow-xl relative overflow-hidden">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary-container mb-space-xs">
+<span class="font-bold">SEMI-FINAL A // TICKET TO BILLION HOT SEAT</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-container/20 text-primary-container font-bold">CLINCHED</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-headline-sm font-bold shadow-md">
+              AV
+            </div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Dr. Aris Vance</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Defeated Rostova (15-13) • 1.88s RT</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-primary-container font-bold uppercase">Finalist 1</span>
+<div class="font-label-lg text-label-lg text-secondary-container font-bold">QUALIFIED</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Center Pinnacle Showcase: THE HOT SEAT CHAMPIONSHIP ARENA (6 Cols) -->
+<div class="xl:col-span-6 flex flex-col justify-between bg-surface-container-lowest/90 backdrop-blur-2xl rounded-2xl p-space-lg shadow-2xl relative overflow-hidden">
+<!-- Stage Header Overlay Banner -->
+<div class="flex items-center justify-between pb-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="px-2.5 py-1 rounded bg-error-container text-error font-label-sm text-label-sm uppercase font-bold tracking-widest flex items-center gap-1 animate-pulse">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+            ARENA MATCH POINT
+          </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant tracking-wider">HOT SEAT TABLE // STAGE 01</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-label-md text-label-md text-primary-container font-bold tracking-widest">$1,000,000,000 ON THE LINE</span>
+</div>
+</div>
+<!-- Duel Showcase: Contender Left VS Contender Right -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-lg items-center relative my-space-md">
+<!-- Left Finalist: Dr. Aris Vance -->
+<div class="flex flex-col items-center text-center p-space-md bg-surface-container-low/80 rounded-xl relative group">
+<div class="relative mb-space-sm">
+<div class="w-24 h-24 rounded-full bg-surface-container-high flex items-center justify-center shadow-[0_0_25px_rgba(0,238,252,0.4)] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Close up dramatic studio portrait of an intensely focused intellectual male contestant Dr. Aris Vance in his early 40s wearing a modern charcoal tailored blazer. Moody arena studio lighting with deep blue and golden volumetric reflections on his glasses." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoFvCEHZc8fJf0_aPC0DXp5N9gkew00zyAUtM9z_Nl_1VlvbIX3bP5az_tkgRD6R5JX8DI_J2s6WVCicDumqnw4js47eBTqFFSaduQmj-ampYlKDojZYpXoESHxudRdspN2ejBKVNAHySReCfiDSXUrxw_HE0qowh42784qd0ks3DPf-M7Pf1mByaAMy7_UWFGLFYgfHpXnyYq9UX7wn9hIVo9FvZwfoAvZ2xXqw"/>
+</div>
+<span class="absolute -bottom-1 -right-1 px-2 py-0.5 rounded-full bg-primary-container text-on-primary-container font-label-sm text-label-sm font-bold shadow-md">
+              SEED #1
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Dr. Aris Vance</h3>
+<span class="font-label-sm text-label-sm text-secondary-container uppercase tracking-wider mb-space-sm">Cognitive Neuroscientist • USA</span>
+<!-- Performance Radar Mini Stats -->
+<div class="w-full grid grid-cols-3 gap-1 bg-surface-container-lowest/80 p-2 rounded-lg text-center">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">ACCURACY</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">98.4%</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">AVG SPEED</span>
+<span class="font-label-md text-label-md font-bold text-secondary">1.92s</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">LIFELINES</span>
+<span class="font-label-md text-label-md font-bold text-primary">2 / 4 Left</span>
+</div>
+</div>
+<!-- Current Live Question Status -->
+<div class="mt-space-sm w-full py-1.5 px-space-sm rounded bg-primary-container/20 text-primary-container font-label-sm text-label-sm font-bold flex items-center justify-between">
+<span>QUESTION 14 REACHED</span>
+<span class="material-symbols-outlined text-[16px]">lock_open</span>
+</div>
+</div>
+<!-- Center VS Emblems with Question Meter -->
+<div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-20 flex flex-col items-center pointer-events-none">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary-container font-headline-sm font-bold flex items-center justify-center shadow-[0_0_20px_rgba(255,215,0,0.8)]">
+            VS
+          </div>
+<span class="font-label-sm text-label-sm text-primary font-bold tracking-widest mt-1 bg-surface-container-lowest/90 px-2 py-0.5 rounded shadow">QUESTION 14</span>
+</div>
+<!-- Right Finalist: Kenji Takahashi -->
+<div class="flex flex-col items-center text-center p-space-md bg-surface-container-low/80 rounded-xl relative group">
+<div class="relative mb-space-sm">
+<div class="w-24 h-24 rounded-full bg-surface-container-high flex items-center justify-center shadow-[0_0_25px_rgba(255,215,0,0.35)] overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Dramatic studio arena photograph of Kenji Takahashi, a charismatic 30-year-old game theory specialist and computational linguist from Tokyo wearing a sleek dark navy tournament suit, focused intensely under golden studio spotlights with neon blue backdrop halo." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIqKBec8gKEbFpKHvj0KxH9NBgokjIMA3z5OVG-ZcW7H_5h0c7FQJ6q56F6b_nc6yoAefFVU2fDU16RFLzrRZYwesTVM0yFoQlsn0wvqEoHPt9kvIE0sBWPVi3L66ZsHloNq-RWeWzaoYpcOYolFhhPwCSpiVDbVHatbnkko761snQSEcUzAXjWmK1eU1GbCfpzXyNAByYx7Q8mFqQfgCM-U8ZifoFv9K9_C0Baw"/>
+</div>
+<span class="absolute -bottom-1 -right-1 px-2 py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm font-bold shadow-md">
+              SEED #2
+            </span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary font-bold">Kenji Takahashi</h3>
+<span class="font-label-sm text-label-sm text-secondary-container uppercase tracking-wider mb-space-sm">Game Theory Pioneer • JPN</span>
+<!-- Performance Radar Mini Stats -->
+<div class="w-full grid grid-cols-3 gap-1 bg-surface-container-lowest/80 p-2 rounded-lg text-center">
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">ACCURACY</span>
+<span class="font-label-md text-label-md font-bold text-primary-container">97.9%</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">AVG SPEED</span>
+<span class="font-label-md text-label-md font-bold text-secondary">2.08s</span>
+</div>
+<div>
+<span class="block font-label-sm text-label-sm text-on-surface-variant">LIFELINES</span>
+<span class="font-label-md text-label-md font-bold text-primary">1 / 4 Left</span>
+</div>
+</div>
+<!-- Current Live Question Status -->
+<div class="mt-space-sm w-full py-1.5 px-space-sm rounded bg-secondary-container/20 text-secondary-container font-label-sm text-label-sm font-bold flex items-center justify-between">
+<span>QUESTION 14 REACHED</span>
+<span class="material-symbols-outlined text-[16px]">lock_open</span>
+</div>
+</div>
+</div>
+<!-- Radar Comparison & Question 15 Escalation Banner -->
+<div class="p-space-md bg-surface-container-high/70 rounded-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-lowest flex items-center justify-center text-primary-container shadow">
+<span class="material-symbols-outlined text-[24px]">timer</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Sudden Death Hot Seat Clock</span>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-md text-headline-md text-primary font-bold">00:42.18</span>
+<span class="font-label-sm text-label-sm text-secondary-container font-bold">DECISION WINDOW</span>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-space-sm w-full md:w-auto">
+<button class="flex-1 md:flex-initial px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary-container font-headline-sm text-headline-sm uppercase tracking-wider font-bold shadow-[0_0_20px_rgba(255,215,0,0.5)] hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2" type="button">
+<span class="material-symbols-outlined text-[20px]">play_circle</span>
+            Enter Hot Seat Broadcast
+          </button>
+</div>
+</div>
+</div>
+<!-- Right Bracket Wings (Semi-Finals & Quarter-Finals) -->
+<div class="xl:col-span-3 flex flex-col justify-between gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">EAST WING</span>
+<span class="font-label-md text-label-md text-secondary-container uppercase tracking-wider font-bold flex items-center gap-1">
+          Beta Division // Quarter-Finals
+          <span class="material-symbols-outlined text-[16px]">account_tree</span>
+</span>
+</div>
+<!-- Match Pod 3 (Completed) -->
+<div class="bg-surface-container-low/95 p-space-md rounded-xl shadow-lg relative group transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-space-xs">
+<span>MATCH QF-03</span>
+<span class="text-secondary font-bold">WINNER ADVANCED</span>
+</div>
+<!-- Contender A -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high/60 mb-1.5">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">#2</span>
+<span class="text-body-md font-headline-sm text-primary font-bold truncate">Kenji Takahashi</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary">JPN</span>
+</div>
+<div class="flex items-center gap-1.5 pl-2">
+<span class="font-label-md text-label-md font-bold text-primary-container">15/15</span>
+<span class="material-symbols-outlined text-primary-container text-[16px]">check_circle</span>
+</div>
+</div>
+<!-- Contender B -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest/40 opacity-60">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">#7</span>
+<span class="text-body-md font-headline-sm text-on-surface truncate">Zara Dubois</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant">FRA</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">10/15</span>
+</div>
+</div>
+<!-- Match Pod 4 (Completed) -->
+<div class="bg-surface-container-low/95 p-space-md rounded-xl shadow-lg relative group transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-on-surface-variant mb-space-xs">
+<span>MATCH QF-04</span>
+<span class="text-secondary font-bold">WINNER ADVANCED</span>
+</div>
+<!-- Contender A -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-high/60 mb-1.5">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-primary-container font-bold">#3</span>
+<span class="text-body-md font-headline-sm text-primary font-bold truncate">Mateo Silva</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container-highest text-secondary">BRA</span>
+</div>
+<div class="flex items-center gap-1.5 pl-2">
+<span class="font-label-md text-label-md font-bold text-primary-container">14/15</span>
+<span class="material-symbols-outlined text-primary-container text-[16px]">check_circle</span>
+</div>
+</div>
+<!-- Contender B -->
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-lowest/40 opacity-60">
+<div class="flex items-center gap-2 min-w-0">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-bold">#6</span>
+<span class="text-body-md font-headline-sm text-on-surface truncate">Chloe Lindqvist</span>
+<span class="text-[11px] px-1.5 py-0.2 rounded bg-surface-container text-on-surface-variant">SWE</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface-variant">13/15</span>
+</div>
+</div>
+<!-- Semi-Final Beta Output -->
+<div class="bg-surface-container-high/80 p-space-md rounded-xl shadow-xl relative overflow-hidden">
+<div class="flex items-center justify-between text-label-sm font-label-sm text-secondary-container mb-space-xs">
+<span class="font-bold">SEMI-FINAL B // TICKET TO BILLION HOT SEAT</span>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded bg-primary-container/20 text-primary-container font-bold">CLINCHED</span>
+</div>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-headline-sm font-bold shadow-md">
+              KT
+            </div>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Kenji Takahashi</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Defeated Silva (15-14) • 2.04s RT</div>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-sm text-label-sm text-secondary-container font-bold uppercase">Finalist 2</span>
+<div class="font-label-lg text-label-lg text-secondary-container font-bold">QUALIFIED</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bottom Telemetry: Bounty Allocations, Audience Pulse & Bracket Navigation -->
+<section class="w-full grid grid-cols-1 lg:grid-cols-12 gap-space-lg mb-space-xl">
+<!-- Prize Distribution Vault Breakdown (5 Cols) -->
+<div class="lg:col-span-5 bg-surface-container-low/90 backdrop-blur-xl p-space-lg rounded-2xl shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[22px]">paid</span>
+<h2 class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary">Tournament Purse Allocation</h2>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">ESCROW GUARANTEED</span>
+</div>
+<div class="space-y-space-sm">
+<!-- 1st Place: $1B -->
+<div class="flex items-center justify-between p-space-sm bg-primary-container/10 rounded-xl">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-primary-container text-on-primary-container flex items-center justify-center font-bold font-headline-sm">1</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Grand Champion</div>
+<div class="font-label-sm text-label-sm text-primary-container">Ultimate Hot Seat Victor</div>
+</div>
+</div>
+<span class="font-headline-md text-headline-md text-primary-container font-bold tracking-tight">$1,000,000,000</span>
+</div>
+<!-- 2nd Place: $100M -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container-high/60 rounded-xl">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-highest text-secondary-container flex items-center justify-center font-bold font-headline-sm">2</span>
+<div>
+<div class="font-headline-sm text-headline-sm text-primary font-bold">Runner-Up Finalist</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Grand Finale Defeat</div>
+</div>
+</div>
+<span class="font-headline-sm text-headline-sm text-secondary font-bold">$100,000,000</span>
+</div>
+<!-- 3rd & 4th Place: $25M each -->
+<div class="flex items-center justify-between p-space-sm bg-surface-container/40 rounded-xl">
+<div class="flex items-center gap-space-sm">
+<span class="w-8 h-8 rounded-lg bg-surface-container-high text-on-surface-variant flex items-center justify-center font-bold font-label-md">3-4</span>
+<div>
+<div class="font-body-md text-body-md text-on-surface font-bold">Semi-Finalists (2 Players)</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Rostova &amp; Silva</div>
+</div>
+</div>
+<span class="font-label-lg text-label-lg text-on-surface font-bold">$25,000,000 ea</span>
+</div>
+</div>
+</div>
+<!-- Spectator Prediction & Crowd Consensus (4 Cols) -->
+<div class="lg:col-span-4 bg-surface-container-low/90 backdrop-blur-xl p-space-lg rounded-2xl shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-[22px]">how_to_vote</span>
+<h2 class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary">Live Crowd Prediction</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-container font-bold animate-pulse">2.4M VOTES</span>
+</div>
+<div class="space-y-space-md">
+<!-- Vote Comparison Bar -->
+<div>
+<div class="flex items-center justify-between font-label-md text-label-md font-bold mb-1.5">
+<span class="text-primary-container">Dr. Vance 68%</span>
+<span class="text-secondary-container">Takahashi 32%</span>
+</div>
+<div class="w-full h-3 rounded-full bg-surface-container-highest overflow-hidden flex">
+<div class="h-full bg-primary-container transition-all duration-500" style="width: 68%;"></div>
+<div class="h-full bg-secondary-container transition-all duration-500" style="width: 32%;"></div>
+</div>
+</div>
+<!-- Spectator Consensus Quotes -->
+<div class="p-space-sm rounded-xl bg-surface-container-high/60 flex items-start gap-space-sm">
+<span class="material-symbols-outlined text-secondary-container text-[20px] mt-0.5">query_stats</span>
+<div class="text-body-sm font-body-sm text-on-surface-variant">
+<strong class="text-primary font-bold">AI Probability Engine:</strong> Vance maintains an edge on Science &amp; Global History; Takahashi exhibits higher speed in Theoretical Maths &amp; Cryptography.
+          </div>
+</div>
+<!-- Cast Your Bet CTA -->
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high hover:bg-surface-bright text-secondary font-label-md text-label-md font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">sports_score</span>
+          Lock In Spectator Prediction (+500 XP)
+        </button>
+</div>
+</div>
+<!-- Quick Switcher & Stage Selector Controls (3 Cols) -->
+<div class="lg:col-span-3 bg-surface-container-low/90 backdrop-blur-xl p-space-lg rounded-2xl shadow-xl flex flex-col justify-between">
+<div class="flex items-center justify-between pb-space-sm mb-space-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-on-surface-variant text-[22px]">settings_input_component</span>
+<h2 class="font-headline-sm text-headline-sm uppercase tracking-wider text-primary">Stage Feeds</h2>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<button class="w-full p-2.5 rounded-xl bg-primary-container text-on-primary-container font-headline-sm text-headline-sm font-bold uppercase tracking-wider flex items-center justify-between shadow-[0_0_15px_rgba(255,215,0,0.3)]" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">visibility</span>
+<span>Championship Hot Seat</span>
+</div>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+<button class="w-full p-2.5 rounded-xl bg-surface-container-high hover:bg-surface-bright text-on-surface font-headline-sm text-headline-sm font-bold uppercase tracking-wider flex items-center justify-between transition-colors" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container text-[20px]">table_chart</span>
+<span>Complete 16-Player Seedings</span>
+</div>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+<button class="w-full p-2.5 rounded-xl bg-surface-container-high hover:bg-surface-bright text-on-surface font-headline-sm text-headline-sm font-bold uppercase tracking-wider flex items-center justify-between transition-colors" type="button">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container text-[20px]">history_toggle_off</span>
+<span>Archive Replays (QF 1-4)</span>
+</div>
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+<div class="pt-space-sm flex items-center justify-between font-label-sm text-label-sm text-on-surface-variant">
+<span>BROADCAST DELAY: 0.12s</span>
+<span class="text-secondary font-bold">4K 60FPS HDR</span>
+</div>
+</div>
+</section>
+</div></main><footer class="relative z-10 w-full mt-space-xl bg-surface-container-lowest/90 backdrop-blur-md py-space-lg border-t border-surface-container/60"><div class="max-w-7xl mx-auto px-gutter flex flex-col md:flex-row items-center justify-between gap-space-md"><div class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary-fixed-dim text-[20px]">live_tv</span><span class="font-label-md text-label-md text-on-surface-variant tracking-widest uppercase">Stage Broadcast Transmission // Orbit-7 Engine</span></div><div class="font-body-sm text-body-sm text-on-surface-variant">© 2025 Who Wants To Be A Billionaire Global Arena. All Rights Reserved.</div></div></footer>
+<script src="questions.js"></script><script src="landscape-original.js"></script><script src="game.js"></script></body></html>

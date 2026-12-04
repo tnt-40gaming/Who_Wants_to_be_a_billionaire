@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+
+<html class="dark tw-ready" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;600&amp;family=JetBrains+Mono:wght@500;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><link rel="stylesheet" href="original-styles/vault.css"/><link href="game.css" rel="stylesheet"/><link rel="stylesheet" href="landscape-original.css"/></head><body class="bg-background font-body-md text-on-surface antialiased" data-page="vault"><aside class="fixed left-0 top-0 h-full w-72 bg-surface-container-lowest/90 backdrop-blur-xl z-50 flex flex-col justify-between py-margin px-space-md shadow-[0_4px_30px_rgba(0,0,0,0.5)]"><div class="flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm px-space-sm"><div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container shadow-[0_0_15px_rgba(255,215,0,0.25)]"><span class="material-symbols-outlined text-[24px]">token</span></div><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-primary tracking-tight leading-none">BILLIONAIRE</span><span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase tracking-widest mt-space-xs">Control Center</span></div></div><div class="px-space-sm"><div class="bg-surface-container-low/70 rounded-lg p-space-sm flex items-center justify-between"><div class="flex items-center gap-space-xs"><div class="w-2 h-2 rounded-full bg-secondary-container animate-pulse"></div><span class="font-label-sm text-label-sm text-secondary">BROADCAST LIVE</span></div><span class="font-label-sm text-label-sm text-primary-container font-bold">STAGE A</span></div></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-surface-container-high text-primary font-bold shadow-[0_0_15px_rgba(0,238,252,0.15)]"><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="hot-seat" href="#"><span class="material-symbols-outlined text-[20px] text-secondary-fixed-dim">podium</span><span class="font-headline-sm text-headline-sm text-[15px]">Hot Seat</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="money-ladder" href="#"><span class="material-symbols-outlined text-[20px] text-primary-container">stairs</span><span class="font-headline-sm text-headline-sm text-[15px]">Money Ladder</span></a><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg transition-all bg-surface-container-high text-primary font-bold shadow-[0_0_15px_rgba(0,238,252,0.15)]" data-path="player-vault" href="#"><span class="material-symbols-outlined text-[20px] text-secondary">lock</span><span class="font-headline-sm text-headline-sm text-[15px]">Player Vault</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="leaderboard" href="#"><span class="material-symbols-outlined text-[20px] text-on-surface-variant">military_tech</span><span class="font-headline-sm text-headline-sm text-[15px]">Leaderboard</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-lg text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-all" data-path="host-control" href="#"><span class="material-symbols-outlined text-[20px] text-tertiary-container">settings_remote</span><span class="font-headline-sm text-headline-sm text-[15px]">Host Control</span></a></nav></div><div class="flex flex-col gap-space-sm px-space-sm"><div class="p-space-sm rounded-lg bg-surface-container-low flex flex-col gap-space-xs"><div class="flex justify-between items-center"><span class="font-label-sm text-label-sm text-outline">TOP PRIZE POOL</span><span class="font-label-md text-label-md text-primary-container">$1,000,000,000</span></div><div class="w-full h-1 bg-surface-container-highest rounded-full overflow-hidden"><div class="h-full bg-gradient-to-r from-secondary-container to-primary-container w-3/4"></div></div></div><div class="flex items-center justify-between text-on-surface-variant pt-space-xs"><span class="font-label-sm text-label-sm text-outline">ESCROW STATUS</span><span class="font-label-sm text-label-sm text-secondary-fixed">SYNCHRONIZED</span></div></div></aside><div class="pl-72 min-h-screen flex flex-col bg-background"><main class="w-full pt-16 flex-1 bg-background"><div class="flex flex-col w-full relative">
+<!-- Dynamic Atmospheric Arena Background -->
+<div class="relative w-full overflow-hidden min-h-[420px] bg-surface-container-lowest">
+<div class="absolute inset-0 bg-cover bg-center opacity-35 mix-blend-screen scale-105 transform hover:scale-100 transition-transform duration-1000 ease-out" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBCI8THGffZe0SpeRlA1WW4e_8Po03xDB8tS1VZg9LyBclICqkmb7Bmd98d0OHaM8mx5ei6VbrplIzD1P6x76W3bS4ACCDKZESPXxnj_fzQ3j6tP2IvOnhXrxKSZeSfyJsQhUxNup3R0kWImouUOgn3T-KxrU6gkjTPsXEINpzpjNh0XZLGF9ia9D-GcIrzVgtLBGDpw7jEd4YszYdJVJ9enLl2wLjtRlYEcFUC1UnWxvT6BJwWLzA')"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-surface-container-lowest/80 to-transparent"></div>
+<div class="absolute inset-0 bg-radial from-secondary-container/10 via-transparent to-background/95"></div>
+<!-- Live Broadcast Overhead Telemetry Bar -->
+<div class="relative px-space-xl pt-space-lg pb-space-md flex flex-wrap items-center justify-between gap-space-md border-b border-surface-variant/40 backdrop-blur-md">
+<div class="flex items-center gap-space-md">
+<div class="flex items-center gap-space-xs px-space-sm py-space-xs rounded-full bg-surface-container-high/80 text-secondary-fixed">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary-container animate-ping"></span>
+<span class="font-label-sm text-label-sm tracking-widest uppercase">TRANSMISSION ACTIVE</span>
+</div>
+<div class="flex items-center gap-space-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-primary-container">verified</span>
+<span class="font-label-sm text-label-sm tracking-wider">KYC_SOVEREIGN_AUTHENTICATED</span>
+</div>
+<div class="hidden xl:flex items-center gap-space-xs text-outline">
+<span class="font-label-sm text-label-sm">ESCROW ROUTE:</span>
+<span class="font-label-sm text-label-sm text-secondary font-mono">0x9F4A•77C1•BILLION•88E2</span>
+</div>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-secondary-fixed text-label-sm font-label-sm flex items-center gap-space-xs shadow-md transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">qr_code_2</span>
+<span>EXPORT DOSSIER</span>
+</button>
+<button class="px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-headline-sm text-[13px] flex items-center gap-space-xs shadow-[0_0_20px_rgba(255,215,0,0.35)] hover:bg-primary-fixed transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">shield_person</span>
+<span>MATCHMAKING QUEUE</span>
+</button>
+</div>
+</div>
+<!-- Contestant Dossier Hero Banner -->
+<div class="relative px-space-xl py-space-xl flex flex-col lg:flex-row items-start lg:items-center justify-between gap-space-xl">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg">
+<!-- Contestant Holographic Avatar Ring -->
+<div class="relative group">
+<div class="absolute -inset-1 rounded-2xl bg-gradient-to-tr from-secondary-container via-primary-container to-secondary-fixed opacity-75 blur-md group-hover:opacity-100 transition-opacity"></div>
+<div class="relative w-28 h-28 sm:w-32 sm:h-32 rounded-2xl bg-surface-container-high overflow-hidden shadow-2xl flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Intense close-up cinematic portrait of Alexander Vance, a distinguished 38-year-old intellectual billionaire quiz master in a navy cybernetic tailored tuxedo with subtle gold lapel circuitry, stage lighting refracting blue and amber beams across his sharp features, ultra-realistic broadcast quality 8k." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjffPnUZH25Q-v27cVuvlfgrqf5LHFnYCt6SU5EKtygW1cYo1KysZHKYW5IdKYmtUdOIbaTneOKgS9rJ76r_2kNbWebzZmy5JjDO2IweGMFjillIIo3TvZ0ZkEYa5f83q4R__NhW5u5eh1qMs9xYU7JK5918TC3bubmrThYOLHYtVbebNePWJU2i9RYkqD7oxoq-0mT0xzYMb4_rA3Kzho6eKMiLZwDs4zl4g-aQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/90 via-transparent to-transparent"></div>
+<div class="absolute bottom-1 right-1 px-space-xs py-0.5 rounded bg-primary-container text-on-primary font-label-sm text-label-sm font-bold shadow">
+              LVL 88
+            </div>
+</div>
+<div class="absolute -top-2 -right-2 w-7 h-7 rounded-full bg-secondary-container text-on-secondary flex items-center justify-center shadow-[0_0_12px_rgba(0,238,252,0.8)]">
+<span class="material-symbols-outlined text-[18px]">crown</span>
+</div>
+</div>
+<!-- Identity & Status Badges -->
+<div class="flex flex-col gap-space-xs">
+<div class="flex flex-wrap items-center gap-space-sm">
+<span class="px-space-sm py-0.5 rounded-full bg-primary-container/20 text-primary-container font-label-sm text-label-sm uppercase tracking-widest">SOVEREIGN TITAN</span>
+<span class="px-space-sm py-0.5 rounded-full bg-secondary-container/20 text-secondary-fixed-dim font-label-sm text-label-sm tracking-wider">RANK #1 GLOBAL</span>
+<span class="px-space-sm py-0.5 rounded-full bg-surface-container text-outline font-label-sm text-label-sm">SEASON 12 CHAMPION</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary tracking-tight font-bold drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">
+            Alexander Vance
+          </h1>
+<div class="flex flex-wrap items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-secondary">psychology</span>
+              Cognitive Index: <strong class="text-secondary-fixed font-headline-sm text-[14px]">IQ 99.9th %ile</strong>
+</span>
+<span class="text-surface-variant">•</span>
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary-container">speed</span>
+              Average Lock Speed: <strong class="text-primary font-headline-sm text-[14px]">11.8s</strong>
+</span>
+<span class="text-surface-variant">•</span>
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-tertiary-fixed-dim">workspace_premium</span>
+              Grandmaster Clears: <strong class="text-on-surface font-headline-sm text-[14px]">19 / 20</strong>
+</span>
+</div>
+</div>
+</div>
+<!-- Quick Telemetry Micro-Pillars -->
+<div class="grid grid-cols-3 gap-space-sm sm:gap-space-md bg-surface-container-low/80 backdrop-blur-xl p-space-md rounded-2xl shadow-xl w-full lg:w-auto">
+<div class="flex flex-col items-center justify-center p-space-sm text-center">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">WIN RATE</span>
+<span class="font-headline-lg text-headline-lg text-secondary-container font-bold leading-none mt-space-xs">95.0%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">19W - 1L Match</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm text-center bg-surface-container/60 rounded-xl">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">HOT SEAT HOURS</span>
+<span class="font-headline-lg text-headline-lg text-primary font-bold leading-none mt-space-xs">48.2h</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed mt-1">Prime Arena Time</span>
+</div>
+<div class="flex flex-col items-center justify-center p-space-sm text-center">
+<span class="font-label-sm text-label-sm text-outline uppercase tracking-widest">CROWD APPROVAL</span>
+<span class="font-headline-lg text-headline-lg text-primary-container font-bold leading-none mt-space-xs">99.4%</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant mt-1">1.4M Audience Polls</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Primary Dashboard Grid Content -->
+<div class="px-space-xl py-space-lg flex flex-col gap-space-xl -mt-4 z-10">
+<!-- Row 1: Sovereign Vault Master Card & Lifeline Reserves -->
+<div class="grid grid-cols-1 xl:grid-cols-3 gap-space-lg">
+<!-- Sovereign Vault Balance Card (Spans 2 Columns) -->
+<div class="xl:col-span-2 relative overflow-hidden rounded-2xl bg-gradient-to-br from-surface-container-high via-surface-container to-surface-container-low p-space-xl shadow-2xl flex flex-col justify-between">
+<!-- Laser Accent Line & Corner Ornaments -->
+<div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-secondary-container via-primary-container to-secondary-fixed"></div>
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary-container/5 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary-container shadow-[0_0_20px_rgba(255,215,0,0.3)]">
+<span class="material-symbols-outlined text-[28px]">account_balance_wallet</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-headline-sm text-primary tracking-tight">SOVEREIGN ESCROW VAULT</span>
+<span class="font-label-sm text-label-sm text-secondary-fixed-dim uppercase tracking-widest font-mono">ENCRYPTED L1 HYPER-LEDGER</span>
+</div>
+</div>
+<div class="flex items-center gap-space-xs bg-surface-container-highest/80 px-space-md py-space-xs rounded-full">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-md text-label-md text-primary font-bold">SOVEREIGN TIER ACTIVE</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-lg mt-space-sm">
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-outline tracking-wider uppercase">LIFETIME BANKED WEALTH</span>
+<div class="flex items-baseline gap-space-xs mt-space-xs">
+<span class="font-headline-xl text-headline-xl sm:text-[48px] text-primary-container font-mono tracking-tight drop-shadow-[0_0_25px_rgba(255,215,0,0.35)]">
+                  $1,252,400,000
+                </span>
+<span class="font-label-md text-label-md text-secondary-fixed uppercase">USD</span>
+</div>
+<div class="flex items-center gap-space-sm mt-space-xs text-on-surface-variant font-label-sm text-label-sm">
+<span class="text-secondary-fixed-dim flex items-center gap-0.5">
+<span class="material-symbols-outlined text-[14px]">trending_up</span>
+                  +2.4% APY Sovereign Bond Yield
+                </span>
+<span>•</span>
+<span class="text-outline">+$82,328 / day accrue</span>
+</div>
+</div>
+<!-- Vault Cryptographic Address Card -->
+<div class="bg-surface-container-lowest/80 rounded-xl p-space-md flex flex-col gap-space-xs md:max-w-xs w-full backdrop-blur-md">
+<div class="flex justify-between items-center text-outline font-label-sm text-label-sm">
+<span>ESCROW CONTRACT</span>
+<button class="hover:text-secondary text-on-surface-variant transition-colors flex items-center gap-0.5" type="button">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span>COPY</span>
+</button>
+</div>
+<span class="font-label-md text-label-md text-secondary font-mono tracking-wider truncate">
+                0x9F4A•77C1•BILLION•88E2
+              </span>
+<div class="flex items-center justify-between text-[11px] text-on-surface-variant pt-1">
+<span>Multi-Sig: Host + Auditor + Vance</span>
+<span class="text-secondary-fixed">INSTANT LIQUIDITY</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Integrated Ledger Visual Progression Strip -->
+<div class="mt-space-xl pt-space-md border-t border-surface-variant/40 flex flex-col gap-space-sm">
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[14px] text-primary-container">stairs</span>
+              Trophy Milestone Tier: Apollo Level 15 ($1B Plateau Cleared)
+            </span>
+<span class="text-primary-container font-mono font-bold">100% TOURNAMENT CAP REACHED</span>
+</div>
+<div class="w-full h-2 rounded-full bg-surface-container-lowest overflow-hidden p-0.5 flex">
+<div class="h-full bg-gradient-to-r from-secondary-container via-primary-container to-secondary-fixed rounded-full w-full shadow-[0_0_15px_rgba(255,215,0,0.6)]"></div>
+</div>
+<div class="flex justify-between items-center text-[11px] text-outline font-label-sm">
+<span>$500K Safe Net</span>
+<span>$50M Safe Net</span>
+<span>$500M Master Tier</span>
+<span class="text-primary font-bold">$1,000,000,000 Sovereign Cap</span>
+</div>
+</div>
+</div>
+<!-- Lifeline Armory & Perks Quick Stash -->
+<div class="rounded-2xl bg-surface-container p-space-xl shadow-xl flex flex-col justify-between relative overflow-hidden">
+<div class="absolute -top-12 -right-12 w-40 h-40 bg-secondary-container/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[22px]">auto_fix_high</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">LIFELINE ARMORY</h2>
+</div>
+<button class="px-space-sm py-1 rounded bg-surface-container-high hover:bg-surface-bright text-secondary-fixed-dim font-label-sm text-label-sm uppercase tracking-wider flex items-center gap-1 transition-all" type="button">
+<span>STORE</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</button>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Tactical reserves ready for instant mobilization during Hot Seat Broadcast matches.
+          </p>
+<!-- Stored Perks List -->
+<div class="flex flex-col gap-space-sm mt-space-xs">
+<!-- 50:50 Token -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary-container shadow-[0_0_10px_rgba(0,238,252,0.2)]">
+<span class="font-headline-sm text-[14px] font-bold">50:50</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] text-on-surface">Dual Eliminator</span>
+<span class="font-label-sm text-label-sm text-outline">Removes 2 incorrect choices</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg text-primary-container font-mono font-bold">14</span>
+<span class="block font-label-sm text-[10px] text-outline">CHARGES</span>
+</div>
+</div>
+<!-- Host Direct Relay -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-primary-container shadow-[0_0_10px_rgba(255,215,0,0.2)]">
+<span class="material-symbols-outlined text-[20px]">record_voice_over</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] text-on-surface">Host Direct Relay</span>
+<span class="font-label-sm text-label-sm text-outline">Uncensored Host Hint (45s)</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg text-primary-container font-mono font-bold">8</span>
+<span class="block font-label-sm text-[10px] text-outline">ACTIVE</span>
+</div>
+</div>
+<!-- Audience Pulse Radar -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-secondary shadow-[0_0_10px_rgba(211,251,255,0.2)]">
+<span class="material-symbols-outlined text-[20px]">groups_3</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] text-on-surface">Audience Pulse Radar</span>
+<span class="font-label-sm text-label-sm text-outline">AI aggregate studio consensus</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg text-primary-container font-mono font-bold">5</span>
+<span class="block font-label-sm text-[10px] text-outline">STASHED</span>
+</div>
+</div>
+<!-- Swap Subject Matrix -->
+<div class="p-space-sm rounded-xl bg-surface-container-low flex items-center justify-between group hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-10 h-10 rounded-lg bg-surface-container-highest flex items-center justify-center text-tertiary-fixed-dim">
+<span class="material-symbols-outlined text-[20px]">change_circle</span>
+</div>
+<div class="flex flex-col">
+<span class="font-headline-sm text-[14px] text-on-surface">Matrix Category Swap</span>
+<span class="font-label-sm text-label-sm text-outline">Replace level 10-15 query</span>
+</div>
+</div>
+<div class="text-right">
+<span class="font-label-lg text-label-lg text-primary-container font-mono font-bold">3</span>
+<span class="block font-label-sm text-[10px] text-outline">CHARGES</span>
+</div>
+</div>
+</div>
+</div>
+<button class="mt-space-md w-full py-space-sm px-space-md rounded-xl bg-gradient-to-r from-secondary-container/20 to-primary-container/20 text-secondary-fixed hover:text-primary hover:from-secondary-container/30 hover:to-primary-container/30 font-headline-sm text-[14px] flex items-center justify-center gap-space-xs transition-all shadow-md" type="button">
+<span class="material-symbols-outlined text-[18px]">add_shopping_cart</span>
+<span>RECHARGE ARMORY SLOTS</span>
+</button>
+</div>
+</div>
+<!-- Row 2: Sovereign Trophy & Holographic Artifacts Cabinet -->
+<div class="flex flex-col gap-space-md">
+<div class="flex flex-wrap items-center justify-between gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">military_tech</span>
+</div>
+<div>
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight font-bold">HOLOGRAPHIC TROPHY CABINET</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Immutable high-stakes tournament honors minted onto broadcast records.</p>
+</div>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="px-space-sm py-1 rounded bg-surface-container-high text-primary-container text-label-sm font-label-sm" type="button">ALL (16)</button>
+<button class="px-space-sm py-1 rounded bg-surface-container text-outline hover:text-on-surface text-label-sm font-label-sm" type="button">TIER 15 ONLY</button>
+<button class="px-space-sm py-1 rounded bg-surface-container text-outline hover:text-on-surface text-label-sm font-label-sm" type="button">HONORS</button>
+</div>
+</div>
+<!-- 4 Holographic Display Artifact Cases -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-space-lg">
+<!-- Artifact 1: Sovereign Scepter -->
+<div class="group relative rounded-2xl bg-surface-container p-space-md shadow-xl hover:shadow-[0_0_30px_rgba(255,215,0,0.25)] transition-all flex flex-col justify-between overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-primary-container/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative w-full h-44 rounded-xl bg-surface-container-lowest overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic ornate golden sovereign scepter floating horizontally inside a holographic cylindrical display case, emitting faint golden particle dust and cyan neon laser rings, 3d render broadcast prop." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvaiuHlabq3GjTkXJgpGmpRKz_T1od_upl83PWHBs2tbD4bOf55PIHb_QzenV-jLBEXNyj_R8-NpclyZ9DcjOTr_zRjfPrC8tUu1f5ZfG0sHiyW3Z65HkMv6vEWXHld8yeBPV4OQHkHA-Hgw7UGi7K7Pl7qFw2zE2KK9Xy2ZSIs1tLPrgaheePs-6NHMoOuk_a2hjGEF6ZTOZd6-DJlNk1rVtkzcnHzOrlzMbzYw"/>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-highest/90 text-primary-container font-label-sm text-[10px] tracking-wider font-bold">
+              LEGENDARY
+            </div>
+</div>
+<div class="flex flex-col gap-1 mt-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary-fixed">EPIC ARTIFACT</span>
+<span class="font-label-sm text-label-sm text-outline">SEASON 12</span>
+</div>
+<h3 class="font-headline-sm text-[16px] text-primary group-hover:text-primary-container transition-colors leading-snug">The $1B Sovereign Scepter</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] line-clamp-2 mt-0.5">Awarded for answering Question #15 with no consultation and 28 seconds left on clock.</p>
+</div>
+<div class="pt-space-sm mt-space-sm border-t border-surface-variant/30 flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-outline">MINTED VALUATION</span>
+<span class="text-primary-container font-mono font-bold">$25,000,000</span>
+</div>
+</div>
+<!-- Artifact 2: Apollo Tier 15 Crown -->
+<div class="group relative rounded-2xl bg-surface-container p-space-md shadow-xl hover:shadow-[0_0_30px_rgba(0,238,252,0.25)] transition-all flex flex-col justify-between overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-secondary-container/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative w-full h-44 rounded-xl bg-surface-container-lowest overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Intricate glowing cyan and gold geometric crown resting on a velvet levitation pedestal, futuristic game show arena backdrop with spotlight flares, high luxury digital trophy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJSeEN1BjVQWMbcoTTYm6umy47HUJ7FDpKn5x87ZrHeYKnTRSVTPC4Me-aMydjasymEk5IYTzmAWsU1uqtNvSs74Q8z2GDYD1R_ASYKd9_mXGyfWDKYPZtO6RNgn9Y9RGJAAsvos6Eca-2uIEVdi1AgS6kimE_imJ3dmBBLzJk7Yxse6lJvYEA6WTRduRNePwbmWpak3CtoKF0bkqGbgT9QO3AgF3179kM9zHkNA"/>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-highest/90 text-secondary-fixed font-label-sm text-[10px] tracking-wider font-bold">
+              MYTHIC
+            </div>
+</div>
+<div class="flex flex-col gap-1 mt-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary-fixed">STAGE A CROWN</span>
+<span class="font-label-sm text-label-sm text-outline">GLOBAL #1</span>
+</div>
+<h3 class="font-headline-sm text-[16px] text-primary group-hover:text-secondary-fixed transition-colors leading-snug">Apollo Tier 15 Crown</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] line-clamp-2 mt-0.5">Retained across 14 consecutive Hot Seat defense challenges undefeated.</p>
+</div>
+<div class="pt-space-sm mt-space-sm border-t border-surface-variant/30 flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-outline">DEFENSE STREAK</span>
+<span class="text-secondary-fixed font-mono font-bold">14 MATCHES</span>
+</div>
+</div>
+<!-- Artifact 3: Zero-Lifeline Master Ribbon -->
+<div class="group relative rounded-2xl bg-surface-container p-space-md shadow-xl hover:shadow-[0_0_30px_rgba(255,215,0,0.2)] transition-all flex flex-col justify-between overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-primary-container/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative w-full h-44 rounded-xl bg-surface-container-lowest overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Holographic medal medallion suspended in dark arena air, deep navy enamel with polished gold laurel leaves, laser etchings of the Billionaire game show emblem, crystal clear glass display." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBqkm6GQAAWIIUzJGxAUTo80gpTxsoGBxCAR1FIWff2-fpCfVxsdU7akiE_zdtTFStTt-SHP5Fo35YXFi7agFamx-R9BTDI68oD8nvrf1iBIuVnqbOesjbMxYh4wBK-ZgUWJY5f24TBLCqE_z4JpSxBiXH_6HXx2kX0T40W0wK7gTaCTr7GmAClgXTvDeFZN9abnTXauQJxOrs-y_2Ei53Oo4xRnXCFf3NDimWANQ"/>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-highest/90 text-primary-container font-label-sm text-[10px] tracking-wider font-bold">
+              RARE
+            </div>
+</div>
+<div class="flex flex-col gap-1 mt-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-primary">PERFECT RUN</span>
+<span class="font-label-sm text-label-sm text-outline">EPISODE #310</span>
+</div>
+<h3 class="font-headline-sm text-[16px] text-primary group-hover:text-primary-container transition-colors leading-snug">Zero-Lifeline Master Ribbon</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] line-clamp-2 mt-0.5">Cleared Questions 1 through 15 without burning a single lifeline token or consultation.</p>
+</div>
+<div class="pt-space-sm mt-space-sm border-t border-surface-variant/30 flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-outline">ACHIEVED BY</span>
+<span class="text-primary font-mono font-bold">0.003% OF PLAYERS</span>
+</div>
+</div>
+<!-- Artifact 4: Speed Demon Gold Chronometer -->
+<div class="group relative rounded-2xl bg-surface-container p-space-md shadow-xl hover:shadow-[0_0_30px_rgba(0,238,252,0.2)] transition-all flex flex-col justify-between overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-b from-secondary-container/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="relative w-full h-44 rounded-xl bg-surface-container-lowest overflow-hidden flex items-center justify-center">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High precision futuristic luxury gold chronometer watch case floating inside cyan magnetic induction field, glowing electric blue dials and numerical indicators, studio game lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDY3MzKxWQVstHexWza_LeYOHaxy8OFrSIRJJoX_I1WD2VmT0xGIgE1HC_41GIArCu3TN9Of60h_E2FkC-HgAkItCRcgPRBuXSMAFEHh7P-aEk1hMPFwvIGTnTsXWu0tlhFhFsISHF1gcm4XneeeLXHZdq5-fjbNHnipeDJjlwOEwWgdahR_IkN_OpClaKfVMkyDw-TGJoaWZVu6vOCdtwHTAm2SHUTxQmmULxCEg"/>
+<div class="absolute top-2 right-2 px-space-xs py-0.5 rounded bg-surface-container-highest/90 text-secondary-fixed font-label-sm text-[10px] tracking-wider font-bold">
+              RECORD
+            </div>
+</div>
+<div class="flex flex-col gap-1 mt-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-secondary-fixed">SPEED HONORS</span>
+<span class="font-label-sm text-label-sm text-outline">ALL-TIME BEST</span>
+</div>
+<h3 class="font-headline-sm text-[16px] text-primary group-hover:text-secondary-fixed transition-colors leading-snug">Speed Demon Chronometer</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-[13px] line-clamp-2 mt-0.5">Maintained an electrifying 11.8s median response time across 15 high-pressure rounds.</p>
+</div>
+<div class="pt-space-sm mt-space-sm border-t border-surface-variant/30 flex items-center justify-between font-label-sm text-label-sm">
+<span class="text-outline">RECORD AVERAGE</span>
+<span class="text-secondary-fixed font-mono font-bold">11.8 SECONDS</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Row 3: Broadcast Telecast Match History & Cognitive Telemetry Bento -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-space-lg mb-space-xl">
+<!-- Match History & Ascents (Spans 2 cols) -->
+<div class="lg:col-span-2 rounded-2xl bg-surface-container p-space-xl shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-surface-variant/40">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[20px]">live_tv</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary">OFFICIAL MATCH ASCENTS</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Archived broadcast telecasts &amp; verified question records</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm text-outline">SEASON 12 LOGS</span>
+</div>
+<!-- Matches Table / Cards Stack -->
+<div class="flex flex-col gap-space-sm mt-space-md">
+<!-- Match 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex flex-col items-center justify-center text-primary-container font-mono">
+<span class="text-[10px] leading-tight text-outline">STAGE</span>
+<span class="text-[18px] font-bold leading-none">A</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[16px] text-primary">S12 Championship Finale</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 text-primary-container text-[10px] font-label-sm font-bold uppercase">WINNER</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-outline mt-0.5">
+<span>Telecast #342</span>
+<span>•</span>
+<span>15 / 15 Cleared</span>
+<span>•</span>
+<span>Hot Seat: 38m 12s</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between sm:justify-end gap-space-lg">
+<div class="text-left sm:text-right">
+<span class="font-label-md text-label-md text-primary-container font-mono font-bold">+$1,000,000,000</span>
+<span class="block text-[11px] text-secondary font-mono">SOVEREIGN CAP</span>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-secondary-fixed text-label-sm font-label-sm flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+<span>REPLAY</span>
+</button>
+</div>
+</div>
+<!-- Match 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex flex-col items-center justify-center text-secondary-container font-mono">
+<span class="text-[10px] leading-tight text-outline">DEF</span>
+<span class="text-[18px] font-bold leading-none">#14</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[16px] text-primary">Title Defense vs Elena Rostova</span>
+<span class="px-space-xs py-0.5 rounded bg-secondary-container/20 text-secondary-fixed-dim text-[10px] font-label-sm font-bold uppercase">DEFENDED</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-outline mt-0.5">
+<span>Telecast #339</span>
+<span>•</span>
+<span>14 / 15 Cleared</span>
+<span>•</span>
+<span>Host Relay Used</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between sm:justify-end gap-space-lg">
+<div class="text-left sm:text-right">
+<span class="font-label-md text-label-md text-primary-container font-mono font-bold">+$200,000,000</span>
+<span class="block text-[11px] text-outline font-mono">ESCROW ADDITION</span>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-secondary-fixed text-label-sm font-label-sm flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+<span>REPLAY</span>
+</button>
+</div>
+</div>
+<!-- Match 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col sm:flex-row sm:items-center justify-between gap-space-md hover:bg-surface-container-high transition-colors">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex flex-col items-center justify-center text-primary-fixed-dim font-mono">
+<span class="text-[10px] leading-tight text-outline">SEMI</span>
+<span class="text-[18px] font-bold leading-none">S12</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-[16px] text-primary">Sovereign Semi-Final Invitational</span>
+<span class="px-space-xs py-0.5 rounded bg-primary-container/20 text-primary-container text-[10px] font-label-sm font-bold uppercase">CLEARED</span>
+</div>
+<div class="flex items-center gap-space-sm font-label-sm text-label-sm text-outline mt-0.5">
+<span>Telecast #335</span>
+<span>•</span>
+<span>15 / 15 Cleared</span>
+<span>•</span>
+<span>Zero Lifelines Used</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between sm:justify-end gap-space-lg">
+<div class="text-left sm:text-right">
+<span class="font-label-md text-label-md text-primary-container font-mono font-bold">+$52,400,000</span>
+<span class="block text-[11px] text-outline font-mono">ESCROW ADDITION</span>
+</div>
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container hover:bg-surface-bright text-secondary-fixed text-label-sm font-label-sm flex items-center gap-1 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]">play_circle</span>
+<span>REPLAY</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-space-md mt-space-md border-t border-surface-variant/40">
+<span class="text-outline font-label-sm text-label-sm">SHOWING 3 OF 20 OFFICIAL BROADCAST ASCENTS</span>
+<a class="text-secondary hover:text-secondary-fixed font-label-sm text-label-sm font-bold flex items-center gap-1" href="#">
+<span>FULL BROADCAST ARCHIVE</span>
+<span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Cognitive Mastery & Domain Radar Card -->
+<div class="rounded-2xl bg-surface-container p-space-xl shadow-xl flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between pb-space-md border-b border-surface-variant/40">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-8 rounded-lg bg-surface-container-high flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[20px]">radar</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary">DOMAIN MASTERY</h3>
+</div>
+<span class="font-label-sm text-label-sm text-secondary-fixed">Q15 PROFICIENCY</span>
+</div>
+<!-- Domain Progress Bars -->
+<div class="flex flex-col gap-space-md mt-space-lg">
+<div>
+<div class="flex justify-between items-center text-label-sm font-label-sm mb-1">
+<span class="text-on-surface">Theoretical Physics &amp; Quantum</span>
+<span class="text-primary-container font-mono font-bold">99.8%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary-container to-primary-container rounded-full" style="width: 99.8%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center text-label-sm font-label-sm mb-1">
+<span class="text-on-surface">World Geopolitics &amp; Ancient Treaties</span>
+<span class="text-secondary-fixed font-mono font-bold">98.5%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary-container to-secondary-fixed rounded-full" style="width: 98.5%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center text-label-sm font-label-sm mb-1">
+<span class="text-on-surface">High Finance &amp; Macroeconomics</span>
+<span class="text-primary-container font-mono font-bold">100.0%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary-container via-primary-container to-primary-fixed rounded-full" style="width: 100%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center text-label-sm font-label-sm mb-1">
+<span class="text-on-surface">Classical Art, Opera &amp; Literature</span>
+<span class="text-secondary-fixed-dim font-mono font-bold">94.2%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary-container to-secondary-fixed-dim rounded-full" style="width: 94.2%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between items-center text-label-sm font-label-sm mb-1">
+<span class="text-on-surface">Computational Biology &amp; Genetics</span>
+<span class="text-primary-container font-mono font-bold">96.7%</span>
+</div>
+<div class="w-full h-1.5 rounded-full bg-surface-container-lowest overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary-container to-primary-container rounded-full" style="width: 96.7%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Real-time Hot Seat Preparedness Indicator -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface-container-low flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-3 h-3 rounded-full bg-secondary-container animate-pulse"></div>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-primary font-bold">HOT SEAT READINESS</span>
+<span class="text-[11px] text-outline font-label-sm">Stage A Live Call-Up Status</span>
+</div>
+</div>
+<span class="px-space-sm py-1 rounded bg-secondary-container/20 text-secondary-fixed font-mono font-bold text-label-sm">STANDBY #1</span>
+</div>
+</div>
+</div>
+</div>
+</div></main></div><script src="questions.js"></script><script src="landscape-original.js"></script><script src="game.js"></script></body></html>
