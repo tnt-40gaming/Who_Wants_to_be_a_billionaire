@@ -1,0 +1,16 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Who_Wants_to_be_a_billionaire",
+  "orientation": "any",
+  "scope": "/https://tnt-40gaming.github.io/Who_Wants_to_be_a_billionaire/privacy-policy.html",
+  "short_name": "billionaire",
+  "start_url": "/https://tnt-40gaming.github.io/Who_Wants_to_be_a_billionaire/",
+  "theme_color": "#ffffff",
+  "id": "billion",
+  "description": "Take the hot seat: 15 trivia questions, four lifelines and virtual prizes.",
+  "categories": [
+    "games"
+  ]
+}
