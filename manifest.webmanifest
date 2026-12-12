@@ -1,0 +1,25 @@
+{
+  "id": "./",
+  "name": "Who Wants to Be a Billionaire",
+  "short_name": "Billionaire",
+  "description": "Take the hot seat: 15 trivia questions, four lifelines and virtual prizes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0c1229",
+  "theme_color": "#0c1229",
+  "categories": ["games"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "Play_Store_Assets/Graphics/app_icon_512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
