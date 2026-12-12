@@ -1,0 +1,96 @@
+/* All rules apply ONLY to phone layouts. Original desktop markup and palette are untouched. */
+.original-mobile-rail,.original-mobile-drawer,.original-rotate-notice{display:none}
+.original-phone{--rail:66px;--drawer:clamp(136px,23vw,210px);--left:var(--rail);min-width:0!important;overflow-x:hidden!important}
+.original-phone.original-flyout-open{--left:calc(var(--rail) + var(--drawer))}
+.original-phone .original-mobile-rail:not([hidden]){display:flex;flex-direction:column;gap:7px;position:fixed;inset:0 auto 0 0;width:var(--rail);padding:8px 5px;box-sizing:border-box;background:#070c24;border-right:1px solid #232941;z-index:120;overflow:auto}
+.original-phone .original-mobile-rail button{width:100%;min-height:40px;flex-shrink:0;padding:6px 3px;border:1px solid #00eefc66;border-radius:8px;background:linear-gradient(#0e274e,#040c1e);color:#fff6df;font:600 10px/1.25 'JetBrains Mono',monospace;overflow-wrap:anywhere;cursor:pointer}
+.original-phone .original-mobile-rail button[aria-expanded=true]{background:#ffd700;color:#3a3000;border-color:#ffd700;box-shadow:0 0 12px #ffd70066}
+.original-phone .original-mobile-drawer:not([hidden]){display:flex;flex-direction:column;position:fixed;inset:0 auto 0 var(--rail);width:var(--drawer);padding:8px;box-sizing:border-box;z-index:119;background:#070c24f5;border-right:1px solid #4d4732;overflow:auto}
+.original-phone .original-drawer-title{font:700 11px/1.4 'JetBrains Mono',monospace;text-transform:uppercase;letter-spacing:.06em;color:#ffd700;padding:4px 0 9px;border-bottom:1px solid #232941;margin-bottom:5px}
+.original-phone .original-drawer-content{min-width:0;flex:1;overflow:auto}
+.original-phone .original-drawer-content>[hidden]{display:none!important}
+.original-phone .original-drawer-content .gamebar{display:flex;flex-direction:column;align-items:stretch;padding:2px;gap:5px;border:0;background:transparent}
+.original-phone .original-drawer-content .gamebar button{margin:0;width:100%;min-height:30px;text-align:left;padding:5px 8px;font-size:11px}
+.original-phone .original-drawer-content .gamebar span{width:auto;font-size:9px;margin:3px 0;color:#d0c6ab}
+.original-phone .original-drawer-content #lifeline-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));justify-items:center;gap:10px 3px;padding:8px 0}
+.original-phone .original-drawer-content #lifeline-group button{width:56px;height:56px;margin:0;flex-shrink:0}
+.original-phone .original-drawer-content .game-ladder-row{font:600 10px/1.15 'JetBrains Mono',monospace;padding:4px 3px;gap:3px;white-space:nowrap}
+.original-phone .original-drawer-content>div:not(.original-ladder-copy){padding:5px;gap:2px}
+.original-phone .original-drawer-content>div:not(.original-ladder-copy)>div:first-child{flex-wrap:wrap;gap:2px;padding:0;margin-bottom:2px}
+.original-phone>header,.original-phone>main,.original-phone>footer{margin-left:var(--left)!important;width:calc(100% - var(--left))!important;max-width:none!important;box-sizing:border-box;min-width:0!important}
+.original-phone>header{overflow:visible!important;padding:0!important}
+.original-phone>header nav{display:none!important}
+.original-phone>header>div{height:auto!important;min-height:35px;padding:4px 8px!important;gap:5px!important;flex-wrap:wrap}
+.original-phone>header>div>div{gap:5px!important;min-width:0}
+.original-phone>header .font-headline-md,.original-phone>header .font-headline-sm{font-size:12px!important;line-height:13px!important}
+.original-phone>header .w-10,.original-phone>header .w-8{width:24px!important;height:24px!important}
+.original-phone>main{padding:5px 8px!important}
+.original-phone>footer{padding:6px!important;margin-top:8px!important}
+.original-phone .gamepanel{max-width:100%;padding:12px;margin:8px auto}
+.original-phone[data-page=play] .original-stage{display:flex!important;flex-direction:column;gap:7px!important;width:100%;min-width:0}
+.original-phone[data-page=play] main>div{padding-bottom:0!important}
+.original-phone[data-page=play] .original-hot-core,.original-phone[data-page=play] .original-side{width:100%;min-width:0;gap:4px!important}
+.original-phone[data-page=play] .original-status{padding:4px 6px!important;margin-bottom:4px!important}
+.original-phone[data-page=play] .original-status>div,.original-phone[data-page=play] .original-status>div>div{gap:4px!important;flex-wrap:wrap}
+.original-phone[data-page=play] .original-status>div>div>div{padding:3px 5px!important;gap:3px!important}
+.original-phone[data-page=play] .original-status .font-label-sm,.original-phone[data-page=play] .original-status .font-label-md{font-size:9px!important;line-height:11px!important}
+.original-phone[data-page=play] .original-status .font-headline-sm{font-size:12px!important;line-height:14px!important}
+.original-phone[data-page=play] #walkaway-btn{padding:3px 6px!important;margin:0!important}
+.original-phone[data-page=play] .original-hot-controls{padding:0 4px!important;margin:0!important;min-height:46px;justify-content:space-between!important}
+.original-phone[data-page=play] #timer-pod,.original-phone[data-page=play] #timer-pod svg{width:46px!important;height:46px!important;max-width:46px!important}
+.original-phone[data-page=play] #kbc-timer-num{font-size:19px!important;line-height:20px!important}
+.original-phone[data-page=play] #kbc-quit-btn{padding:4px 10px!important;margin:0!important}
+.original-phone[data-page=play] #kbc-quit-btn .font-headline-sm{font-size:13px!important;line-height:16px!important}
+.original-phone[data-page=play] .original-question{margin:0!important}
+.original-phone[data-page=play] .original-question h2{font-size:clamp(13px,2.1vw,19px)!important;line-height:1.25!important;overflow-wrap:anywhere;margin:0!important}
+.original-phone[data-page=play] .original-question h2.parent-unused{padding:0}
+.original-phone[data-page=play] .original-question [style*="clip-path"].text-center{padding:7px 7%!important;min-height:42px;box-sizing:border-box}
+.original-phone[data-page=play] #answer-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px 8px!important;padding:0!important;margin:0!important}
+.original-phone[data-page=play] .answer-card{min-width:0}
+.original-phone[data-page=play] .wing-left,.original-phone[data-page=play] .wing-right{display:none!important}
+.original-phone[data-page=play] .answer-btn{min-height:0!important;margin:0!important;min-width:0}
+.original-phone[data-page=play] .answer-content{min-height:33px!important;padding:4px 8%!important;gap:4px!important;box-sizing:border-box}
+.original-phone[data-page=play] .answer-text{font-size:clamp(11px,1.7vw,15px)!important;line-height:1.2!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere;text-align:left}
+.original-phone[data-page=play] .answer-prefix{font-size:13px!important;line-height:16px!important;flex-shrink:0}
+.original-phone[data-page=play] .original-lock-bar{padding:4px!important;margin:0!important;gap:4px!important;flex-direction:row!important;flex-wrap:wrap;justify-content:space-between}
+.original-phone[data-page=play] .original-lock-bar>div{gap:4px!important;flex-wrap:wrap}
+.original-phone[data-page=play] .original-lock-bar>div>div{padding:3px 4px!important;gap:2px!important}
+.original-phone[data-page=play] .original-lock-bar .font-label-sm,.original-phone[data-page=play] .original-lock-bar .font-label-md{font-size:9px!important;line-height:11px!important}
+.original-phone[data-page=play] #lock-in-btn{width:auto!important;min-height:32px;padding:4px 9px!important;font-size:11px!important;line-height:14px!important;letter-spacing:.02em!important;margin:0!important}
+.original-phone[data-page=play] .original-side>div{padding:6px!important}
+.original-phone[data-page=play] #host-speech-bubble{font-size:11px;line-height:1.2}
+.original-phone .game-modal .gamepanel{max-height:94dvh;overflow:auto;margin:0 auto;padding:10px}
+.original-phone .life-track{height:90px}.original-phone .call-avatar{width:52px;height:52px;margin:5px auto}.original-phone .call-wave{height:25px}.original-phone .call-advice{margin:6px 0;padding:8px;font-size:14px}
+.original-phone .original-rotate-notice:not([hidden]){display:grid;place-items:center;text-align:center;padding:24px;position:fixed;inset:0;z-index:2147483647;background:#070c24;color:#fff6df;font:700 18px/1.5 'Space Grotesk',sans-serif}
+/* On small landscape screens, keep the original controls in flow rather than clipping them. */
+@media(max-height:360px){.original-phone[data-page=play] .original-status .material-symbols-outlined{font-size:13px!important}.original-phone[data-page=play] .original-hot-controls{min-height:40px}.original-phone[data-page=play] #timer-pod,.original-phone[data-page=play] #timer-pod svg{width:40px!important;height:40px!important}.original-phone[data-page=play] .original-question [style*="clip-path"].text-center{padding-block:4px!important;min-height:34px}.original-phone[data-page=play] .answer-content{min-height:29px!important}}
+.original-phone>div:not(.original-mobile-rail):not(.original-rotate-notice):not(.video-intro-screen):not(.game-modal):has(>main){margin-left:var(--left);width:calc(100% - var(--left));box-sizing:border-box;min-width:0}
+.original-phone>div:has(>main)>main{max-width:none!important;width:100%!important;padding:8px!important;box-sizing:border-box}
+.original-phone>div:has(>main)>header{position:relative!important;left:auto!important;width:100%!important;overflow:auto}
+/* Small-phone sizing; the bevels, gradients and original components are unchanged. */
+.original-phone .original-mobile-rail button{font-size:9px;overflow-wrap:normal}
+.original-phone.original-icons-fallback .material-symbols-outlined[data-fallback-icon]{font-size:0!important;line-height:1!important;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:16px;height:16px;overflow:hidden}
+.original-phone.original-icons-fallback .material-symbols-outlined[data-fallback-icon]::before{content:attr(data-fallback-icon);font:700 14px/1 system-ui,sans-serif}
+.original-phone>header>div{flex-wrap:nowrap!important;height:35px!important;min-height:35px!important;padding:3px 5px!important}
+.original-phone>header>div>div:first-child{flex-shrink:1;min-width:0}
+.original-phone>header>div>div:last-child{flex-shrink:0}
+.original-phone>header #sound-toggle-btn{padding:3px 5px!important;gap:2px!important;font-size:8px!important;margin:0!important}
+.original-phone>header [data-real-balance]{font-size:10px!important;line-height:12px!important}
+.original-phone>header>div>div:last-child>div{padding:2px 4px!important}
+.original-phone>header .tracking-widest{letter-spacing:.04em!important}
+.original-phone>header .font-headline-md,.original-phone>header .font-headline-sm{font-size:11px!important;line-height:12px!important}
+.original-phone>header .w-10,.original-phone>header .w-8{width:20px!important;height:20px!important}
+.original-phone[data-page=play] .original-status>div>div:first-child>div{padding:2px 3px!important}
+.original-phone[data-page=play] .original-status>div>div:first-child>div:first-child{display:none!important} /* decorative transmission badge, not a game action */
+.original-phone[data-page=play] .original-status>div{gap:3px!important}
+.original-phone[data-page=play] .original-status>div>div{gap:3px!important}
+.original-phone[data-page=play] .original-status .font-label-sm,.original-phone[data-page=play] .original-status .font-label-md{font-size:8px!important;line-height:9px!important;letter-spacing:0!important}
+.original-phone[data-page=play] .original-status .font-headline-sm{font-size:10px!important;line-height:12px!important}
+.original-phone[data-page=play] .original-question h2{font-family:'Space Grotesk',system-ui,sans-serif!important;font-size:clamp(12px,1.9vw,17px)!important;line-height:1.15!important;letter-spacing:0!important}
+.original-phone[data-page=play] .answer-text{font-family:'Space Grotesk',system-ui,sans-serif!important;font-size:clamp(10px,1.55vw,14px)!important;line-height:1.12!important;letter-spacing:0!important}
+.original-phone[data-page=play] .answer-content{padding-block:3px!important;min-height:27px!important}
+.original-phone[data-page=play] .original-lock-bar .font-label-sm,.original-phone[data-page=play] .original-lock-bar .font-label-md{font-size:8px!important;line-height:9px!important;letter-spacing:0!important}
+.original-phone[data-page=play] .original-lock-bar{gap:2px!important;flex-wrap:wrap}
+.original-phone[data-page=play] #lock-in-btn{min-height:29px;padding:3px 6px!important;font-size:10px!important;letter-spacing:0!important}
+.original-phone[data-page=play] .original-question [style*="clip-path"].text-center{padding:5px 7%!important;min-height:31px}
+@media(max-width:700px){.original-phone{--rail:61px;--drawer:132px}.original-phone>header .w-10{display:none!important}.original-phone[data-page=play] .original-status>div>div:nth-child(2) .animate-spin{display:none!important}.original-phone[data-page=play] .original-status>div>div:first-child{flex-wrap:nowrap}.original-phone[data-page=play] .original-question h2{font-size:13px!important}.original-phone[data-page=play] .original-lock-bar>div{flex:1 1 auto}}
