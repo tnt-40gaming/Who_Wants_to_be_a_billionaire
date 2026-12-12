@@ -1,0 +1,5 @@
+PRIVACY REVIEW NOTES — not a final privacy policy or Data Safety declaration
+
+Observed in the supplied source: the game stores player name, match history, progress, virtual balance, custom questions and preferences in local WebView storage. History can be exported via Android's document interface. Android backup is enabled in the manifest. The app requests INTERNET permission and references Google-hosted fonts and images. Android text-to-speech is used for lifeline dialogue when available. No developer backend or ad SDK is apparent in the supplied project. Remote services, Android backup and speech engines may have their own data handling; verify actual network traffic and the final release configuration before making declarations.
+
+A privacy policy needs the real developer name, support contact, actual data practices, retention/deletion policy and a public URL. These details were not supplied, so no unverified privacy claims or fabricated contact information are included.

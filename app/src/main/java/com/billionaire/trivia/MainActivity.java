@@ -186,7 +186,7 @@ public class MainActivity extends Activity {
             catch(IOException e){Toast.makeText(this,"Unable to save history",Toast.LENGTH_SHORT).show();}
         }exportData=null;
     }
-    @Override public void onBackPressed(){if(web==null){super.onBackPressed();return;}web.evaluateJavascript("window.closeOriginalFlyout?.() || false",result->{if(!"true".equals(result))new AlertDialog.Builder(this).setTitle("Exit Billionaire?").setMessage("Your saved match and vault will be kept on this device.").setNegativeButton("Cancel",null).setPositiveButton("Exit",(d,w)->finish()).show();});}
+    @Override public void onBackPressed(){if(web==null){super.onBackPressed();return;}web.evaluateJavascript("window.closePrivacyPolicy?.() || window.closeOriginalFlyout?.() || false",result->{if(!"true".equals(result))new AlertDialog.Builder(this).setTitle("Exit Billionaire?").setMessage("Your saved match and vault will be kept on this device.").setNegativeButton("Cancel",null).setPositiveButton("Exit",(d,w)->finish()).show();});}
     @Override protected void onPause(){if(web!=null){web.evaluateJavascript("window.setAppBackgrounded?.(true)",null);web.onPause();}if(tts!=null)tts.stop();super.onPause();}
     @Override protected void onResume(){super.onResume();enterImmersive();if(web!=null){web.onResume();web.evaluateJavascript("window.setAppBackgrounded?.(false)",null);}}
     @Override protected void onDestroy(){if(tts!=null){tts.stop();tts.shutdown();tts=null;}if(web!=null){web.removeJavascriptInterface("AndroidGame");web.destroy();web=null;}super.onDestroy();}

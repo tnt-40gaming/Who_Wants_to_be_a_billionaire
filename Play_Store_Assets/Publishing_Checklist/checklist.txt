@@ -1,0 +1,18 @@
+BEFORE PUBLISHING — 12 December 2026
+[ ] Account owner must be at least 18; if under 18, work with a parent/guardian who owns and manages the account in their own right.
+[ ] Review Google Play's current target API requirement. This project still targets API 35; new phone apps now require API 36. Update and test the build separately. No code change was made in this listing kit.
+[ ] Build and sign the release Android App Bundle (.aab) using Android Studio and test on actual devices. Keep signing keys private.
+[ ] Verify media, images, branding, questions, sounds and video are licensed for public distribution. Avoid implying affiliation with a TV show or celebrity. All winnings are virtual points only.
+[ ] Replace browser-preview screenshots with actual installed-app captures. Phone screenshot suggestions: arena, hot seat, lifelines, prize ladder and vault. Capture tablet/foldable variants on corresponding devices if requested; do not stretch or invent unsupported portrait views.
+[ ] Record a final gameplay preview on a device and upload to YouTube as public or unlisted, without ads or age restrictions. Enter the video URL in the listing.
+[ ] Upload icon, feature graphic, descriptions and screenshots in Main store listing. Suggested category: Game / Trivia.
+[ ] Provide developer contact email and a public privacy policy URL. Complete data safety, content rating, target audience, ads and other required declarations truthfully. Do not copy declarations without verification.
+[ ] For applicable new personal developer accounts, complete closed testing with at least 12 opted-in testers for 14 continuous days, then apply for production access.
+
+Official references:
+https://support.google.com/googleplay/android-developer/answer/9866151
+https://support.google.com/googleplay/android-developer/answer/9859152
+https://support.google.com/googleplay/android-developer/answer/11926878
+https://support.google.com/googleplay/android-developer/answer/6112435
+https://support.google.com/googleplay/android-developer/answer/14151465
+https://support.google.com/googleplay/android-developer/answer/9859455
