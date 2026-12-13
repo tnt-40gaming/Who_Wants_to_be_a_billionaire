@@ -20,8 +20,21 @@ window.installOriginalLandscape=function(page, buildLadder){
  add('menu','Menu');if(page==='play'&&life)add('life','Lifelines');add('ladder','Money Ladder');
  const rotate=document.createElement('div');rotate.className='original-rotate-notice';rotate.textContent='Rotate your phone to landscape to play.';rotate.hidden=true;
  body.append(rail,drawer,rotate);
+ // Phones play fullscreen only. App launches (Play Store TWA, installed PWA, legacy WebView) are already fullscreen at the OS level.
+ const root=document.documentElement,enterFs=root.requestFullscreen||root.webkitRequestFullscreen,fsElement=()=>document.fullscreenElement||document.webkitFullscreenElement;
+ let appLaunch=native||document.referrer.startsWith('android-app://')||matchMedia('(display-mode: fullscreen), (display-mode: standalone)').matches;
+ try{if(appLaunch)sessionStorage.setItem('billionaire.appLaunch','1');else appLaunch=sessionStorage.getItem('billionaire.appLaunch')==='1'}catch{}
+ const gate=document.createElement('div');gate.className='original-fullscreen-gate';gate.hidden=true;gate.setAttribute('role','dialog');gate.setAttribute('aria-modal','true');
+ const gateText=document.createElement('p');gateText.textContent='This game plays in fullscreen.';gateText.style.margin='0';
+ const gateButton=document.createElement('button');gateButton.type='button';gateButton.textContent='Tap to play fullscreen';gate.append(gateText,gateButton);
+ // Outside <body> so intro/music locks (which make body children inert and swallow clicks) cannot block it.
+ root.append(gate);
+ function goFullscreen(e){e.preventDefault();e.stopPropagation();if(fsElement())return;Promise.resolve(enterFs.call(root,{navigationUI:'hide'})).then(()=>screen.orientation?.lock?.('landscape')).catch(()=>{}).finally(syncGate)}
+ gate.addEventListener('pointerup',e=>{if(e.pointerType!=='mouse')goFullscreen(e)});gateButton.onclick=goFullscreen;
+ function syncGate(){const show=active&&!appLaunch&&!!enterFs&&!fsElement();gate.hidden=!show;window.gameFullscreenGateOpen=show}
+ document.addEventListener('fullscreenchange',syncGate);document.addEventListener('webkitfullscreenchange',syncGate);
  function sync(){const next=phone();if(next!==active){active=next;body.classList.toggle('original-phone',active);if(active){move(nav,content);if(life)move(life,content);if(ladder)move(ladder,content);else content.append(fallback);[...content.children].forEach(e=>e.hidden=true);rail.hidden=false;}else{close();for(const el of [...originalPlaces.keys()]){el.hidden=false;restore(el)}fallback.remove();rail.hidden=true;drawer.hidden=true;}}
- rotate.hidden=!active||innerWidth>=innerHeight;}
+ rotate.hidden=!active||innerWidth>=innerHeight;syncGate();}
  sync();
  // Keep the original icon font when available; use compact symbols only if the remote font cannot load.
  const glyphs={monetization_on:'◉',payments:'$',person:'●',volume_up:'♪',volume_off:'♫',adjust:'◎',verified_user:'✓',timer:'◷',exit_to_app:'↪',groups:'♟',psychology:'✦',call:'☎',sync:'↻',lock:'▣',live_tv:'▣',star:'★',equalizer:'▥',menu:'☰',emoji_events:'★',leaderboard:'▥',arrow_forward:'→',play_arrow:'▶',bolt:'ϟ'};

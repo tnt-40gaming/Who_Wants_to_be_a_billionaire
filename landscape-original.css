@@ -93,4 +93,29 @@
 .original-phone[data-page=play] .original-lock-bar{gap:2px!important;flex-wrap:wrap}
 .original-phone[data-page=play] #lock-in-btn{min-height:29px;padding:3px 6px!important;font-size:10px!important;letter-spacing:0!important}
 .original-phone[data-page=play] .original-question [style*="clip-path"].text-center{padding:5px 7%!important;min-height:31px}
+/* No pull-to-refresh or scroll chaining; the game only navigates through its own controls. */
+html,body{overscroll-behavior:none}
+/* Fluid phone sizing: --u follows the smaller of screen width and height, so controls shrink on small phones and grow on large ones. */
+.original-phone{--u:min(1vw,2.2vh);--fs:clamp(10px,calc(var(--u)*1.6),14px);--btn-h:clamp(28px,calc(var(--u)*4.4),40px)}
+.original-phone .gamepanel{font-size:var(--fs);line-height:1.4;padding:clamp(8px,calc(var(--u)*1.6),14px)}
+.original-phone .gamepanel h2{font-size:calc(var(--fs)*1.35);line-height:1.25;margin:0 0 .5em}
+.original-phone .gamepanel p{margin:.4em 0}
+.original-phone .gamepanel button{font-size:var(--fs);line-height:1.2;min-height:var(--btn-h);padding:.3em .85em;margin:3px;border-radius:6px;max-width:100%;box-sizing:border-box}
+.original-phone .gamepanel input,.original-phone .gamepanel select,.original-phone .gamepanel textarea{font-size:var(--fs);padding:.45em .6em;margin:3px 0}
+.original-phone .original-mobile-rail button{min-height:var(--btn-h);font-size:clamp(8px,calc(var(--u)*1.2),9px)}
+.original-phone .original-drawer-content .gamebar button{min-height:calc(var(--btn-h)*.8);font-size:clamp(9px,calc(var(--u)*1.35),12px)}
+.original-phone .original-drawer-content #lifeline-group button{width:clamp(40px,calc(var(--u)*7),56px);height:clamp(40px,calc(var(--u)*7),56px)}
+.original-phone .music-recovery{font-size:var(--fs);padding:.6em 1.4em}
+.original-phone[data-page=play] #kbc-quit-btn{padding:.2em .8em!important;min-height:calc(var(--btn-h)*.8)}
+.original-phone[data-page=play] #kbc-quit-btn,.original-phone[data-page=play] #kbc-quit-btn *{font-size:var(--fs)!important;line-height:1.2!important}
+.original-phone[data-page=play] #lock-in-btn{min-height:calc(var(--btn-h)*.85);padding:.25em .7em!important}
+.original-phone[data-page=play] #lock-in-btn,.original-phone[data-page=play] #lock-in-btn *{font-size:clamp(9px,calc(var(--u)*1.3),13px)!important;line-height:1.2!important}
+.original-phone[data-page=play] #timer-pod,.original-phone[data-page=play] #timer-pod svg{width:clamp(36px,calc(var(--u)*6),54px)!important;height:clamp(36px,calc(var(--u)*6),54px)!important;max-width:none!important}
+.original-phone[data-page=play] #kbc-timer-num{font-size:clamp(14px,calc(var(--u)*2.4),22px)!important;line-height:1!important}
+.original-phone[data-page=play] .answer-content{min-height:calc(var(--btn-h)*.8)!important}
+.original-phone .game-modal .gamepanel button{min-height:var(--btn-h)}
+/* Fullscreen prompt shown on phones whenever the game is not fullscreen. */
+.original-fullscreen-gate{position:fixed;inset:0;z-index:2147483647;display:grid;place-items:center;align-content:center;gap:14px;padding:24px;text-align:center;background:#070c24;color:#fff6df;font:700 clamp(14px,4vmin,20px)/1.4 'Space Grotesk',system-ui,sans-serif;touch-action:none;overscroll-behavior:none}
+.original-fullscreen-gate[hidden]{display:none}
+.original-fullscreen-gate button{font:700 clamp(12px,3.6vmin,17px)/1.2 'Space Grotesk',system-ui,sans-serif;padding:.7em 1.6em;border:0;border-radius:10px;background:#ffd700;color:#3a3000;box-shadow:0 0 18px #ffd70066;cursor:pointer}
 @media(max-width:700px){.original-phone{--rail:61px;--drawer:132px}.original-phone>header .w-10{display:none!important}.original-phone[data-page=play] .original-status>div>div:nth-child(2) .animate-spin{display:none!important}.original-phone[data-page=play] .original-status>div>div:first-child{flex-wrap:nowrap}.original-phone[data-page=play] .original-question h2{font-size:13px!important}.original-phone[data-page=play] .original-lock-bar>div{flex:1 1 auto}}
